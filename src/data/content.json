@@ -127,6 +127,14 @@
   "minutes": {
    "en": "min",
    "ms": "min"
+  },
+  "source": {
+   "en": "Source",
+   "ms": "Sumber"
+  },
+  "needsReview": {
+   "en": "Not yet checked by an ustaz",
+   "ms": "Belum disemak oleh ustaz"
   }
  },
  "home": [
@@ -1076,6 +1084,10 @@
      "meaning": {
       "en": "O Allah, suffice me with what You made halal over what is haram, and make me free of need of anyone but You.",
       "ms": "Ya Allah, cukupkanlah aku dengan yang halal daripada yang haram, dan kayakanlah aku dengan kurnia-Mu daripada selain-Mu."
+     },
+     "source": {
+      "en": "Tirmidhi 3563",
+      "ms": "Tirmizi 3563"
      }
     }
    ]
@@ -1305,6 +1317,47 @@
       "en": "O Allah, Lord of mankind, remove the harm and heal, You are the Healer. There is no healing but Yours, a healing that leaves no illness.",
       "ms": "Ya Allah, Tuhan manusia, hilangkanlah penyakit dan sembuhkanlah, Engkaulah Penyembuh. Tiada kesembuhan melainkan kesembuhan-Mu yang tidak meninggalkan penyakit."
      }
+    },
+    {
+     "id": "d-health-pain",
+     "title": {
+      "en": "When you are in pain",
+      "ms": "Ketika sakit"
+     },
+     "arabic": "أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
+     "translit": "A'udhu billahi wa qudratihi min sharri ma ajidu wa uhadhir",
+     "meaning": {
+      "en": "I seek refuge in Allah and His power from the harm of what I feel and what I fear.",
+      "ms": "Aku berlindung dengan Allah dan kekuasaan-Nya daripada kejahatan yang aku alami dan yang aku takuti."
+     },
+     "count": 7,
+     "source": {
+      "en": "Sahih Muslim 2202",
+      "ms": "Sahih Muslim 2202"
+     },
+     "note": {
+      "en": "Place your hand where it hurts, say Bismillah 3 times, then read this 7 times.",
+      "ms": "Letakkan tangan di tempat yang sakit, baca Bismillah 3 kali, kemudian baca doa ini 7 kali."
+     },
+     "review": true
+    },
+    {
+     "id": "d-health-turbah",
+     "title": {
+      "en": "For someone who is sick",
+      "ms": "Untuk orang yang sakit"
+     },
+     "arabic": "بِاسْمِ اللَّهِ تُرْبَةُ أَرْضِنَا بِرِيقَةِ بَعْضِنَا يُشْفَى سَقِيمُنَا بِإِذْنِ رَبِّنَا",
+     "translit": "Bismillahi turbatu ardina biriqati ba'dina yushfa saqimuna bi-idhni Rabbina",
+     "meaning": {
+      "en": "In the name of Allah, the soil of our land, with the saliva of one of us, our sick will be healed by the permission of our Lord.",
+      "ms": "Dengan nama Allah, tanah bumi kami, dengan air liur sebahagian daripada kami, disembuhkan orang yang sakit dalam kalangan kami dengan izin Tuhan kami."
+     },
+     "source": {
+      "en": "Sahih al-Bukhari 5745; similar wording in Sahih Muslim 2194",
+      "ms": "Sahih al-Bukhari 5745; lafaz hampir sama dalam Sahih Muslim 2194"
+     },
+     "review": true
     }
    ]
   },
@@ -1341,6 +1394,28 @@
       "en": "O Allah, I seek refuge in You from worry and grief, weakness and laziness, miserliness and cowardice, the burden of debt and being overpowered by others.",
       "ms": "Ya Allah, aku berlindung dengan-Mu dari gelisah dan sedih, lemah dan malas, kedekut dan pengecut, beban hutang dan dikuasai orang lain."
      }
+    },
+    {
+     "id": "d-prot-four",
+     "title": {
+      "en": "Refuge from four things",
+      "ms": "Berlindung daripada empat perkara"
+     },
+     "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ جَهَنَّمَ وَمِنْ عَذَابِ الْقَبْرِ وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
+     "translit": "Allahumma inni a'udhu bika min 'adhabi jahannam, wa min 'adhabil-qabr, wa min fitnatil-mahya wal-mamat, wa min sharri fitnatil-masihid-dajjal",
+     "meaning": {
+      "en": "O Allah, I seek refuge in You from the torment of Hell, from the torment of the grave, from the trials of life and death, and from the mischief of the False Messiah (Dajjal).",
+      "ms": "Ya Allah, aku berlindung dengan-Mu daripada azab neraka Jahanam, daripada azab kubur, daripada fitnah kehidupan dan kematian, dan daripada kejahatan fitnah al-Masih Dajjal."
+     },
+     "source": {
+      "en": "Sahih Muslim 588",
+      "ms": "Sahih Muslim 588"
+     },
+     "note": {
+      "en": "Read in prayer after the tashahhud.",
+      "ms": "Dibaca dalam solat selepas tasyahud."
+     },
+     "review": true
     }
    ]
   },
@@ -1428,6 +1503,179 @@
       "en": "My Lord, forgive me and accept my repentance. You are the Accepter of repentance, the Merciful.",
       "ms": "Ya Tuhanku, ampunilah aku dan terimalah taubatku. Sesungguhnya Engkau Maha Penerima taubat lagi Maha Penyayang."
      }
+    }
+   ]
+  },
+  {
+   "id": "heart",
+   "name": {
+    "en": "Heart & Guidance",
+    "ms": "Hati & Petunjuk"
+   },
+   "items": [
+    {
+     "id": "d-heart-taqwa",
+     "title": {
+      "en": "To purify the heart",
+      "ms": "Menyucikan jiwa"
+     },
+     "arabic": "اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا أَنْتَ وَلِيُّهَا وَمَوْلاَهَا",
+     "translit": "Allahumma ati nafsi taqwaha, wa zakkiha anta khairu man zakkaha, anta waliyyuha wa maulaha",
+     "meaning": {
+      "en": "O Allah, give my soul its mindfulness of You and purify it. You are the best to purify it. You are its Protector and its Master.",
+      "ms": "Ya Allah, berikanlah kepada jiwaku ketakwaannya, dan sucikanlah ia. Engkaulah sebaik-baik yang menyucikannya. Engkaulah pelindung dan tuannya."
+     },
+     "source": {
+      "en": "Sahih Muslim 2722 (part of a longer dua)",
+      "ms": "Sahih Muslim 2722 (sebahagian daripada doa yang lebih panjang)"
+     },
+     "review": true
+    },
+    {
+     "id": "d-heart-rushd",
+     "title": {
+      "en": "For guidance",
+      "ms": "Memohon petunjuk"
+     },
+     "arabic": "اللَّهُمَّ أَلْهِمْنِي رُشْدِي وَأَعِذْنِي مِنْ شَرِّ نَفْسِي",
+     "translit": "Allahumma alhimni rushdi, wa a'idhni min sharri nafsi",
+     "meaning": {
+      "en": "O Allah, inspire me with right guidance and protect me from the evil of my own self.",
+      "ms": "Ya Allah, ilhamkanlah kepadaku petunjuk yang benar dan lindungilah aku daripada kejahatan nafsuku."
+     },
+     "source": {
+      "en": "Tirmidhi 3483",
+      "ms": "Tirmizi 3483"
+     },
+     "note": {
+      "en": "Scholars differ on how strong this hadith is: Tirmidhi graded it hasan gharib, while others, such as al-Albani, graded it weak.",
+      "ms": "Ulama berbeza pendapat tentang kekuatan hadis ini: Tirmizi menilainya hasan gharib, manakala yang lain seperti al-Albani menilainya daif."
+     },
+     "review": true
+    }
+   ]
+  },
+  {
+   "id": "opening",
+   "name": {
+    "en": "Opening Your Dua",
+    "ms": "Pembuka Doa"
+   },
+   "items": [
+    {
+     "id": "d-open-ahad",
+     "title": {
+      "en": "Words to begin a dua",
+      "ms": "Bacaan sebelum berdoa"
+     },
+     "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَنِّي أَشْهَدُ أَنَّكَ أَنْتَ اللَّهُ لاَ إِلَهَ إِلاَّ أَنْتَ الأَحَدُ الصَّمَدُ الَّذِي لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ",
+     "translit": "Allahumma inni as'aluka bi-anni ashhadu annaka antallahu la ilaha illa ant, al-ahadus-samad, alladhi lam yalid wa lam yulad, wa lam yakun lahu kufuwan ahad",
+     "meaning": {
+      "en": "O Allah, I ask You as I bear witness that You are Allah, there is no god but You, the One, the One all depend on, who does not beget and was not begotten, and to whom no one is equal.",
+      "ms": "Ya Allah, aku memohon kepada-Mu dengan bersaksi bahawa Engkaulah Allah, tiada Tuhan selain Engkau, Yang Maha Esa, tempat bergantung segala sesuatu, yang tidak beranak dan tidak diperanakkan, dan tiada sesiapa pun yang setara dengan-Mu."
+     },
+     "source": {
+      "en": "Tirmidhi 3475",
+      "ms": "Tirmizi 3475"
+     },
+     "review": true
+    }
+   ]
+  },
+  {
+   "id": "verses",
+   "name": {
+    "en": "Comforting Verses",
+    "ms": "Ayat Penenang Hati"
+   },
+   "items": [
+    {
+     "id": "v-baqarah-216",
+     "title": {
+      "en": "When things do not go your way",
+      "ms": "Apabila sesuatu tidak seperti yang diharapkan"
+     },
+     "arabic": "وَعَسَىٰ أَن تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَّكُمْ",
+     "translit": "Wa 'asa an takrahu shai'an wa huwa khairul lakum",
+     "meaning": {
+      "en": "Perhaps you dislike something while it is good for you.",
+      "ms": "Boleh jadi kamu membenci sesuatu, padahal ia baik untuk kamu."
+     },
+     "source": {
+      "en": "Quran, Al-Baqarah 2:216 (part of the verse)",
+      "ms": "Al-Quran, Al-Baqarah 2:216 (sebahagian ayat)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-zumar-53",
+     "title": {
+      "en": "Never despair of Allah's mercy",
+      "ms": "Jangan berputus asa daripada rahmat Allah"
+     },
+     "arabic": "قُلْ يَٰعِبَادِيَ ٱلَّذِينَ أَسْرَفُواْ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُواْ مِن رَّحْمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+     "translit": "Qul ya 'ibadiyal-ladhina asrafu 'ala anfusihim la taqnatu mir-rahmatillah, innallaha yaghfirudh-dhunuba jami'a, innahu huwal-Ghafurur-Rahim",
+     "meaning": {
+      "en": "Say: My servants who have harmed yourselves by your own excess, do not despair of the mercy of Allah. Allah forgives all sins. He is truly the Most Forgiving, the Most Merciful.",
+      "ms": "Katakanlah (wahai Muhammad): \"Wahai hamba-hambaKu yang telah melampaui batas terhadap diri mereka sendiri (dengan perbuatan-perbuatan maksiat), janganlah kamu berputus asa dari rahmat Allah, kerana sesungguhnya Allah mengampunkan segala dosa; sesungguhnya Dia lah jua Yang Maha Pengampun, lagi Maha Mengasihani.\""
+     },
+     "source": {
+      "en": "Quran, Az-Zumar 39:53",
+      "ms": "Al-Quran, Az-Zumar 39:53 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-maryam-96",
+     "title": {
+      "en": "Love from the Most Merciful",
+      "ms": "Kasih sayang daripada Yang Maha Pemurah"
+     },
+     "arabic": "إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ سَيَجْعَلُ لَهُمُ ٱلرَّحْمَٰنُ وُدًّا",
+     "translit": "Innal-ladhina amanu wa 'amilus-salihati sayaj'alu lahumur-Rahmanu wudda",
+     "meaning": {
+      "en": "As for those who believe and do good, the Most Merciful will grant them love.",
+      "ms": "Sesungguhnya orang-orang yang beriman dan beramal soleh, Allah yang melimpah-limpah rahmatnya akan menanamkan bagi mereka dalam hati orang ramai perasaan kasih sayang."
+     },
+     "source": {
+      "en": "Quran, Maryam 19:96",
+      "ms": "Al-Quran, Maryam 19:96 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-tawbah-128",
+     "title": {
+      "en": "Allah is enough for me",
+      "ms": "Cukuplah Allah bagiku"
+     },
+     "arabic": "لَقَدْ جَآءَكُمْ رَسُولٌ مِّنْ أَنفُسِكُمْ عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ حَرِيصٌ عَلَيْكُم بِٱلْمُؤْمِنِينَ رَءُوفٌ رَّحِيمٌ ۝ فَإِن تَوَلَّوْاْ فَقُلْ حَسْبِيَ ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَۖ عَلَيْهِ تَوَكَّلْتُۖ وَهُوَ رَبُّ ٱلْعَرْشِ ٱلْعَظِيمِ",
+     "translit": "Laqad ja'akum rasulum min anfusikum 'azizun 'alaihi ma 'anittum harisun 'alaikum bil-mu'minina ra'ufur-rahim. Fa in tawallau faqul hasbiyallahu la ilaha illa huwa 'alaihi tawakkaltu wa huwa rabbul-'arshil-'azim",
+     "meaning": {
+      "en": "A Messenger has come to you from among yourselves. Your suffering weighs on him, he cares deeply for you, and he is kind and merciful to the believers. If they turn away, say: Allah is enough for me. There is no god but Him. In Him I put my trust, and He is the Lord of the Mighty Throne.",
+      "ms": "Sesungguhnya telah datang kepada kamu seorang Rasul dari golongan kamu sendiri (iaitu Nabi Muhammad s.a.w), yang menjadi sangat berat kepadanya sebarang kesusahan yang ditanggung oleh kamu, yang sangat tamak (inginkan) kebaikan bagi kamu, (dan) ia pula menumpahkan perasaan belas serta kasih sayangnya kepada orang-orang yang beriman. Kemudian jika mereka berpaling ingkar, maka katakanlah (wahai Muhammad): \"cukuplah bagiku Allah (yang menolong dan memeliharaku), tiada Tuhan (yang berhak disembah) melainkan Dia; kepadaNya aku berserah diri, dan Dia lah yang mempunyai Arasy yang besar.\""
+     },
+     "source": {
+      "en": "Quran, At-Tawbah 9:128-129",
+      "ms": "Al-Quran, At-Taubah 9:128-129 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
     }
    ]
   }
@@ -2554,8 +2802,8 @@
    },
    "items": [
     {
-     "en": "In prostration (sujud): the Prophet said a servant is closest to their Lord then, so make plenty of dua.",
-     "ms": "Ketika sujud: Nabi bersabda seorang hamba paling hampir dengan Tuhannya ketika itu, maka perbanyakkan doa."
+     "en": "In prostration (sujud): the Prophet said a servant is closest to their Lord then, so make plenty of dua (Sahih Muslim 482).",
+     "ms": "Ketika sujud: Nabi bersabda seorang hamba paling hampir dengan Tuhannya ketika itu, maka perbanyakkan doa (Sahih Muslim 482)."
     },
     {
      "en": "At the end of the prayer, after the tashahhud and salawat and before the salam.",

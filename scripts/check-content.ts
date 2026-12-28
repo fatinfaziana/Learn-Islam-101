@@ -12,6 +12,8 @@ for (const r of allReadings) {
   if (!r.meaning.en.trim() || !r.meaning.ms.trim()) fail(`${r.id}: missing meaning in en or ms`)
   if (!r.title.en.trim() || !r.title.ms.trim()) fail(`${r.id}: missing title`)
   if (/\.\.\./.test(r.meaning.en + r.meaning.ms)) fail(`${r.id}: meaning is cut off with "..."`)
+  for (const [k, v] of Object.entries({ note: r.note, source: r.source })) if (v && (!v.en?.trim() || !v.ms?.trim())) fail(`${r.id}: ${k} missing in en or ms`)
+  if (r.review && !r.source) fail(`${r.id}: waiting for review but no source given`)
 }
 for (const r of [...readings, ...surahs]) {
   if (seen.has(r.id)) fail(`duplicate id ${r.id}`)

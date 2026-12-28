@@ -8,6 +8,12 @@ export interface Reading {
   translit: string
   meaning: L
   count?: number | null
+  /** How or when to read it. */
+  note?: L
+  /** Where the text comes from. */
+  source?: L
+  /** True until a scholar has checked the entry [needs ustaz review]. */
+  review?: boolean
 }
 
 export interface Topic {

@@ -27,6 +27,13 @@ export default function ReadingCard({ item, optional }: { item: Reading; optiona
       </p>
       <p className="italic text-accent-foreground">{item.translit}</p>
       <p className="mt-2 text-muted-foreground">{t(item.meaning)}</p>
+      {item.note && <p className="mt-3 text-sm">{t(item.note)}</p>}
+      {item.source && (
+        <p className="mt-3 text-sm text-muted-foreground">
+          {t(ui.source)}: {t(item.source)}
+        </p>
+      )}
+      {item.review && <p className="mt-1 text-sm font-semibold text-accent-foreground">⚠️ {t(ui.needsReview)}</p>}
       {item.count ? (
         <div className="mt-4 flex items-center gap-3">
           <button
