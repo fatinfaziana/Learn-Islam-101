@@ -1,5 +1,9 @@
 // Sanity checks for the guide's content. Run with `npm test`.
-import { allReadings, guide, home, prayers, readings, sunnah, surahs, wudu } from '../src/lib/content'
+import { allReadings, guide, home, prayers, readings, sunnah, surahs, ui, wudu } from '../src/lib/content'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
+import quran from '../src/data/quran-index.json'
+import zones from '../src/data/zones.json'
+import { dayOfYear } from '../src/lib/solat'
 import { buildPrayer } from '../src/lib/prayer'
 
 const errors: string[] = []
@@ -29,8 +33,40 @@ for (const p of prayers) {
 }
 if (JSON.stringify({ home, guide }).match(/@|mailto|whatsapp|phone/i)) fail('contact information found in content')
 for (const [topic, list] of Object.entries(guide.videos)) for (const v of list) if (!/^[\w-]{11}$/.test(v.id) || v.seconds <= 0 || v.seconds > 1200) fail(`${topic}: bad video ${v.id}`)
+for (const [k, v] of Object.entries(ui)) if (!v.en?.trim() || !v.ms?.trim()) fail(`ui.${k}: missing en or ms`)
+
+// Quran: every surah and verse is there, in Arabic, rumi, English and Malay.
+let verses = 0
+for (const s of quran) {
+  const file = `public/quran/${s.n}.json`
+  if (!existsSync(file)) {
+    fail(`${file} is missing`)
+    continue
+  }
+  const d = JSON.parse(readFileSync(file, 'utf8')) as Record<string, string[]>
+  for (const k of ['ar', 'tr', 'en', 'ms']) {
+    if (d[k]?.length !== s.count) fail(`surah ${s.n}: ${d[k]?.length} ${k} verses instead of ${s.count}`)
+    if (d[k]?.some((v) => !v.trim())) fail(`surah ${s.n}: empty ${k} verse`)
+  }
+  verses += d.ar.length
+}
+if (quran.length !== 114 || verses !== 6236) fail(`Quran has ${quran.length} surahs and ${verses} verses`)
+
+// Prayer times: every saved year has every zone and every day, in the right order.
+const years = readdirSync('public/solat').map(Number)
+for (const year of years) for (const z of zones) {
+  const file = `public/solat/${year}/${z.id}.json`
+  if (!existsSync(file)) {
+    fail(`${file} is missing`)
+    continue
+  }
+  const d = JSON.parse(readFileSync(file, 'utf8')) as { days: number[][] }
+  if (d.days.length !== dayOfYear({ y: year, m: 12, d: 31 }) + 1) fail(`${file}: ${d.days.length} days`)
+  if (d.days.some((t) => t.length !== 6 || t.some((x, i) => x >= 1440 || (i > 0 && x <= t[i - 1])))) fail(`${file}: times out of order`)
+}
+
 if (errors.length) {
   console.error(errors.join('\n'))
   process.exit(1)
 }
-console.log(`OK: ${allReadings.length} readings, ${prayers.length} prayers, ${sunnah.length} sunnah prayers checked`)
+console.log(`OK: ${allReadings.length} readings, ${prayers.length} prayers, ${sunnah.length} sunnah prayers, ${verses} Quran verses, JAKIM times for ${years.join(', ')} checked`)

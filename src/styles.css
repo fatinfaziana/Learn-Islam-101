@@ -13,6 +13,7 @@
   --color-input: oklch(78% 0.12 85 / 0.4);
   --font-display: 'Marcellus', serif;
   --font-arabic: 'Amiri', serif;
+  --font-quran: 'Amiri Quran', 'Amiri', serif;
   --font-sans: 'Nunito Sans', system-ui, sans-serif;
 }
 

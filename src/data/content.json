@@ -135,6 +135,138 @@
   "needsReview": {
    "en": "Not yet checked by an ustaz",
    "ms": "Belum disemak oleh ustaz"
+  },
+  "quranOffline": {
+   "en": "Saved on this phone. You can read it without internet.",
+   "ms": "Disimpan dalam telefon ini. Anda boleh membacanya tanpa internet."
+  },
+  "quranSaving": {
+   "en": "Being saved to this phone. Keep the app open for a minute the first time, with internet on.",
+   "ms": "Sedang disimpan dalam telefon ini. Kali pertama, biarkan aplikasi terbuka seminit dengan internet."
+  },
+  "quranContinue": {
+   "en": "Continue reading",
+   "ms": "Sambung bacaan"
+  },
+  "quranMarks": {
+   "en": "Bookmarks",
+   "ms": "Penanda"
+  },
+  "quranFind": {
+   "en": "Find a surah by name or number",
+   "ms": "Cari surah ikut nama atau nombor"
+  },
+  "quranNone": {
+   "en": "No surah found.",
+   "ms": "Tiada surah dijumpai."
+  },
+  "quranMakkah": {
+   "en": "Makkah",
+   "ms": "Makkiyyah"
+  },
+  "quranMadinah": {
+   "en": "Madinah",
+   "ms": "Madaniyyah"
+  },
+  "quranVerses": {
+   "en": "verses",
+   "ms": "ayat"
+  },
+  "quranAll": {
+   "en": "All surahs",
+   "ms": "Semua surah"
+  },
+  "quranRumi": {
+   "en": "Rumi",
+   "ms": "Rumi"
+  },
+  "quranMeaning": {
+   "en": "Meaning",
+   "ms": "Maksud"
+  },
+  "quranJuz": {
+   "en": "Juz",
+   "ms": "Juzuk"
+  },
+  "quranSajda": {
+   "en": "Sajdah verse",
+   "ms": "Ayat sajdah"
+  },
+  "quranMark": {
+   "en": "Bookmark verse",
+   "ms": "Tanda ayat"
+  },
+  "quranUnmark": {
+   "en": "Remove bookmark from verse",
+   "ms": "Buang tanda ayat"
+  },
+  "quranFailed": {
+   "en": "This surah is not saved on your phone yet. Connect to the internet once, then try again.",
+   "ms": "Surah ini belum disimpan dalam telefon anda. Sambung ke internet sekali, kemudian cuba lagi."
+  },
+  "quranRetry": {
+   "en": "Try again",
+   "ms": "Cuba lagi"
+  },
+  "quranCredit": {
+   "en": "Arabic text: Tanzil Project (tanzil.net). English: Saheeh International. Malay: Abdullah Muhammad Basmeih. The rumi is only a guide; please learn to recite with a teacher.",
+   "ms": "Teks Arab: Projek Tanzil (tanzil.net). Inggeris: Saheeh International. Melayu: Abdullah Muhammad Basmeih. Rumi hanyalah panduan; sila belajar membaca dengan guru."
+  },
+  "solatPlace": {
+   "en": "Choose your place",
+   "ms": "Pilih tempat anda"
+  },
+  "solatOther": {
+   "en": "Other countries (estimate)",
+   "ms": "Negara lain (anggaran)"
+  },
+  "solatHere": {
+   "en": "My location",
+   "ms": "Lokasi saya"
+  },
+  "solatLocate": {
+   "en": "Use my location (outside Malaysia)",
+   "ms": "Guna lokasi saya (luar Malaysia)"
+  },
+  "solatLocating": {
+   "en": "Finding your location…",
+   "ms": "Mencari lokasi anda…"
+  },
+  "solatLocateFailed": {
+   "en": "Could not find your location. Please choose a place from the list.",
+   "ms": "Lokasi anda tidak dapat dicari. Sila pilih tempat daripada senarai."
+  },
+  "solatNext": {
+   "en": "Next prayer",
+   "ms": "Solat seterusnya"
+  },
+  "solatPrevDay": {
+   "en": "Previous day",
+   "ms": "Hari sebelum"
+  },
+  "solatNextDay": {
+   "en": "Next day",
+   "ms": "Hari berikut"
+  },
+  "solatOfficial": {
+   "en": "Official JAKIM times for this zone.",
+   "ms": "Waktu rasmi JAKIM untuk zon ini."
+  },
+  "solatEstimateZone": {
+   "en": "Estimate only. The JAKIM timetable for this date is not in the app yet, so please check e-solat.gov.my or your mosque.",
+   "ms": "Anggaran sahaja. Jadual JAKIM untuk tarikh ini belum ada dalam aplikasi, jadi sila semak e-solat.gov.my atau masjid anda."
+  },
+  "solatEstimate": {
+   "en": "Estimate worked out on your phone. It can differ by a few minutes, so please follow your local mosque.",
+   "ms": "Anggaran yang dikira pada telefon anda. Ia boleh berbeza beberapa minit, jadi sila ikut masjid setempat."
+  },
+  "solatHanafi": {
+   "en": "Use the later Asr time (Hanafi)",
+   "ms": "Guna waktu Asar yang lebih lewat (Hanafi)"
+  },
+  "solatNoAlarm": {
+   "en": "This page cannot play the azan or remind you when the app is closed.",
+   "ms": "Halaman ini tidak boleh memainkan azan atau mengingatkan anda apabila aplikasi ditutup."
   }
  },
  "home": [
@@ -220,6 +352,30 @@
    "sub": {
     "en": "Daily remembrance",
     "ms": "Zikir setiap hari"
+   }
+  },
+  {
+   "id": "quran",
+   "icon": "🕋",
+   "title": {
+    "en": "The Quran",
+    "ms": "Al-Quran"
+   },
+   "sub": {
+    "en": "All 114 surahs, works offline",
+    "ms": "Semua 114 surah, tanpa internet"
+   }
+  },
+  {
+   "id": "solat",
+   "icon": "🕰️",
+   "title": {
+    "en": "Prayer Times",
+    "ms": "Waktu Solat"
+   },
+   "sub": {
+    "en": "Today's times, works offline",
+    "ms": "Waktu hari ini, tanpa internet"
    }
   },
   {

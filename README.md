@@ -32,3 +32,13 @@ Every dua added from saved posts shows its source and "Not yet checked by an ust
 
 - Quran Arabic for the added verses: [quran-json](https://github.com/risan/quran-json) by Risan Bagja Pradana (Creative Commons), text from [The Noble Qur'an Encyclopedia](https://quranenc.com).
 - Malay Quran translation: Abdullah Muhammad Basmeih, via [tanzil.net](https://tanzil.net).
+- Quran reader: Arabic text from the [Tanzil Project](https://tanzil.net) (Uthmani, not changed), English by Saheeh International and Malay by Abdullah Muhammad Basmeih, all through [alquran.cloud](https://alquran.cloud). The rumi is Tanzil's English transliteration, through quran-json. The translations are for non-commercial use, so keep this app free.
+- Prayer times for Malaysia: [JAKIM e-Solat](https://www.e-solat.gov.my). Other places are worked out with [adhan](https://github.com/batoulapps/adhan-js) and are labelled as estimates.
+
+## Every December: add next year's prayer times
+
+1. Run `npm run solat -- 2028` (use the new year). It needs the internet and saves JAKIM's times in `public/solat`.
+2. Delete last year's folder in `public/solat`, so the app stays small.
+3. Run `npm test`, then publish.
+
+If this is missed, the app still shows times but labels them as an estimate.

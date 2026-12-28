@@ -7,6 +7,8 @@ import { BackButton, Card, NavCard } from './components/Layout'
 import {
   BeforePage, DailyPage, FavPage, GlossaryPage, PrayPage, StartPage, SunnahPage, SurahPage, TopicPage, WuduPage,
 } from './components/pages'
+import QuranPage from './components/QuranPage'
+import SolatPage from './components/SolatPage'
 
 const SIZES = [0.9, 1, 1.15, 1.3, 1.5]
 
@@ -111,6 +113,8 @@ export default function App() {
             {page === 'dua' && <TopicPage kind="dua" />}
             {page === 'zikir' && <TopicPage kind="zikir" initial={route.param} />}
             {page === 'surah' && <SurahPage />}
+            {page === 'quran' && <QuranPage param={route.param} />}
+            {page === 'solat' && <SolatPage />}
             {page === 'daily' && <DailyPage />}
             {page === 'glossary' && <GlossaryPage />}
             {page === 'fav' && <FavPage />}
