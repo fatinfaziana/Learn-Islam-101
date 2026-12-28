@@ -1089,6 +1089,46 @@
       "en": "Tirmidhi 3563",
       "ms": "Tirmizi 3563"
      }
+    },
+    {
+     "id": "s-fadhlika",
+     "title": {
+      "en": "For Allah's favour and mercy",
+      "ms": "Memohon kurnia dan rahmat Allah"
+     },
+     "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ وَرَحْمَتِكَ، فَإِنَّهُ لَا يَمْلِكُهَا إِلَّا أَنْتَ",
+     "translit": "Allahumma inni as'aluka min fadlika wa rahmatik, fa innahu la yamlikuha illa ant",
+     "meaning": {
+      "en": "O Allah, I ask You for Your favour and mercy, for no one owns them but You.",
+      "ms": "Ya Allah, aku memohon kepada-Mu kurnia dan rahmat-Mu, sesungguhnya tiada yang memilikinya kecuali Engkau."
+     },
+     "source": {
+      "en": "at-Tabarani, al-Mu'jam al-Kabir 10379",
+      "ms": "at-Tabarani, al-Mu'jam al-Kabir 10379"
+     },
+     "review": true
+    },
+    {
+     "id": "s-akthir",
+     "title": {
+      "en": "Wealth and children with blessing",
+      "ms": "Harta dan anak yang berkat"
+     },
+     "arabic": "اللَّهُمَّ أَكْثِرْ مَالِي وَوَلَدِي، وَبَارِكْ لِي فِيمَا أَعْطَيْتَنِي",
+     "translit": "Allahumma akthir mali wa waladi, wa barik li fima a'taitani",
+     "meaning": {
+      "en": "O Allah, increase my wealth and offspring, and bless me in what You have given me.",
+      "ms": "Ya Allah, banyakkanlah hartaku dan anakku, dan berkatilah apa yang Engkau kurniakan kepadaku."
+     },
+     "source": {
+      "en": "Adapted from Sahih al-Bukhari 6334",
+      "ms": "Disesuaikan daripada Sahih al-Bukhari 6334"
+     },
+     "note": {
+      "en": "The Prophet made this dua for Anas. The words are changed here so you can say it for yourself.",
+      "ms": "Nabi mendoakan Anas dengan doa ini. Lafaznya diubah di sini supaya boleh dibaca untuk diri sendiri."
+     },
+     "review": true
     }
    ]
   },
@@ -1358,6 +1398,24 @@
       "ms": "Sahih al-Bukhari 5745; lafaz hampir sama dalam Sahih Muslim 2194"
      },
      "review": true
+    },
+    {
+     "id": "s-afwa",
+     "title": {
+      "en": "Pardon and wellbeing",
+      "ms": "Keampunan dan kesejahteraan"
+     },
+     "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
+     "translit": "Allahumma inni as'alukal 'afwa wal 'afiyah fid dunya wal akhirah",
+     "meaning": {
+      "en": "O Allah, I ask You for pardon and wellbeing in this world and the next.",
+      "ms": "Ya Allah, aku memohon kepada-Mu keampunan dan kesejahteraan di dunia dan akhirat."
+     },
+     "source": {
+      "en": "Ibn Majah 3871 (part of a longer dua)",
+      "ms": "Ibnu Majah 3871 (sebahagian daripada doa yang lebih panjang)"
+     },
+     "review": true
     }
    ]
   },
@@ -1414,6 +1472,136 @@
      "note": {
       "en": "Read in prayer after the tashahhud.",
       "ms": "Dibaca dalam solat selepas tasyahud."
+     },
+     "review": true
+    },
+    {
+     "id": "s-aurati",
+     "title": {
+      "en": "For safety and covered faults",
+      "ms": "Memohon ditutup aib dan rasa aman"
+     },
+     "arabic": "اللَّهُمَّ اسْتُرْ عَوْرَاتِي وَآمِنْ رَوْعَاتِي",
+     "translit": "Allahummastur 'aurati wa amin rau'ati",
+     "meaning": {
+      "en": "O Allah, cover my faults and calm my fears.",
+      "ms": "Ya Allah, tutupilah aibku dan berilah keamanan dari rasa takutku."
+     },
+     "source": {
+      "en": "Abu Dawud 5074; Ibn Majah 3871 (part of a longer dua)",
+      "ms": "Abu Dawud 5074; Ibnu Majah 3871 (sebahagian daripada doa yang lebih panjang)"
+     },
+     "review": true
+    },
+    {
+     "id": "s-jahdil",
+     "title": {
+      "en": "Refuge from hard trials",
+      "ms": "Berlindung dari ujian yang berat"
+     },
+     "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ جَهْدِ الْبَلَاءِ، وَدَرَكِ الشَّقَاءِ، وَسُوءِ الْقَضَاءِ، وَشَمَاتَةِ الْأَعْدَاءِ",
+     "translit": "Allahumma inni a'udhu bika min jahdil bala', wa darakish shaqa', wa su'il qada', wa shamatatil a'da'",
+     "meaning": {
+      "en": "O Allah, I seek refuge with You from severe trials, from misery, from a bad outcome and from the joy of enemies.",
+      "ms": "Ya Allah, aku berlindung kepada-Mu dari bala yang berat, kesengsaraan, buruknya takdir dan kegembiraan musuh atas bencana yang menimpaku."
+     },
+     "source": {
+      "en": "Sahih al-Bukhari 6347",
+      "ms": "Sahih al-Bukhari 6347"
+     },
+     "note": {
+      "en": "The hadith describes the Prophet seeking refuge from these four things; the words here are adapted for reading as a dua.",
+      "ms": "Hadis ini menceritakan Nabi berlindung dari empat perkara ini; lafaz di sini disesuaikan untuk dibaca sebagai doa."
+     },
+     "review": true
+    },
+    {
+     "id": "s-zawal",
+     "title": {
+      "en": "So that blessings are not lost",
+      "ms": "Berlindung dari hilangnya nikmat"
+     },
+     "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ، وَتَحَوُّلِ عَافِيَتِكَ، وَفُجَاءَةِ نِقْمَتِكَ، وَجَمِيعِ سَخَطِكَ",
+     "translit": "Allahumma inni a'udhu bika min zawali ni'matik, wa tahawwuli 'afiyatik, wa fuja'ati niqmatik, wa jami'i sakhatik",
+     "meaning": {
+      "en": "O Allah, I seek refuge with You from losing Your blessings, from a change in the wellbeing You gave, from Your sudden punishment and from all that displeases You.",
+      "ms": "Ya Allah, aku berlindung kepada-Mu dari hilangnya nikmat-Mu, berubahnya kesejahteraan dari-Mu, seksa-Mu yang datang tiba-tiba dan segala kemurkaan-Mu."
+     },
+     "source": {
+      "en": "Sahih Muslim 2739",
+      "ms": "Sahih Muslim 2739"
+     },
+     "review": true
+    },
+    {
+     "id": "s-maghram",
+     "title": {
+      "en": "Refuge from sin and debt",
+      "ms": "Berlindung dari dosa dan hutang"
+     },
+     "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْمَأْثَمِ وَالْمَغْرَمِ",
+     "translit": "Allahumma inni a'udhu bika minal ma'thami wal maghram",
+     "meaning": {
+      "en": "O Allah, I seek refuge with You from sin and debt.",
+      "ms": "Ya Allah, aku berlindung kepada-Mu dari berbuat dosa dan sulitnya hutang."
+     },
+     "source": {
+      "en": "Sahih al-Bukhari 2397",
+      "ms": "Sahih al-Bukhari 2397"
+     },
+     "review": true
+    },
+    {
+     "id": "s-faqr",
+     "title": {
+      "en": "Refuge from poverty",
+      "ms": "Berlindung dari kemiskinan"
+     },
+     "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْفَقْرِ وَالْقِلَّةِ وَالذِّلَّةِ",
+     "translit": "Allahumma inni a'udhu bika minal faqri wal qillati wadh dhillah",
+     "meaning": {
+      "en": "O Allah, I seek refuge with You from poverty, scarcity and humiliation.",
+      "ms": "Ya Allah, aku berlindung kepada-Mu dari kefakiran, kekurangan dan kehinaan."
+     },
+     "source": {
+      "en": "Abu Dawud 1544 (part of a longer dua)",
+      "ms": "Abu Dawud 1544 (sebahagian daripada doa yang lebih panjang)"
+     },
+     "review": true
+    },
+    {
+     "id": "s-taraddi",
+     "title": {
+      "en": "Refuge from a terrible death",
+      "ms": "Berlindung dari kematian yang mengerikan"
+     },
+     "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ التَّرَدِّي وَالْهَدْمِ وَالْغَرَقِ وَالْحَرِيقِ، وَأَعُوذُ بِكَ أَنْ يَتَخَبَّطَنِيَ الشَّيْطَانُ عِنْدَ الْمَوْتِ، وَأَعُوذُ بِكَ أَنْ أَمُوتَ فِي سَبِيلِكَ مُدْبِرًا، وَأَعُوذُ بِكَ أَنْ أَمُوتَ لَدِيغًا",
+     "translit": "Allahumma inni a'udhu bika minat taraddi wal hadmi wal gharaqi wal hariq, wa a'udhu bika an yatakhabbataniyash shaitanu 'indal maut, wa a'udhu bika an amuta fi sabilika mudbira, wa a'udhu bika an amuta ladigha",
+     "meaning": {
+      "en": "O Allah, I seek refuge with You from falling from a height, from being crushed, from drowning and from burning. I seek refuge with You from Satan confusing me at death, from dying while fleeing in Your cause, and from dying of a poisonous sting.",
+      "ms": "Ya Allah, aku berlindung kepada-Mu daripada mati jatuh dari tempat tinggi, ditimpa runtuhan, tenggelam dan terbakar; dari bujukan syaitan saat sakaratul maut; dari mati lari dari perang di jalan-Mu; dan dari mati disengat binatang berbisa."
+     },
+     "source": {
+      "en": "Nasa'i 5531",
+      "ms": "Nasa'i 5531"
+     },
+     "review": true
+    },
+    {
+     "id": "s-ain",
+     "title": {
+      "en": "Refuge from the evil eye",
+      "ms": "Berlindung dari penyakit 'ain"
+     },
+     "arabic": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ",
+     "translit": "A'udhu bikalimatillahit tammati min kulli shaitanin wa hammah, wa min kulli 'ainin lammah",
+     "meaning": {
+      "en": "I seek refuge in the perfect words of Allah from every devil and poisonous creature, and from every harmful eye.",
+      "ms": "Aku berlindung dengan kalimah Allah yang sempurna dari segala syaitan, binatang berbisa dan pandangan mata yang jahat."
+     },
+     "source": {
+      "en": "Sahih al-Bukhari 3371",
+      "ms": "Sahih al-Bukhari 3371"
      },
      "review": true
     }
@@ -1503,6 +1691,152 @@
       "en": "My Lord, forgive me and accept my repentance. You are the Accepter of repentance, the Merciful.",
       "ms": "Ya Tuhanku, ampunilah aku dan terimalah taubatku. Sesungguhnya Engkau Maha Penerima taubat lagi Maha Penyayang."
      }
+    },
+    {
+     "id": "s-zalamtu",
+     "title": {
+      "en": "Dua taught to Abu Bakr",
+      "ms": "Doa yang diajarkan kepada Abu Bakar"
+     },
+     "arabic": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ",
+     "translit": "Allahumma inni zalamtu nafsi zulman kathira, wa la yaghfirudh dhunuba illa ant, faghfirli maghfiratan min 'indik, warhamni, innaka antal Ghafurur Rahim",
+     "meaning": {
+      "en": "O Allah, I have wronged myself greatly and none forgives sins but You, so grant me forgiveness from You and have mercy on me. You are the Oft-Forgiving, Most Merciful.",
+      "ms": "Ya Allah, sesungguhnya aku telah banyak menzalimi diriku dan tiada yang mengampunkan dosa kecuali Engkau. Maka ampunkanlah aku dengan keampunan dari sisi-Mu dan rahmatilah aku. Engkaulah Yang Maha Pengampun, Maha Penyayang."
+     },
+     "source": {
+      "en": "Sahih al-Bukhari 6326",
+      "ms": "Sahih al-Bukhari 6326"
+     },
+     "note": {
+      "en": "Read in prayer.",
+      "ms": "Dibaca dalam solat."
+     },
+     "review": true
+    },
+    {
+     "id": "s-sujud",
+     "title": {
+      "en": "Forgiveness in sujud",
+      "ms": "Memohon ampun ketika sujud"
+     },
+     "arabic": "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ، دِقَّهُ وَجِلَّهُ، وَأَوَّلَهُ وَآخِرَهُ، وَعَلَانِيَتَهُ وَسِرَّهُ",
+     "translit": "Allahummaghfirli dhanbi kullahu, diqqahu wa jillah, wa awwalahu wa akhirah, wa 'alaniyatahu wa sirrah",
+     "meaning": {
+      "en": "O Allah, forgive all my sins, small and great, first and last, open and hidden.",
+      "ms": "Ya Allah, ampunilah seluruh dosaku, yang kecil dan yang besar, yang pertama dan yang terakhir, yang terang-terangan dan yang tersembunyi."
+     },
+     "source": {
+      "en": "Sahih Muslim 483",
+      "ms": "Sahih Muslim 483"
+     },
+     "note": {
+      "en": "Read in sujud.",
+      "ms": "Dibaca ketika sujud."
+     },
+     "review": true
+    },
+    {
+     "id": "s-istighfar2",
+     "title": {
+      "en": "Longer istighfar",
+      "ms": "Istighfar panjang"
+     },
+     "arabic": "أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ الَّذِي لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ وَأَتُوبُ إِلَيْهِ",
+     "translit": "Astaghfirullahal 'azim alladhi la ilaha illa huwal hayyul qayyum wa atubu ilaih",
+     "meaning": {
+      "en": "I ask forgiveness from Allah the Mighty. There is no god but Him, the Ever-Living, the Sustainer, and I turn to Him in repentance.",
+      "ms": "Aku memohon ampun kepada Allah Yang Maha Agung, tiada Tuhan selain Dia, Yang Maha Hidup, Yang Maha Berdiri Sendiri, dan aku bertaubat kepada-Nya."
+     },
+     "source": {
+      "en": "Tirmidhi 3577",
+      "ms": "Tirmizi 3577"
+     },
+     "review": true
+    },
+    {
+     "id": "s-zina",
+     "title": {
+      "en": "For a clean heart and chastity",
+      "ms": "Hati yang bersih dan kesucian diri"
+     },
+     "arabic": "اللَّهُمَّ اغْفِرْ ذَنْبِي وَطَهِّرْ قَلْبِي وَحَصِّنْ فَرْجِي",
+     "translit": "Allahummaghfir dhanbi wa tahhir qalbi wa hassin farji",
+     "meaning": {
+      "en": "O Allah, forgive my sin, purify my heart and guard my chastity.",
+      "ms": "Ya Allah, ampunkan dosaku, sucikan hatiku dan jagalah kemaluanku."
+     },
+     "source": {
+      "en": "Adapted from Musnad Ahmad 22211",
+      "ms": "Disesuaikan daripada Musnad Ahmad 22211"
+     },
+     "note": {
+      "en": "The Prophet made this dua for a young man. The words are changed here so you can say it for yourself.",
+      "ms": "Nabi mendoakan seorang pemuda dengan doa ini. Lafaznya diubah di sini supaya boleh dibaca untuk diri sendiri."
+     },
+     "review": true
+    },
+    {
+     "id": "s-hisab",
+     "title": {
+      "en": "For an easy reckoning",
+      "ms": "Memohon hisab yang mudah"
+     },
+     "arabic": "اللَّهُمَّ حَاسِبْنِي حِسَابًا يَسِيرًا",
+     "translit": "Allahumma hasibni hisaban yasira",
+     "meaning": {
+      "en": "O Allah, take from me an easy reckoning.",
+      "ms": "Ya Allah, hisablah aku dengan hisab yang mudah."
+     },
+     "source": {
+      "en": "Musnad Ahmad 24215",
+      "ms": "Musnad Ahmad 24215"
+     },
+     "note": {
+      "en": "Scholars differ on how strong this wording is.",
+      "ms": "Ulama berbeza pendapat tentang kekuatan lafaz ini."
+     },
+     "review": true
+    },
+    {
+     "id": "s-terjaga",
+     "title": {
+      "en": "When you wake at night",
+      "ms": "Ketika terjaga pada waktu malam"
+     },
+     "arabic": "لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ اللَّهُمَّ أَسْتَغْفِرُكَ لِذَنْبِي وَأَسْأَلُكَ رَحْمَتَكَ، اللَّهُمَّ زِدْنِي عِلْمًا وَلَا تُزِغْ قَلْبِي بَعْدَ إِذْ هَدَيْتَنِي، وَهَبْ لِي مِنْ لَدُنْكَ رَحْمَةً إِنَّكَ أَنْتَ الْوَهَّابُ",
+     "translit": "La ilaha illa ant, subhanakallahumma astaghfiruka li dhanbi wa as'aluka rahmatak, Allahumma zidni 'ilma wa la tuzigh qalbi ba'da idh hadaitani, wa habli min ladunka rahmah, innaka antal Wahhab",
+     "meaning": {
+      "en": "There is no god but You. Glory be to You, O Allah. I ask You to forgive my sin and I ask for Your mercy. O Allah, increase me in knowledge, do not let my heart turn away after You have guided me, and grant me mercy from Yourself. You are the Bestower.",
+      "ms": "Tiada Tuhan selain Engkau, Maha Suci Engkau. Aku memohon ampun atas dosaku dan mengharapkan rahmat-Mu. Tuhanku, tambahkanlah ilmuku, jangan Engkau sesatkan hatiku setelah Engkau beri petunjuk, dan berikanlah aku rahmat dari sisi-Mu. Sungguh Engkau Maha Pemberi."
+     },
+     "source": {
+      "en": "Abu Dawud 5061",
+      "ms": "Abu Dawud 5061"
+     },
+     "note": {
+      "en": "Scholars differ on how strong this hadith is; al-Albani graded it weak.",
+      "ms": "Ulama berbeza pendapat tentang kekuatan hadis ini; al-Albani menilainya daif."
+     },
+     "review": true
+    },
+    {
+     "id": "s-bangunmalam",
+     "title": {
+      "en": "Zikr when you wake at night",
+      "ms": "Zikir ketika terjaga malam"
+     },
+     "arabic": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ، رَبِّ اغْفِرْ لِي",
+     "translit": "La ilaha illallahu wahdahu la sharika lah, lahul mulku wa lahul hamd, wa huwa 'ala kulli shai'in qadir, subhanallah, walhamdulillah, wa la ilaha illallah, wallahu akbar, wa la hawla wa la quwwata illa billahil 'aliyyil 'azim, rabbighfirli",
+     "meaning": {
+      "en": "There is no god but Allah alone, with no partner. His is the dominion and the praise, and He is able to do all things. Glory be to Allah, praise be to Allah, there is no god but Allah, Allah is most great, there is no might or power except with Allah, the Exalted, the Mighty. My Lord, forgive me.",
+      "ms": "Tiada Tuhan selain Allah Yang Esa, tiada sekutu bagi-Nya. Milik-Nya kerajaan dan segala puji, dan Dia Maha Berkuasa atas segala sesuatu. Maha Suci Allah, segala puji bagi Allah, tiada Tuhan selain Allah, Allah Maha Besar. Tiada daya dan kekuatan kecuali dengan Allah Yang Maha Tinggi lagi Maha Agung. Ya Tuhanku, ampunilah aku."
+     },
+     "source": {
+      "en": "Ibn Majah 3878; similar wording in Sahih al-Bukhari 1154",
+      "ms": "Ibnu Majah 3878; lafaz hampir sama dalam Sahih al-Bukhari 1154"
+     },
+     "review": true
     }
    ]
   },
@@ -1552,6 +1886,459 @@
       "ms": "Ulama berbeza pendapat tentang kekuatan hadis ini: Tirmizi menilainya hasan gharib, manakala yang lain seperti al-Albani menilainya daif."
      },
      "review": true
+    },
+    {
+     "id": "s-hayyqayyum",
+     "title": {
+      "en": "Set right all my affairs",
+      "ms": "Perbaiki segala urusanku"
+     },
+     "arabic": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ، أَصْلِحْ لِي شَأْنِي كُلَّهُ، وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ",
+     "translit": "Ya Hayyu ya Qayyum, bi-rahmatika astaghith, aslih li sha'ni kullah, wa la takilni ila nafsi tarfata 'ain",
+     "meaning": {
+      "en": "O Living, O Sustainer, I seek help in Your mercy. Rectify all my affairs and do not entrust me to myself even for the blink of an eye.",
+      "ms": "Wahai Yang Maha Hidup, Yang Maha Berdiri Sendiri, dengan rahmat-Mu aku memohon pertolongan. Perbaikilah segala urusanku dan jangan serahkan aku kepada diriku walau sekelip mata."
+     },
+     "source": {
+      "en": "an-Nasa'i, as-Sunan al-Kubra 10330; al-Hakim",
+      "ms": "an-Nasa'i, as-Sunan al-Kubra 10330; al-Hakim"
+     },
+     "note": {
+      "en": "Read morning and evening.",
+      "ms": "Dibaca pagi dan petang."
+     },
+     "review": true
+    },
+    {
+     "id": "s-arju",
+     "title": {
+      "en": "When you feel distressed",
+      "ms": "Ketika dalam kesusahan"
+     },
+     "arabic": "اللَّهُمَّ رَحْمَتَكَ أَرْجُو، فَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ، وَأَصْلِحْ لِي شَأْنِي كُلَّهُ، لَا إِلَهَ إِلَّا أَنْتَ",
+     "translit": "Allahumma rahmataka arju, fala takilni ila nafsi tarfata 'ain, wa aslih li sha'ni kullah, la ilaha illa ant",
+     "meaning": {
+      "en": "O Allah, I hope for Your mercy. Do not leave me to myself even for the blink of an eye, and set right all my affairs. There is no god but You.",
+      "ms": "Ya Allah, rahmat-Mu aku harapkan, maka janganlah Engkau serahkan aku kepada diriku walau sekelip mata, dan perbaikilah segala urusanku. Tiada Tuhan selain Engkau."
+     },
+     "source": {
+      "en": "Abu Dawud 5090",
+      "ms": "Abu Dawud 5090"
+     },
+     "review": true
+    },
+    {
+     "id": "s-karb",
+     "title": {
+      "en": "In times of distress",
+      "ms": "Ketika ditimpa kesusahan"
+     },
+     "arabic": "لَا إِلَهَ إِلَّا اللَّهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ السَّمَاوَاتِ وَرَبُّ الْأَرْضِ وَرَبُّ الْعَرْشِ الْكَرِيمِ",
+     "translit": "La ilaha illallahul 'azimul halim, la ilaha illallahu rabbul 'arshil 'azim, la ilaha illallahu rabbus samawati wa rabbul ardi wa rabbul 'arshil karim",
+     "meaning": {
+      "en": "There is no god but Allah, the Mighty, the Forbearing. There is no god but Allah, Lord of the Mighty Throne. There is no god but Allah, Lord of the heavens, Lord of the earth and Lord of the Noble Throne.",
+      "ms": "Tiada Tuhan selain Allah Yang Maha Agung, Maha Santun; tiada Tuhan selain Allah, Tuhan Arasy yang agung; tiada Tuhan selain Allah, Tuhan langit, Tuhan bumi dan Tuhan Arasy yang mulia."
+     },
+     "source": {
+      "en": "Sahih al-Bukhari 6346",
+      "ms": "Sahih al-Bukhari 6346"
+     },
+     "review": true
+    },
+    {
+     "id": "s-abduka",
+     "title": {
+      "en": "For worry and sadness",
+      "ms": "Ketika runsing dan sedih"
+     },
+     "arabic": "اللَّهُمَّ إِنِّي عَبْدُكَ، ابْنُ عَبْدِكَ، ابْنُ أَمَتِكَ، نَاصِيَتِي بِيَدِكَ، مَاضٍ فِيَّ حُكْمُكَ، عَدْلٌ فِيَّ قَضَاؤُكَ، أَسْأَلُكَ بِكُلِّ اسْمٍ هُوَ لَكَ، سَمَّيْتَ بِهِ نَفْسَكَ، أَوْ أَنْزَلْتَهُ فِي كِتَابِكَ، أَوْ عَلَّمْتَهُ أَحَدًا مِنْ خَلْقِكَ، أَوِ اسْتَأْثَرْتَ بِهِ فِي عِلْمِ الْغَيْبِ عِنْدَكَ، أَنْ تَجْعَلَ الْقُرْآنَ رَبِيعَ قَلْبِي، وَنُورَ بَصَرِي، وَجَلَاءَ حُزْنِي، وَذَهَابَ هَمِّي",
+     "translit": "Allahumma inni 'abduka ibnu 'abdika ibnu amatik, nasiyati biyadik, madin fiyya hukmuk, 'adlun fiyya qada'uk, as'aluka bikullismin huwa lak, sammaita bihi nafsak, aw anzaltahu fi kitabik, aw 'allamtahu ahadan min khalqik, awista'tharta bihi fi 'ilmil ghaibi 'indak, an taj'alal Qur'ana rabi'a qalbi, wa nura basari, wa jala'a huzni, wa dhahaba hammi",
+     "meaning": {
+      "en": "O Allah, I am Your servant, son of Your servant, son of Your bondmaid. My forelock is in Your hand, Your judgment upon me is done, Your decree over me is just. I ask You by every name that is Yours to make the Quran the spring of my heart, the light of my sight, the departure of my sadness and the release of my anxiety.",
+      "ms": "Ya Allah, aku hamba-Mu, anak hamba lelaki-Mu, anak hamba perempuan-Mu. Diriku di tangan-Mu, hukum-Mu berlaku ke atasku, ketentuan-Mu adil terhadapku. Aku memohon dengan setiap nama milik-Mu, yang Engkau namakan diri-Mu dengannya, atau Engkau turunkan dalam kitab-Mu, atau Engkau ajarkan kepada seseorang dari makhluk-Mu, atau Engkau simpan dalam ilmu ghaib di sisi-Mu, agar Engkau jadikan Al-Quran penyejuk hatiku, cahaya penglihatanku, penghilang kesedihanku dan pelenyap kerunsinganku."
+     },
+     "source": {
+      "en": "Musnad Ahmad 3712",
+      "ms": "Musnad Ahmad 3712"
+     },
+     "review": true
+    },
+    {
+     "id": "s-huda",
+     "title": {
+      "en": "Guidance, piety, chastity and contentment",
+      "ms": "Petunjuk, takwa, iffah dan kecukupan"
+     },
+     "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى",
+     "translit": "Allahumma inni as'alukal huda wat tuqa wal 'afafa wal ghina",
+     "meaning": {
+      "en": "O Allah, I ask You for guidance, piety, chastity and sufficiency.",
+      "ms": "Ya Allah, aku memohon kepada-Mu petunjuk, ketakwaan, kesucian diri dan kecukupan."
+     },
+     "source": {
+      "en": "Sahih Muslim 2721; Tirmidhi 3489",
+      "ms": "Sahih Muslim 2721; Tirmizi 3489"
+     },
+     "review": true
+    },
+    {
+     "id": "s-akhlaq",
+     "title": {
+      "en": "For good character",
+      "ms": "Memohon akhlak yang baik"
+     },
+     "arabic": "اللَّهُمَّ اهْدِنِي لِأَحْسَنِ الْأَخْلَاقِ، لَا يَهْدِي لِأَحْسَنِهَا إِلَّا أَنْتَ، وَاصْرِفْ عَنِّي سَيِّئَهَا، لَا يَصْرِفُ عَنِّي سَيِّئَهَا إِلَّا أَنْتَ",
+     "translit": "Allahummahdini li ahsanil akhlaq, la yahdi li ahsaniha illa ant, wasrif 'anni sayyi'aha, la yasrifu 'anni sayyi'aha illa ant",
+     "meaning": {
+      "en": "O Allah, guide me to the best morals, none guides to them except You. Turn me away from bad morals, none turns them from me except You.",
+      "ms": "Ya Allah, tunjukkanlah aku kepada akhlak yang terbaik, tiada yang menunjukkannya kecuali Engkau. Jauhkanlah aku dari akhlak yang buruk, tiada yang menjauhkannya kecuali Engkau."
+     },
+     "source": {
+      "en": "Sahih Muslim 771 (part of a longer dua)",
+      "ms": "Sahih Muslim 771 (sebahagian daripada doa yang lebih panjang)"
+     },
+     "review": true
+    },
+    {
+     "id": "s-munkarat",
+     "title": {
+      "en": "Protection from bad character",
+      "ms": "Dijauhkan dari akhlak buruk"
+     },
+     "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ مُنْكَرَاتِ الْأَخْلَاقِ وَالْأَعْمَالِ وَالْأَهْوَاءِ",
+     "translit": "Allahumma inni a'udhu bika min munkaratil-akhlaqi wal-a'mali wal-ahwa'",
+     "meaning": {
+      "en": "O Allah, I seek refuge with You from bad character, bad deeds and bad desires.",
+      "ms": "Ya Allah, aku berlindung kepada-Mu dari akhlak, amalan dan hawa nafsu yang mungkar."
+     },
+     "source": {
+      "en": "Tirmidhi 3591",
+      "ms": "Tirmizi 3591"
+     },
+     "review": true
+    },
+    {
+     "id": "s-hubbaka",
+     "title": {
+      "en": "For the love of Allah",
+      "ms": "Memohon cinta Allah"
+     },
+     "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ حُبَّكَ، وَحُبَّ مَنْ يُحِبُّكَ، وَالْعَمَلَ الَّذِي يُبَلِّغُنِي حُبَّكَ",
+     "translit": "Allahumma inni as'aluka hubbak, wa hubba man yuhibbuk, wal 'amalal ladhi yuballighuni hubbak",
+     "meaning": {
+      "en": "O Allah, I ask You for Your love, the love of those who love You, and deeds that bring me to Your love.",
+      "ms": "Ya Allah, aku memohon cinta-Mu, cinta orang yang mencintai-Mu, dan amalan yang menyampaikan aku kepada cinta-Mu."
+     },
+     "source": {
+      "en": "Tirmidhi 3490 (part of a longer dua)",
+      "ms": "Tirmizi 3490 (sebahagian daripada doa yang lebih panjang)"
+     },
+     "note": {
+      "en": "Scholars differ on how strong this hadith is: Tirmidhi graded it hasan gharib, while al-Albani graded it weak.",
+      "ms": "Ulama berbeza pendapat tentang kekuatan hadis ini: Tirmizi menilainya hasan gharib, manakala al-Albani menilainya daif."
+     },
+     "review": true
+    },
+    {
+     "id": "s-ainni",
+     "title": {
+      "en": "For Allah's help",
+      "ms": "Memohon pertolongan Allah"
+     },
+     "arabic": "رَبِّ أَعِنِّي وَلَا تُعِنْ عَلَيَّ، وَانْصُرْنِي وَلَا تَنْصُرْ عَلَيَّ، وَامْكُرْ لِي وَلَا تَمْكُرْ عَلَيَّ، وَاهْدِنِي وَيَسِّرِ الْهُدَى لِي، وَانْصُرْنِي عَلَى مَنْ بَغَى عَلَيَّ",
+     "translit": "Rabbi a'inni wa la tu'in 'alayya, wansurni wa la tansur 'alayya, wamkur li wa la tamkur 'alayya, wahdini wa yassiril huda li, wansurni 'ala man bagha 'alayya",
+     "meaning": {
+      "en": "My Lord, aid me and do not aid against me, grant me victory and not over me, plan for me and not against me, guide me and make guidance easy for me, and help me against those who transgress against me.",
+      "ms": "Ya Tuhanku, bantulah aku dan jangan bantu orang yang menentangku. Tolonglah aku dan jangan menangkan mereka ke atasku. Aturkanlah untukku dan bukan terhadapku. Berilah aku petunjuk dan mudahkanlah petunjuk itu bagiku, dan tolonglah aku menghadapi orang yang menzalimiku."
+     },
+     "source": {
+      "en": "Tirmidhi 3551 (part of a longer dua)",
+      "ms": "Tirmizi 3551 (sebahagian daripada doa yang lebih panjang)"
+     },
+     "review": true
+    },
+    {
+     "id": "s-ainni2",
+     "title": {
+      "en": "To remember and thank Allah",
+      "ms": "Untuk mengingati dan mensyukuri Allah"
+     },
+     "arabic": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+     "translit": "Allahumma a'inni 'ala dhikrika wa shukrika wa husni 'ibadatik",
+     "meaning": {
+      "en": "O Allah, help me to remember You, to thank You and to worship You well.",
+      "ms": "Ya Allah, tolonglah aku agar selalu mengingati-Mu, bersyukur kepada-Mu dan memperelok ibadah kepada-Mu."
+     },
+     "source": {
+      "en": "Abu Dawud 1522",
+      "ms": "Abu Dawud 1522"
+     },
+     "note": {
+      "en": "Read at the end of every prayer.",
+      "ms": "Dibaca di penghujung setiap solat."
+     },
+     "review": true
+    },
+    {
+     "id": "s-nur",
+     "title": {
+      "en": "Dua for light",
+      "ms": "Doa memohon cahaya"
+     },
+     "arabic": "اللَّهُمَّ اجْعَلْ فِي قَلْبِي نُورًا، وَفِي بَصَرِي نُورًا، وَفِي سَمْعِي نُورًا، وَعَنْ يَمِينِي نُورًا، وَعَنْ يَسَارِي نُورًا، وَفَوْقِي نُورًا، وَتَحْتِي نُورًا، وَأَمَامِي نُورًا، وَخَلْفِي نُورًا، وَاجْعَلْ لِي نُورًا",
+     "translit": "Allahummaj'al fi qalbi nura, wa fi basari nura, wa fi sam'i nura, wa 'an yamini nura, wa 'an yasari nura, wa fauqi nura, wa tahti nura, wa amami nura, wa khalfi nura, waj'al li nura",
+     "meaning": {
+      "en": "O Allah, place light in my heart, my sight and my hearing, light on my right and left, above and beneath me, before and behind me, and make light for me.",
+      "ms": "Ya Allah, jadikanlah cahaya di hatiku, penglihatanku dan pendengaranku, cahaya di kanan dan kiriku, di atas dan di bawahku, di hadapan dan di belakangku, dan jadikanlah cahaya untukku."
+     },
+     "source": {
+      "en": "Sahih al-Bukhari 6316; similar wording in Sahih Muslim 763",
+      "ms": "Sahih al-Bukhari 6316; lafaz hampir sama dalam Sahih Muslim 763"
+     },
+     "review": true
+    },
+    {
+     "id": "s-musibati",
+     "title": {
+      "en": "After a loss",
+      "ms": "Ketika ditimpa kehilangan"
+     },
+     "arabic": "اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي، وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
+     "translit": "Allahumma'jurni fi musibati, wa akhlif li khairan minha",
+     "meaning": {
+      "en": "O Allah, reward me in my calamity and give me something better in its place.",
+      "ms": "Ya Allah, berilah pahala kepadaku dalam musibahku dan gantikanlah untukku yang lebih baik daripadanya."
+     },
+     "source": {
+      "en": "Sahih Muslim 918",
+      "ms": "Sahih Muslim 918"
+     },
+     "review": true
+    }
+   ]
+  },
+  {
+   "id": "quran",
+   "name": {
+    "en": "Duas from the Quran",
+    "ms": "Doa dari Al-Quran"
+   },
+   "items": [
+    {
+     "id": "v-3-8",
+     "title": {
+      "en": "For a heart that stays guided",
+      "ms": "Hati yang tetap dalam petunjuk"
+     },
+     "arabic": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةًۚ إِنَّكَ أَنتَ ٱلْوَهَّابُ",
+     "translit": "Rabbana la tuzigh qulubana ba'da idh hadaitana wa hab lana min ladunka rahmah, innaka antal-Wahhab",
+     "meaning": {
+      "en": "Our Lord, do not let our hearts turn away after You have guided us, and grant us mercy from Yourself. You are the Bestower.",
+      "ms": "Wahai Tuhan kami! Janganlah Engkau memesongkan hati kami sesudah Engkau beri petunjuk kepada kami, dan kurniakanlah kepada kami limpah rahmat dari sisiMu; sesungguhnya Engkau jualah Tuhan Yang melimpah-limpah pemberianNya."
+     },
+     "source": {
+      "en": "Quran, Ali 'Imran 3:8",
+      "ms": "Al-Quran, Ali 'Imran 3:8 (terjemahan Basmeih)"
+     },
+     "review": true
+    },
+    {
+     "id": "v-5-114",
+     "title": {
+      "en": "Dua of Prophet Isa for provision",
+      "ms": "Doa Nabi Isa memohon rezeki"
+     },
+     "arabic": "ٱللَّهُمَّ رَبَّنَآ أَنزِلْ عَلَيْنَا مَآئِدَةً مِّنَ ٱلسَّمَآءِ تَكُونُ لَنَا عِيدًا لِّأَوَّلِنَا وَءَاخِرِنَا وَءَايَةً مِّنكَۖ وَٱرْزُقْنَا وَأَنتَ خَيْرُ ٱلرَّٰزِقِينَ",
+     "translit": "Allahumma Rabbana anzil 'alaina ma'idatan minas-sama'i takunu lana 'idan li-awwalina wa akhirina wa ayatan mink, warzuqna wa anta khairur-raziqin",
+     "meaning": {
+      "en": "O Allah, our Lord, send down to us a table of food from heaven, to be a celebration for the first and the last of us and a sign from You. Provide for us, for You are the best of providers.",
+      "ms": "Ya Allah, Tuhan kami! Turunkanlah kiranya kepada kami satu hidangan dari langit, untuk menjadi hari raya bagi kami, iaitu bagi kami yang ada hari ini dan bagi orang-orang kami yang datang kemudian, dan sebagai satu tanda (mukjizat) daripadamu (yang menunjukkan kebesaran dan kekuasaanMu); dan kurniakanlah rezeki kepada kami, kerana Engkau jualah sebaik-baik Pemberi rezeki."
+     },
+     "source": {
+      "en": "Quran, Al-Ma'idah 5:114 (part of the verse)",
+      "ms": "Al-Quran, Al-Ma'idah 5:114 (sebahagian ayat, terjemahan Basmeih)"
+     },
+     "review": true
+    },
+    {
+     "id": "v-11-88",
+     "title": {
+      "en": "Success is only from Allah",
+      "ms": "Taufik hanya dari Allah"
+     },
+     "arabic": "وَمَا تَوْفِيقِيٓ إِلَّا بِٱللَّهِۚ عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ أُنِيبُ",
+     "translit": "Wa ma taufiqi illa billah, 'alaihi tawakkaltu wa ilaihi unib",
+     "meaning": {
+      "en": "My success is only through Allah. In Him I put my trust, and to Him I return.",
+      "ms": "Dan tiadalah aku akan beroleh taufik untuk menjayakannya melainkan dengan pertolongan Allah. Kepada Allah jualah aku berserah diri dan kepadaNyalah aku kembali."
+     },
+     "source": {
+      "en": "Quran, Hud 11:88 (part of the verse)",
+      "ms": "Al-Quran, Hud 11:88 (sebahagian ayat, terjemahan Basmeih)"
+     },
+     "review": true
+    },
+    {
+     "id": "v-12-101",
+     "title": {
+      "en": "Dua of Prophet Yusuf for a good end",
+      "ms": "Doa Nabi Yusuf untuk kesudahan yang baik"
+     },
+     "arabic": "رَبِّ قَدْ ءَاتَيْتَنِي مِنَ ٱلْمُلْكِ وَعَلَّمْتَنِي مِن تَأْوِيلِ ٱلْأَحَادِيثِۚ فَاطِرَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ أَنتَ وَلِيِّۦ فِي ٱلدُّنْيَا وَٱلْأٓخِرَةِۖ تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِٱلصَّٰلِحِينَ",
+     "translit": "Rabbi qad ataitani minal-mulki wa 'allamtani min ta'wilil-ahadith, fatiras-samawati wal-ard, anta waliyyi fid-dunya wal-akhirah, tawaffani musliman wa alhiqni bis-salihin",
+     "meaning": {
+      "en": "My Lord, You have given me power and taught me the meaning of dreams. Creator of the heavens and the earth, You are my protector in this world and the next. Let me die as a Muslim and join me with the righteous.",
+      "ms": "Wahai Tuhanku! Sesungguhnya Engkau telah mengurniakan daku sebahagian dari kekuasaan (pemerintahan) dan mengajarku sebahagian dari ilmu tafsiran mimpi. Wahai Tuhan yang menciptakan langit dan bumi Engkau Penguasa dan Pelindungku di dunia dan di akhirat; sempurnakanlah ajalku (ketika mati) dalam keadaan Islam, dan hubungkanlah daku dengan orang-orang yang soleh."
+     },
+     "source": {
+      "en": "Quran, Yusuf 12:101",
+      "ms": "Al-Quran, Yusuf 12:101 (terjemahan Basmeih)"
+     },
+     "review": true
+    },
+    {
+     "id": "v-18-10",
+     "title": {
+      "en": "Dua of the youths in the cave",
+      "ms": "Doa pemuda Ashabul Kahfi"
+     },
+     "arabic": "رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا",
+     "translit": "Rabbana atina min ladunka rahmah, wa hayyi' lana min amrina rashada",
+     "meaning": {
+      "en": "Our Lord, grant us mercy from Yourself and guide us rightly in our affair.",
+      "ms": "Wahai Tuhan kami! Kurniakanlah kami rahmat dari sisiMu, dan berilah kemudahan-kemudahan serta pimpinan kepada kami untuk keselamatan ugama kami."
+     },
+     "source": {
+      "en": "Quran, Al-Kahf 18:10 (part of the verse)",
+      "ms": "Al-Quran, Al-Kahf 18:10 (sebahagian ayat, terjemahan Basmeih)"
+     },
+     "review": true
+    },
+    {
+     "id": "v-20-29",
+     "title": {
+      "en": "Dua of Prophet Musa for a helper",
+      "ms": "Doa Nabi Musa memohon pembantu"
+     },
+     "arabic": "وَٱجْعَل لِّي وَزِيرًا مِّنْ أَهْلِي ۝ هَٰرُونَ أَخِي ۝ ٱشْدُدْ بِهِۦٓ أَزْرِي ۝ وَأَشْرِكْهُ فِيٓ أَمْرِي ۝ كَيْ نُسَبِّحَكَ كَثِيرًا ۝ وَنَذْكُرَكَ كَثِيرًا",
+     "translit": "Waj'al li waziran min ahli, Haruna akhi, ushdud bihi azri, wa ashrik-hu fi amri, kai nusabbihaka kathira, wa nadhkuraka kathira",
+     "meaning": {
+      "en": "Give me a helper from my family, Harun, my brother. Strengthen me through him and let him share my task, so that we may glorify You much and remember You much.",
+      "ms": "Dan jadikanlah bagiku, seorang penyokong dari keluargaku. Iaitu Harun saudaraku. Kuatkanlah dengan sokongannya, pendirianku. Dan jadikanlah dia turut campur bertanggungjawab dalam urusanku. Supaya kami sentiasa beribadat dan memujiMu. Dan (supaya) kami sentiasa menyebut dan mengingatiMu."
+     },
+     "source": {
+      "en": "Quran, Taha 20:29-34",
+      "ms": "Al-Quran, Taha 20:29-34 (terjemahan Basmeih)"
+     },
+     "review": true
+    },
+    {
+     "id": "v-27-19",
+     "title": {
+      "en": "Dua of Prophet Sulaiman to be grateful",
+      "ms": "Doa syukur Nabi Sulaiman"
+     },
+     "arabic": "رَبِّ أَوْزِعْنِيٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِيٓ أَنْعَمْتَ عَلَيَّ وَعَلَىٰ وَٰلِدَيَّ وَأَنْ أَعْمَلَ صَٰلِحًا تَرْضَىٰهُ وَأَدْخِلْنِي بِرَحْمَتِكَ فِي عِبَادِكَ ٱلصَّٰلِحِينَ",
+     "translit": "Rabbi awzi'ni an ashkura ni'matakal-lati an'amta 'alayya wa 'ala walidayya wa an a'mala salihan tardahu wa adkhilni birahmatika fi 'ibadikas-salihin",
+     "meaning": {
+      "en": "My Lord, inspire me to be thankful for the favours You have given me and my parents, and to do good deeds that please You. Admit me by Your mercy among Your righteous servants.",
+      "ms": "Wahai Tuhanku, ilhamkanlah daku supaya tetap bersyukur akan nikmatMu yang Engkau kurniakan kepadaku dan kepada ibu bapaku, dan supaya aku tetap mengerjakan amal soleh yang Engkau redai; dan masukkanlah daku - dengan limpah rahmatMu - dalam kumpulan hamba-hambaMu yang soleh."
+     },
+     "source": {
+      "en": "Quran, An-Naml 27:19 (part of the verse)",
+      "ms": "Al-Quran, An-Naml 27:19 (sebahagian ayat, terjemahan Basmeih)"
+     },
+     "review": true
+    },
+    {
+     "id": "v-38-35",
+     "title": {
+      "en": "Dua of Prophet Sulaiman",
+      "ms": "Doa Nabi Sulaiman"
+     },
+     "arabic": "رَبِّ ٱغْفِرْ لِي وَهَبْ لِي مُلْكًا لَّا يَنۢبَغِي لِأَحَدٍ مِّنۢ بَعْدِيٓۖ إِنَّكَ أَنتَ ٱلْوَهَّابُ",
+     "translit": "Rabbighfir li wa hab li mulkan la yanbaghi li-ahadin min ba'di, innaka antal-Wahhab",
+     "meaning": {
+      "en": "My Lord, forgive me and grant me a kingdom that no one after me will have. You are the Bestower.",
+      "ms": "Wahai Tuhanku! Ampunkanlah kesilapanku, dan kurniakanlah kepadaku sebuah kerajaan (yang tidak ada taranya dan) yang tidak akan ada pada sesiapapun kemudian daripadaku; sesungguhnya Engkaulah yang sentiasa Melimpah kurniaNya."
+     },
+     "source": {
+      "en": "Quran, Sad 38:35 (part of the verse)",
+      "ms": "Al-Quran, Sad 38:35 (sebahagian ayat, terjemahan Basmeih)"
+     },
+     "review": true
+    },
+    {
+     "id": "v-66-8",
+     "title": {
+      "en": "For light and forgiveness",
+      "ms": "Memohon cahaya dan keampunan"
+     },
+     "arabic": "رَبَّنَآ أَتْمِمْ لَنَا نُورَنَا وَٱغْفِرْ لَنَآۖ إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+     "translit": "Rabbana atmim lana nurana waghfir lana, innaka 'ala kulli shai'in qadir",
+     "meaning": {
+      "en": "Our Lord, complete our light for us and forgive us. You have power over all things.",
+      "ms": "Wahai Tuhan kami! Sempurnakanlah bagi kami cahaya kami, dan limpahkanlah keampunan kepada kami; sesungguhnya Engkau Maha Kuasa atas tiap-tiap sesuatu."
+     },
+     "source": {
+      "en": "Quran, At-Tahrim 66:8 (part of the verse)",
+      "ms": "Al-Quran, At-Tahrim 66:8 (sebahagian ayat, terjemahan Basmeih)"
+     },
+     "review": true
+    },
+    {
+     "id": "v-66-11",
+     "title": {
+      "en": "For a house in Paradise",
+      "ms": "Memohon rumah di syurga"
+     },
+     "arabic": "رَبِّ ٱبْنِ لِي عِندَكَ بَيْتًا فِي ٱلْجَنَّةِ",
+     "translit": "Rabbibni li 'indaka baitan fil-jannah",
+     "meaning": {
+      "en": "My Lord, build for me a house near You in Paradise.",
+      "ms": "Wahai Tuhanku! Binalah untukku sebuah rumah di sisiMu dalam Syurga."
+     },
+     "source": {
+      "en": "Quran, At-Tahrim 66:11 (part of the verse)",
+      "ms": "Al-Quran, At-Tahrim 66:11 (sebahagian ayat, terjemahan Basmeih)"
+     },
+     "review": true
+    },
+    {
+     "id": "v-2-284",
+     "title": {
+      "en": "The last verses of Al-Baqarah",
+      "ms": "Ayat-ayat akhir Al-Baqarah"
+     },
+     "arabic": "لِّلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلْأَرْضِۗ وَإِن تُبْدُواْ مَا فِيٓ أَنفُسِكُمْ أَوْ تُخْفُوهُ يُحَاسِبْكُم بِهِ ٱللَّهُۖ فَيَغْفِرُ لِمَن يَشَآءُ وَيُعَذِّبُ مَن يَشَآءُۗ وَٱللَّهُ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ ۝ ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيْهِ مِن رَّبِّهِۦ وَٱلْمُؤْمِنُونَۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّن رُّسُلِهِۦۚ وَقَالُواْ سَمِعْنَا وَأَطَعْنَاۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ ٱلْمَصِيرُ ۝ لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَاۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْۗ رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَاۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَاۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
+     "translit": "Lillahi ma fis-samawati wa ma fil-ard, wa in tubdu ma fi anfusikum aw tukhfuhu yuhasibkum bihillah, fa yaghfiru limay-yasha'u wa yu'adhdhibu may-yasha', wallahu 'ala kulli shai'in qadir. Amanar-rasulu bima unzila ilaihi mir-rabbihi wal-mu'minun, kullun amana billahi wa mala'ikatihi wa kutubihi wa rusulih, la nufarriqu baina ahadim-mir-rusulih, wa qalu sami'na wa ata'na ghufranaka rabbana wa ilaikal-masir. La yukallifullahu nafsan illa wus'aha, laha ma kasabat wa 'alaiha maktasabat, rabbana la tu'akhidhna in nasina aw akhta'na, rabbana wa la tahmil 'alaina isran kama hamaltahu 'alal-ladhina min qablina, rabbana wa la tuhammilna ma la taqata lana bih, wa'fu 'anna waghfir lana warhamna, anta maulana fansurna 'alal-qaumil-kafirin",
+     "meaning": {
+      "en": "To Allah belongs all that is in the heavens and the earth. Whether you show what is in your hearts or hide it, Allah will call you to account for it. He forgives whom He wills and punishes whom He wills, and He has power over all things. The Messenger believes in what was sent down to him from his Lord, and so do the believers. They all believe in Allah, His angels, His books and His messengers. They say: We make no distinction between any of His messengers. We hear and obey. Forgive us, our Lord. To You is the return. Allah does not burden anyone with more than they can bear. Each has the good they earned and bears the wrong they did. Our Lord, do not blame us if we forget or make a mistake. Do not place on us a burden like the one You placed on those before us. Do not burden us with more than we can carry. Pardon us, forgive us and have mercy on us. You are our protector, so help us against the disbelieving people.",
+      "ms": "Segala yang ada di langit dan yang ada di bumi adalah kepunyaan Allah. Dan jika kamu melahirkan apa yang ada di dalam hati kamu atau kamu memyembunyikannya, nescaya Allah akan menghitung dan menyatakannya kepada kamu. Kemudian Ia mengampunkan bagi sesiapa yang dikehendakiNya dan menyeksa sesiapa yang dikehendakiNya (menurut undang-undang peraturanNya) Dan (ingatlah), Allah Maha Kuasa atas tiap-tiap sesuatu. Rasulullah telah beriman kepada apa yang diturunkan kepadanya dari Tuhannya, dan juga orang-orang yang beriman; semuanya beriman kepada Allah, dan Malaikat-malaikatNya, dan Kitab-kitabNya, dan Rasul-rasulNya. (Mereka berkata): \"Kami tidak membezakan antara seorang dengan yang lain Rasul-rasulnya\". Mereka berkata lagi: Kami dengar dan kami taat (kami pohonkan) keampunanMu wahai Tuhan kami, dan kepadaMu jualah tempat kembali. Allah tidak memberati seseorang melainkan apa yang terdaya olehnya. Ia mendapat pahala kebaikan yang diusahakannya, dan ia juga menanggung dosa kejahatan yang diusahakannya. (Mereka berdoa dengan berkata): \"Wahai Tuhan kami! Janganlah Engkau mengirakan kami salah jika kami lupa atau kami tersalah. Wahai Tuhan kami! Janganlah Engkau bebankan kepada kami bebanan yang berat sebagaimana yang telah Engkau bebankan kepada orang-orang yang terdahulu daripada kami. Wahai Tuhan kami! Janganlah Engkau pikulkan kepada kami apa yang kami tidak terdaya memikulnya. Dan maafkanlah kesalahan kami, serta ampunkanlah dosa kami, dan berilah rahmat kepada kami. Engkaulah Penolong kami; oleh itu, tolonglah kami untuk mencapai kemenangan terhadap kaum-kaum yang kafir.\""
+     },
+     "source": {
+      "en": "Quran, Al-Baqarah 2:284-286",
+      "ms": "Al-Quran, Al-Baqarah 2:284-286 (terjemahan Basmeih)"
+     },
+     "review": true
+    },
+    {
+     "id": "v-3-26",
+     "title": {
+      "en": "Owner of all power",
+      "ms": "Pemilik segala kuasa"
+     },
+     "arabic": "ٱللَّهُمَّ مَٰلِكَ ٱلْمُلْكِ تُؤْتِي ٱلْمُلْكَ مَن تَشَآءُ وَتَنزِعُ ٱلْمُلْكَ مِمَّن تَشَآءُ وَتُعِزُّ مَن تَشَآءُ وَتُذِلُّ مَن تَشَآءُۖ بِيَدِكَ ٱلْخَيْرُۖ إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ ۝ تُولِجُ ٱلَّيْلَ فِي ٱلنَّهَارِ وَتُولِجُ ٱلنَّهَارَ فِي ٱلَّيْلِۖ وَتُخْرِجُ ٱلْحَيَّ مِنَ ٱلْمَيِّتِ وَتُخْرِجُ ٱلْمَيِّتَ مِنَ ٱلْحَيِّۖ وَتَرْزُقُ مَن تَشَآءُ بِغَيْرِ حِسَابٍ",
+     "translit": "Allahumma malikal-mulki tu'til-mulka man tasha'u wa tanzi'ul-mulka mimman tasha', wa tu'izzu man tasha'u wa tudhillu man tasha', biyadikal-khair, innaka 'ala kulli shai'in qadir. Tulijul-laila fin-nahari wa tulijun-nahara fil-lail, wa tukhrijul-hayya minal-mayyiti wa tukhrijul-mayyita minal-hayy, wa tarzuqu man tasha'u bighairi hisab",
+     "meaning": {
+      "en": "O Allah, Owner of all power, You give power to whom You will and take it from whom You will. You honour whom You will and humble whom You will. All good is in Your hand, and You have power over all things. You make the night enter the day and the day enter the night. You bring the living from the dead and the dead from the living, and You provide for whom You will without limit.",
+      "ms": "Wahai Tuhan yang mempunyai kuasa pemerintahan! Engkaulah yang memberi kuasa pemerintahan kepada sesiapa yang Engkau kehendaki, dan Engkaulah yang mencabut kuasa pemerintahan dari sesiapa yang Engkau kehendaki. Engkaulah juga yang memuliakan sesiapa yang Engkau kehendaki, dan Engkaulah yang menghina sesiapa yang Engkau kehendaki. Dalam kekuasaan Engkaulah sahaja adanya segala kebaikan. Sesungguhnya Engkau Maha Kuasa atas tiap-tiap sesuatu. Engkaulah (wahai Tuhan) yang memasukkan waktu malam ke dalam waktu siang, dan Engkaulah yang memasukkan waktu siang ke dalam waktu malam. Engkaulah juga yang mengeluarkan sesuatu yang hidup dari benda yang mati, dan Engkaulah yang mengeluarkan benda yang mati dari sesuatu yang hidup. Engkau jualah yang memberi rezeki kepada sesiapa yang Engkau kehendaki, dengan tiada hitungan hisabnya."
+     },
+     "source": {
+      "en": "Quran, Ali 'Imran 3:26-27 (part of the verse)",
+      "ms": "Al-Quran, Ali 'Imran 3:26-27 (sebahagian ayat, terjemahan Basmeih)"
+     },
+     "review": true
     }
    ]
   },
@@ -1577,6 +2364,28 @@
      "source": {
       "en": "Tirmidhi 3475",
       "ms": "Tirmizi 3475"
+     },
+     "review": true
+    },
+    {
+     "id": "s-mannan",
+     "title": {
+      "en": "Asking by Allah's greatest name",
+      "ms": "Memohon dengan nama Allah yang agung"
+     },
+     "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَنَّ لَكَ الْحَمْدَ، لَا إِلَهَ إِلَّا أَنْتَ الْمَنَّانُ، بَدِيعُ السَّمَاوَاتِ وَالْأَرْضِ، يَا ذَا الْجَلَالِ وَالْإِكْرَامِ، يَا حَيُّ يَا قَيُّومُ",
+     "translit": "Allahumma inni as'aluka bi-anna lakal hamd, la ilaha illa antal Mannan, badi'us samawati wal ard, ya dhal jalali wal ikram, ya Hayyu ya Qayyum",
+     "meaning": {
+      "en": "O Allah, I ask You as all praise belongs to You. There is no god but You, the Bestower, Originator of the heavens and the earth, O Possessor of Majesty and Honour, O Ever-Living, O Sustainer.",
+      "ms": "Ya Allah, aku memohon kepada-Mu kerana bagi-Mu segala puji. Tiada Tuhan selain Engkau, Yang Maha Pemberi, Pencipta langit dan bumi, wahai Pemilik keagungan dan kemuliaan, wahai Yang Maha Hidup, Yang Maha Berdiri Sendiri."
+     },
+     "source": {
+      "en": "Abu Dawud 1495; Nasa'i 1300",
+      "ms": "Abu Dawud 1495; Nasa'i 1300"
+     },
+     "note": {
+      "en": "Read this first, then ask for what you need.",
+      "ms": "Baca ini dahulu, kemudian mohonlah hajat anda."
      },
      "review": true
     }
@@ -1674,6 +2483,1585 @@
      "note": {
       "en": "This is a verse of the Quran to reflect on, not a dua.",
       "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-94-5",
+     "title": {
+      "en": "With hardship comes ease",
+      "ms": "Bersama kesukaran ada kemudahan"
+     },
+     "arabic": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+     "translit": "Fa inna ma'al-'usri yusra. Inna ma'al-'usri yusra",
+     "meaning": {
+      "en": "So truly, with hardship comes ease. Truly, with hardship comes ease.",
+      "ms": "Oleh itu, maka (tetapkanlah kepercayaanmu) bahawa sesungguhnya tiap-tiap kesukaran disertai kemudahan. (Sekali lagi ditegaskan): bahawa sesungguhnya tiap-tiap kesukaran disertai kemudahan."
+     },
+     "source": {
+      "en": "Quran, Ash-Sharh 94:5-6",
+      "ms": "Al-Quran, Ash-Sharh 94:5-6 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-65-2",
+     "title": {
+      "en": "A way out (Thousand Dinar verse)",
+      "ms": "Jalan keluar (Ayat Seribu Dinar)"
+     },
+     "arabic": "وَمَن يَتَّقِ ٱللَّهَ يَجْعَل لَّهُۥ مَخْرَجًا ۝ وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُۚ وَمَن يَتَوَكَّلْ عَلَى ٱللَّهِ فَهُوَ حَسْبُهُۥٓۚ إِنَّ ٱللَّهَ بَٰلِغُ أَمْرِهِۦۚ قَدْ جَعَلَ ٱللَّهُ لِكُلِّ شَيْءٍ قَدْرًا",
+     "translit": "Wa may-yattaqillaha yaj'al lahu makhraja, wa yarzuqhu min haithu la yahtasib, wa may-yatawakkal 'alallahi fa huwa hasbuh, innallaha balighu amrih, qad ja'alallahu likulli shai'in qadra",
+     "meaning": {
+      "en": "Whoever is mindful of Allah, He will make a way out for them and provide for them from where they do not expect. Whoever puts their trust in Allah, He is enough for them. Allah achieves His purpose. Allah has set a measure for everything.",
+      "ms": "Dan sesiapa yang bertaqwa kepada Allah (dengan mengerjakan suruhanNya dan meninggalkan laranganNya), nescaya Allah akan mengadakan baginya jalan keluar (dari segala perkara yang menyusahkannya). Serta memberinya rezeki dari jalan yang tidak terlintas di hatinya. Dan (Ingatlah), sesiapa berserah diri bulat-bulat kepada Allah, maka Allah cukuplah baginya (untuk menolong dan menyelamatkannya). Sesungguhnya Allah tetap melakukan segala perkara yang dikehendakiNya. Allah telahpun menentukan kadar dan masa bagi berlakunya tiap-tiap sesuatu."
+     },
+     "source": {
+      "en": "Quran, At-Talaq 65:2-3 (part of the verse)",
+      "ms": "Al-Quran, At-Talaq 65:2-3 (sebahagian ayat, terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-48-1",
+     "title": {
+      "en": "A clear victory",
+      "ms": "Kemenangan yang nyata"
+     },
+     "arabic": "إِنَّا فَتَحْنَا لَكَ فَتْحًا مُّبِينًا ۝ لِّيَغْفِرَ لَكَ ٱللَّهُ مَا تَقَدَّمَ مِن ذَنۢبِكَ وَمَا تَأَخَّرَ وَيُتِمَّ نِعْمَتَهُۥ عَلَيْكَ وَيَهْدِيَكَ صِرَٰطًا مُّسْتَقِيمًا ۝ وَيَنصُرَكَ ٱللَّهُ نَصْرًا عَزِيزًا",
+     "translit": "Inna fatahna laka fathan mubina. Liyaghfira lakallahu ma taqaddama min dhanbika wa ma ta'akhkhara wa yutimma ni'matahu 'alaika wa yahdiyaka siratan mustaqima. Wa yansurakallahu nasran 'aziza",
+     "meaning": {
+      "en": "We have given you a clear victory, so that Allah may forgive your past and future faults, complete His favour upon you, guide you to a straight path, and help you with mighty help.",
+      "ms": "Sesungguhnya Kami telah membuka bagi perjuanganmu (wahai Muhammad) satu jalan kemenangan yang jelas nyata. Kemenangan yang dengan sebabnya Allah mengampunkan salah dan silapmu yang telah lalu dan yang terkemudian, dan menyempurnakan nikmatNya kepadamu, serta menambahkanmu hidayah ke jalan yang lurus (dalam mengembangkan Islam dan melaksanakan hukum-hukumnya). Dan dengan sebabnya Allah memberikanmu pertolongan (untuk mencapai kejayaan) dengan sepunuh-penuh dan sehandal-handal pertolongan (yang tidak ada bandingannya)."
+     },
+     "source": {
+      "en": "Quran, Al-Fath 48:1-3",
+      "ms": "Al-Quran, Al-Fath 48:1-3 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-40-44",
+     "title": {
+      "en": "I entrust my affair to Allah",
+      "ms": "Aku serahkan urusanku kepada Allah"
+     },
+     "arabic": "وَأُفَوِّضُ أَمْرِيٓ إِلَى ٱللَّهِۚ إِنَّ ٱللَّهَ بَصِيرُۢ بِٱلْعِبَادِ",
+     "translit": "Wa ufawwidu amri ilallah, innallaha basirum bil-'ibad",
+     "meaning": {
+      "en": "I entrust my affair to Allah. Allah sees all His servants.",
+      "ms": "Dan aku sentiasa menyerahkan urusanku bulat-bulat kepada Allah (untuk memeliharaku); sesungguhnya Allah Maha Melihat akan keadaan hamba-hambaNya."
+     },
+     "source": {
+      "en": "Quran, Ghafir 40:44 (part of the verse)",
+      "ms": "Al-Quran, Ghafir 40:44 (sebahagian ayat, terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-38-54",
+     "title": {
+      "en": "Provision that never ends",
+      "ms": "Rezeki yang tidak akan habis"
+     },
+     "arabic": "إِنَّ هَٰذَا لَرِزْقُنَا مَا لَهُۥ مِن نَّفَادٍ",
+     "translit": "Inna hadha larizquna ma lahu min nafad",
+     "meaning": {
+      "en": "This is Our provision, and it will never run out.",
+      "ms": "Sesungguhnya ini ialah pemberian Kami kepada kamu, pemberian yang tidak akan habis-habis."
+     },
+     "source": {
+      "en": "Quran, Sad 38:54",
+      "ms": "Al-Quran, Sad 38:54 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-42-19",
+     "title": {
+      "en": "Allah is gentle with His servants",
+      "ms": "Allah Maha Lembut kepada hamba-Nya"
+     },
+     "arabic": "ٱللَّهُ لَطِيفُۢ بِعِبَادِهِۦ يَرْزُقُ مَن يَشَآءُۖ وَهُوَ ٱلْقَوِيُّ ٱلْعَزِيزُ",
+     "translit": "Allahu latifum bi'ibadihi yarzuqu may-yasha', wa huwal-Qawiyyul-'Aziz",
+     "meaning": {
+      "en": "Allah is gentle with His servants. He provides for whom He wills, and He is the Strong, the Almighty.",
+      "ms": "Allah Maha Lembut tadbirNya (serta melimpah-limpah kebaikan dan belas kasihanNya) kepada hamba-hambaNya; Ia memberi rezeki kepada sesiapa yang dikehendakiNya (menurut peraturan yang telah ditetapkan), dan Dia lah Yang Maha Kuat, lagi Maha Kuasa."
+     },
+     "source": {
+      "en": "Quran, Ash-Shuraa 42:19",
+      "ms": "Al-Quran, Ash-Shuraa 42:19 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-71-10",
+     "title": {
+      "en": "Ask forgiveness and be blessed",
+      "ms": "Istighfar dan kelapangan rezeki"
+     },
+     "arabic": "فَقُلْتُ ٱسْتَغْفِرُواْ رَبَّكُمْ إِنَّهُۥ كَانَ غَفَّارًا ۝ يُرْسِلِ ٱلسَّمَآءَ عَلَيْكُم مِّدْرَارًا ۝ وَيُمْدِدْكُم بِأَمْوَٰلٍ وَبَنِينَ وَيَجْعَل لَّكُمْ جَنَّٰتٍ وَيَجْعَل لَّكُمْ أَنْهَٰرًا",
+     "translit": "Faqultus-taghfiru rabbakum innahu kana ghaffara. Yursilis-sama'a 'alaikum midrara. Wa yumdidkum bi-amwalin wa banina wa yaj'al lakum jannatin wa yaj'al lakum anhara",
+     "meaning": {
+      "en": "I said: Ask your Lord for forgiveness, He is ever forgiving. He will send you plenty of rain, increase you in wealth and children, and give you gardens and rivers.",
+      "ms": "Sehingga aku berkata (kepada mereka): Pohonkanlah ampun kepada Tuhan kamu, sesungguhnya adalah Ia Maha Pengampun. (Sekiranya kamu berbuat demikian), Ia akan menghantarkan hujan lebat mencurah-curah, kepada kamu. Dan Ia akan memberi kepada kamu dengan banyaknya harta kekayaan serta anak-pinak; dan Ia akan mengadakan bagi kamu kebun-kebun tanaman, serta mengadakan bagi kamu sungai-sungai (yang mengalir di dalamnya)."
+     },
+     "source": {
+      "en": "Quran, Nuh 71:10-12",
+      "ms": "Al-Quran, Nuh 71:10-12 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-14-7",
+     "title": {
+      "en": "Be thankful and receive more",
+      "ms": "Bersyukur, nikmat ditambah"
+     },
+     "arabic": "لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ",
+     "translit": "La'in shakartum la'azidannakum",
+     "meaning": {
+      "en": "If you are thankful, I will surely give you more.",
+      "ms": "Jika kamu bersyukur nescaya Aku akan tambahi nikmatKu kepada kamu."
+     },
+     "source": {
+      "en": "Quran, Ibrahim 14:7 (part of the verse)",
+      "ms": "Al-Quran, Ibrahim 14:7 (sebahagian ayat, terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-2-155",
+     "title": {
+      "en": "Good news for the patient",
+      "ms": "Khabar gembira bagi yang sabar"
+     },
+     "arabic": "وَلَنَبْلُوَنَّكُم بِشَيْءٍ مِّنَ ٱلْخَوْفِ وَٱلْجُوعِ وَنَقْصٍ مِّنَ ٱلْأَمْوَٰلِ وَٱلْأَنفُسِ وَٱلثَّمَرَٰتِۗ وَبَشِّرِ ٱلصَّٰبِرِينَ",
+     "translit": "Wa lanabluwannakum bishai'im-minal-khaufi wal-ju'i wa naqsim-minal-amwali wal-anfusi wath-thamarat, wa bashshiris-sabirin",
+     "meaning": {
+      "en": "We will test you with some fear and hunger, and loss of wealth, lives and crops. Give good news to those who are patient.",
+      "ms": "Demi sesungguhnya! Kami akan menguji kamu dengan sedikit perasaan takut (kepada musuh) dan (dengan merasai) kelaparan, dan (dengan berlakunya) kekurangan dari harta benda dan jiwa serta hasil tanaman. Dan berilah khabar gembira kepada orang-orang yang sabar."
+     },
+     "source": {
+      "en": "Quran, Al-Baqarah 2:155",
+      "ms": "Al-Quran, Al-Baqarah 2:155 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-2-261",
+     "title": {
+      "en": "The reward of giving",
+      "ms": "Ganjaran bersedekah"
+     },
+     "arabic": "مَّثَلُ ٱلَّذِينَ يُنفِقُونَ أَمْوَٰلَهُمْ فِي سَبِيلِ ٱللَّهِ كَمَثَلِ حَبَّةٍ أَنۢبَتَتْ سَبْعَ سَنَابِلَ فِي كُلِّ سُنۢبُلَةٍ مِّاْئَةُ حَبَّةٍۗ وَٱللَّهُ يُضَٰعِفُ لِمَن يَشَآءُۚ وَٱللَّهُ وَٰسِعٌ عَلِيمٌ",
+     "translit": "Mathalul-ladhina yunfiquna amwalahum fi sabilillahi kamathali habbatin ambatat sab'a sanabila fi kulli sumbulatim-mi'atu habbah, wallahu yuda'ifu limay-yasha', wallahu wasi'un 'alim",
+     "meaning": {
+      "en": "Those who spend their wealth in the way of Allah are like a seed that grows seven ears, each with a hundred grains. Allah multiplies the reward for whom He wills. Allah is All-Embracing, All-Knowing.",
+      "ms": "Bandingan (derma) orang-orang yang membelanjakan hartanya pada jalan Allah, ialah sama seperti sebiji benih yang tumbuh menerbitkan tujuh tangkai; tiap-tiap tangkai itu pula mengandungi seratus biji. Dan (ingatlah), Allah akan melipatgandakan pahala bagi sesiapa yang dikehendakiNya, dan Allah Maha Luas (rahmat) kurniaNya, lagi Meliputi ilmu pengetahuanNya."
+     },
+     "source": {
+      "en": "Quran, Al-Baqarah 2:261",
+      "ms": "Al-Quran, Al-Baqarah 2:261 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-2-282",
+     "title": {
+      "en": "Write down your debts",
+      "ms": "Tulislah hutang"
+     },
+     "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ إِذَا تَدَايَنتُم بِدَيْنٍ إِلَىٰٓ أَجَلٍ مُّسَمًّى فَٱكْتُبُوهُ",
+     "translit": "Ya ayyuhal-ladhina amanu idha tadayantum bidainin ila ajalim-musamman faktubuh",
+     "meaning": {
+      "en": "You who believe, when you take on a debt for a fixed time, write it down.",
+      "ms": "Wahai orang-orang yang beriman! Apabila kamu menjalankan sesuatu urusan dengan hutang piutang yang diberi tempoh hingga ke suatu masa yang tertentu maka hendaklah kamu menulis (hutang dan masa bayarannya) itu."
+     },
+     "source": {
+      "en": "Quran, Al-Baqarah 2:282 (part of the verse)",
+      "ms": "Al-Quran, Al-Baqarah 2:282 (sebahagian ayat, terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-12-86",
+     "title": {
+      "en": "I take my sorrow to Allah",
+      "ms": "Mengadu kesedihan kepada Allah"
+     },
+     "arabic": "إِنَّمَآ أَشْكُواْ بَثِّي وَحُزْنِيٓ إِلَى ٱللَّهِ",
+     "translit": "Innama ashku baththi wa huzni ilallah",
+     "meaning": {
+      "en": "I take my sorrow and grief only to Allah.",
+      "ms": "Sesungguhnya aku hanyalah mengadukan kesusahan dan dukacitaku kepada Allah."
+     },
+     "source": {
+      "en": "Quran, Yusuf 12:86 (part of the verse)",
+      "ms": "Al-Quran, Yusuf 12:86 (sebahagian ayat, terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-13-39",
+     "title": {
+      "en": "Allah erases and confirms",
+      "ms": "Allah menghapuskan dan menetapkan"
+     },
+     "arabic": "يَمْحُواْ ٱللَّهُ مَا يَشَآءُ وَيُثْبِتُۖ وَعِندَهُۥٓ أُمُّ ٱلْكِتَٰبِ",
+     "translit": "Yamhullahu ma yasha'u wa yuthbit, wa 'indahu ummul-kitab",
+     "meaning": {
+      "en": "Allah erases what He wills and confirms what He wills, and with Him is the Mother of the Book.",
+      "ms": "Allah menghapuskan apa jua yang dikehendakiNya dan Ia juga menetapkan apa jua yang dikehendakinya. Dan (ingatlah) pada sisiNya ada \"Ibu segala suratan.\""
+     },
+     "source": {
+      "en": "Quran, Ar-Ra'd 13:39",
+      "ms": "Al-Quran, Ar-Ra'd 13:39 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-27-40",
+     "title": {
+      "en": "This is from my Lord's favour",
+      "ms": "Ini kurnia Tuhanku"
+     },
+     "arabic": "هَٰذَا مِن فَضْلِ رَبِّي لِيَبْلُوَنِيٓ ءَأَشْكُرُ أَمْ أَكْفُرُ",
+     "translit": "Hadha min fadli Rabbi liyabluwani a'ashkuru am akfur",
+     "meaning": {
+      "en": "This is from the favour of my Lord, to test whether I am thankful or ungrateful.",
+      "ms": "Ini ialah dari limpah kurnia Tuhanku, untuk mengujiku adakah aku bersyukur atau aku tidak mengenangkan nikmat pemberianNya."
+     },
+     "source": {
+      "en": "Quran, An-Naml 27:40 (part of the verse)",
+      "ms": "Al-Quran, An-Naml 27:40 (sebahagian ayat, terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-33-56",
+     "title": {
+      "en": "Send blessings on the Prophet",
+      "ms": "Berselawat ke atas Nabi"
+     },
+     "arabic": "إِنَّ ٱللَّهَ وَمَلَٰٓئِكَتَهُۥ يُصَلُّونَ عَلَى ٱلنَّبِيِّۚ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ صَلُّواْ عَلَيْهِ وَسَلِّمُواْ تَسْلِيمًا",
+     "translit": "Innallaha wa mala'ikatahu yusalluna 'alan-nabiyy, ya ayyuhal-ladhina amanu sallu 'alaihi wa sallimu taslima",
+     "meaning": {
+      "en": "Allah and His angels send blessings on the Prophet. You who believe, send blessings on him and greet him with peace.",
+      "ms": "Sesungguhnya Allah dan malaikatNya berselawat (memberi segala penghormatan dan kebaikan) kepada Nabi (Muhammad s.a.w); wahai orang-orang yang beriman berselawatlah kamu kepadanya serta ucapkanlah salam sejahtera dengan penghormatan yang sepenuhnya."
+     },
+     "source": {
+      "en": "Quran, Al-Ahzab 33:56",
+      "ms": "Al-Quran, Al-Ahzab 33:56 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-67-14",
+     "title": {
+      "en": "He knows everything",
+      "ms": "Dia Maha Mengetahui"
+     },
+     "arabic": "أَلَا يَعْلَمُ مَنْ خَلَقَ وَهُوَ ٱللَّطِيفُ ٱلْخَبِيرُ",
+     "translit": "Ala ya'lamu man khalaq, wa huwal-Latiful-Khabir",
+     "meaning": {
+      "en": "Does the One who created not know? He is the Most Subtle, the All-Aware.",
+      "ms": "Tidakkah Allah yang menciptakan sekalian makhluk itu mengetahui (segala-galanya)? Sedang Ia Maha Halus urusan PentadbiranNya, lagi Maha Mendalam PengetahuanNya."
+     },
+     "source": {
+      "en": "Quran, Al-Mulk 67:14",
+      "ms": "Al-Quran, Al-Mulk 67:14 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-36-81",
+     "title": {
+      "en": "Be, and it is",
+      "ms": "Jadilah, maka jadilah ia"
+     },
+     "arabic": "أَوَلَيْسَ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ بِقَٰدِرٍ عَلَىٰٓ أَن يَخْلُقَ مِثْلَهُمۚ بَلَىٰ وَهُوَ ٱلْخَلَّٰقُ ٱلْعَلِيمُ ۝ إِنَّمَآ أَمْرُهُۥٓ إِذَآ أَرَادَ شَيْـًٔا أَن يَقُولَ لَهُۥ كُن فَيَكُونُ ۝ فَسُبْحَٰنَ ٱلَّذِي بِيَدِهِۦ مَلَكُوتُ كُلِّ شَيْءٍ وَإِلَيْهِ تُرْجَعُونَ",
+     "translit": "Awa laisal-ladhi khalaqas-samawati wal-arda biqadirin 'ala an yakhluqa mithlahum, bala wa huwal-Khallaqul-'Alim. Innama amruhu idha arada shai'an an yaqula lahu kun fa yakun. Fa subhanal-ladhi biyadihi malakutu kulli shai'in wa ilaihi turja'un",
+     "meaning": {
+      "en": "Is the One who created the heavens and the earth not able to create the like of them? Yes, He is the Great Creator, the All-Knowing. When He wills something, He only says to it: Be, and it is. Glory be to Him who holds the dominion of all things in His hand. To Him you will be returned.",
+      "ms": "Tidakkah diakui dan tidakkah dipercayai bahawa Tuhan yang telah menciptakan langit dan bumi (yang demikian besarnya) - berkuasa menciptakan semula manusia sebagaimana Ia menciptakan mereka dahulu? Ya! Diakui dan dipercayai berkuasa! Dan Dia lah Pencipta yang tidak ada bandinganNya, lagi Yang Maha Mengetahui. Sesungguhnya keadaan kekuasaanNya apabila Ia menghendaki adanya sesuatu, hanyalah Ia berfirman kepada (hakikat) benda itu: \" Jadilah engkau! \". Maka ia terus menjadi. Oleh itu akuilah kesucian Allah (dengan mengucap: Subhaanallah!) - Tuhan yang memiliki dan menguasai tiap-tiap sesuatu, dan kepadaNyalah kamu semua dikembalikan."
+     },
+     "source": {
+      "en": "Quran, Ya-Sin 36:81-83",
+      "ms": "Al-Quran, Ya-Sin 36:81-83 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-36-58",
+     "title": {
+      "en": "Peace from a merciful Lord",
+      "ms": "Salam dari Tuhan Yang Maha Mengasihani"
+     },
+     "arabic": "سَلَٰمٌ قَوْلًا مِّن رَّبٍّ رَّحِيمٍ",
+     "translit": "Salamun qaulam-mir-rabbir-rahim",
+     "meaning": {
+      "en": "Peace, a word from a Merciful Lord.",
+      "ms": "(Mereka juga beroleh) ucapan salam sejahtera dari Tuhan Yang Maha Mengasihani."
+     },
+     "source": {
+      "en": "Quran, Ya-Sin 36:58",
+      "ms": "Al-Quran, Ya-Sin 36:58 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-36-9",
+     "title": {
+      "en": "A barrier before and behind them",
+      "ms": "Sekatan di hadapan dan di belakang"
+     },
+     "arabic": "وَجَعَلْنَا مِنۢ بَيْنِ أَيْدِيهِمْ سَدًّا وَمِنْ خَلْفِهِمْ سَدًّا فَأَغْشَيْنَٰهُمْ فَهُمْ لَا يُبْصِرُونَ",
+     "translit": "Wa ja'alna mim baini aidihim saddan wa min khalfihim saddan fa aghshainahum fahum la yubsirun",
+     "meaning": {
+      "en": "We placed a barrier before them and a barrier behind them, and We covered them so they do not see.",
+      "ms": "Dan Kami jadikan (sifat tamak dan gila mereka kepada harta benda dan pangkat itu sebagai) sekatan (yang menghalang mereka daripada memandang kepada keburukan dan kesingkatan masa dunia yang ada) di hadapan mereka, dan sekatan (yang menghalang mereka daripada memikirkan azab yang ada) di belakang mereka (pada hari kiamat). lalu Kami tutup pandangan mereka; maka dengan itu, mereka tidak dapat melihat (jalan yang benar)."
+     },
+     "source": {
+      "en": "Quran, Ya-Sin 36:9",
+      "ms": "Al-Quran, Ya-Sin 36:9 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-36-36",
+     "title": {
+      "en": "All things created in pairs",
+      "ms": "Semua diciptakan berpasangan"
+     },
+     "arabic": "سُبْحَٰنَ ٱلَّذِي خَلَقَ ٱلْأَزْوَٰجَ كُلَّهَا مِمَّا تُنۢبِتُ ٱلْأَرْضُ وَمِنْ أَنفُسِهِمْ وَمِمَّا لَا يَعْلَمُونَ",
+     "translit": "Subhanal-ladhi khalaqal-azwaja kullaha mimma tumbitul-ardu wa min anfusihim wa mimma la ya'lamun",
+     "meaning": {
+      "en": "Glory be to Him who created all things in pairs: what the earth grows, people themselves, and things they do not know.",
+      "ms": "Maha Suci Tuhan yang telah menciptakan makhluk-makhluk semuanya berpasangan; sama ada dari yang ditumbuhkan oleh bumi, atau dari diri mereka, ataupun dari apa yang mereka tidak mengetahuinya."
+     },
+     "source": {
+      "en": "Quran, Ya-Sin 36:36",
+      "ms": "Al-Quran, Ya-Sin 36:36 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-36-38",
+     "title": {
+      "en": "The sun runs its course",
+      "ms": "Matahari beredar di landasannya"
+     },
+     "arabic": "وَٱلشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَّهَاۚ ذَٰلِكَ تَقْدِيرُ ٱلْعَزِيزِ ٱلْعَلِيمِ",
+     "translit": "Wash-shamsu tajri limustaqarril-laha, dhalika taqdirul-'Azizil-'Alim",
+     "meaning": {
+      "en": "The sun runs to its appointed place. That is the design of the Almighty, the All-Knowing.",
+      "ms": "Dan (sebahagian dari dalil yang tersebut ialah) matahari; ia kelihatan beredar ke tempat yang ditetapkan baginya; itu adalah takdir Tuhan yang Maha Kuasa, lagi Maha Mengetahui."
+     },
+     "source": {
+      "en": "Quran, Ya-Sin 36:38",
+      "ms": "Al-Quran, Ya-Sin 36:38 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-2-1",
+     "title": {
+      "en": "The opening of Al-Baqarah",
+      "ms": "Permulaan Al-Baqarah"
+     },
+     "arabic": "الٓمٓ ۝ ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَۛ فِيهِۛ هُدًى لِّلْمُتَّقِينَ ۝ ٱلَّذِينَ يُؤْمِنُونَ بِٱلْغَيْبِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ ۝ وَٱلَّذِينَ يُؤْمِنُونَ بِمَآ أُنزِلَ إِلَيْكَ وَمَآ أُنزِلَ مِن قَبْلِكَ وَبِٱلْأٓخِرَةِ هُمْ يُوقِنُونَ ۝ أُوْلَٰٓئِكَ عَلَىٰ هُدًى مِّن رَّبِّهِمْۖ وَأُوْلَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+     "translit": "Alif-Lam-Mim. Dhalikal-kitabu la raiba fih, hudal-lil-muttaqin. Alladhina yu'minuna bil-ghaibi wa yuqimunas-salata wa mimma razaqnahum yunfiqun. Walladhina yu'minuna bima unzila ilaika wa ma unzila min qablika wa bil-akhirati hum yuqinun. Ula'ika 'ala hudam-mir-rabbihim wa ula'ika humul-muflihun",
+     "meaning": {
+      "en": "Alif, Lam, Mim. This is the Book in which there is no doubt, a guide for those who are mindful of Allah, who believe in the unseen, keep up the prayer and give from what We have provided for them, who believe in what was sent down to you and what was sent down before you, and are certain of the Hereafter. They follow guidance from their Lord, and they are the successful.",
+      "ms": "Alif, Laam, Miim. Kitab Al-Quran ini, tidak ada sebarang syak padanya (tentang datangnya dari Allah dan tentang sempurnanya); ia pula menjadi petunjuk bagi orang-orang yang (hendak) bertaqwa. Iaitu orang-orang yang beriman kepada perkara-perkara yang ghaib, dan mendirikan (mengerjakan) sembahyang serta membelanjakan (mendermakan) sebahagian dari rezeki yang Kami berikan kepada mereka. Dan juga orang-orang yang beriman kepada Kitab \"Al-Quran\" yang diturunkan kepadamu (Wahai Muhammad), dan Kitab-kitab yang diturunkan dahulu daripadamu, serta mereka yakin akan (adanya) hari akhirat (dengan sepenuhnya). Mereka itulah yang tetap mendapat petunjuk dari Tuhan mereka, dan merekalah orang-orang yang berjaya."
+     },
+     "source": {
+      "en": "Quran, Al-Baqarah 2:1-5",
+      "ms": "Al-Quran, Al-Baqarah 2:1-5 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-2-256",
+     "title": {
+      "en": "From darkness into light",
+      "ms": "Dari kegelapan kepada cahaya"
+     },
+     "arabic": "لَآ إِكْرَاهَ فِي ٱلدِّينِۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَيِّۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَاۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ ۝ ٱللَّهُ وَلِيُّ ٱلَّذِينَ ءَامَنُواْ يُخْرِجُهُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِۖ وَٱلَّذِينَ كَفَرُوٓاْ أَوْلِيَآؤُهُمُ ٱلطَّٰغُوتُ يُخْرِجُونَهُم مِّنَ ٱلنُّورِ إِلَى ٱلظُّلُمَٰتِۗ أُوْلَٰٓئِكَ أَصْحَٰبُ ٱلنَّارِۖ هُمْ فِيهَا خَٰلِدُونَ",
+     "translit": "La ikraha fid-din, qad tabayyanar-rushdu minal-ghayy, famay-yakfur bit-taghuti wa yu'mim billahi faqadis-tamsaka bil-'urwatil-wuthqa lanfisama laha, wallahu sami'un 'alim. Allahu waliyyul-ladhina amanu yukhrijuhum minaz-zulumati ilan-nur, walladhina kafaru auliya'uhumut-taghutu yukhrijunahum minan-nuri ilaz-zulumat, ula'ika as-habun-nari hum fiha khalidun",
+     "meaning": {
+      "en": "There is no compulsion in religion. Right guidance has become clear from error. Whoever rejects false gods and believes in Allah has taken hold of the firmest handhold, which never breaks. Allah hears and knows all. Allah is the protector of those who believe. He brings them out of darkness into light. Those who disbelieve have false gods as protectors, who take them from light into darkness. They are the people of the Fire and will remain in it.",
+      "ms": "Tidak ada paksaan dalam ugama (Islam), kerana sesungguhnya telah nyata kebenaran (Islam) dari kesesatan (kufur). Oleh itu, sesiapa yang tidak percayakan Taghut, dan ia pula beriman kepada Allah, maka sesungguhnya ia telah berpegang kepada simpulan (tali ugama) yang teguh yang tidak akan putus. Dan (ingatlah), Allah Maha Mendengar, lagi Maha Mengetahui. Allah Pelindung (Yang mengawal dan menolong) orang-orang yang beriman. Ia mengeluarkan mereka dari kegelapan (kufur) kepada cahaya (iman). Dan orang-orang yang kafir, penolong-penolong mereka ialah Taghut yang mengeluarkan mereka dari cahaya (iman) kepada kegelapan (kufur). Mereka itulah ahli neraka, mereka kekal di dalamnya."
+     },
+     "source": {
+      "en": "Quran, Al-Baqarah 2:256-257",
+      "ms": "Al-Quran, Al-Baqarah 2:256-257 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-12-4",
+     "title": {
+      "en": "The dream of Prophet Yusuf",
+      "ms": "Mimpi Nabi Yusuf"
+     },
+     "arabic": "إِذْ قَالَ يُوسُفُ لِأَبِيهِ يَٰٓأَبَتِ إِنِّي رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا وَٱلشَّمْسَ وَٱلْقَمَرَ رَأَيْتُهُمْ لِي سَٰجِدِينَ",
+     "translit": "Idh qala Yusufu li-abihi ya abati inni ra'aitu ahada 'ashara kaukaban wash-shamsa wal-qamara ra'aituhum li sajidin",
+     "meaning": {
+      "en": "When Yusuf said to his father: My father, I saw eleven stars, the sun and the moon. I saw them bowing down to me.",
+      "ms": "(Ingatlah peristiwa) ketika Nabi Yusuf berkata kepada bapanya: \"Wahai ayahku! Sesungguhnya aku mimpi melihat sebelas bintang dan matahari serta bulan; aku melihat mereka tunduk memberi hormat kepadaku.\""
+     },
+     "source": {
+      "en": "Quran, Yusuf 12:4",
+      "ms": "Al-Quran, Yusuf 12:4 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-12-31",
+     "title": {
+      "en": "The women who saw Yusuf",
+      "ms": "Wanita-wanita yang melihat Yusuf"
+     },
+     "arabic": "فَلَمَّا رَأَيْنَهُۥٓ أَكْبَرْنَهُۥ وَقَطَّعْنَ أَيْدِيَهُنَّ وَقُلْنَ حَٰشَ لِلَّهِ مَا هَٰذَا بَشَرًا إِنْ هَٰذَآ إِلَّا مَلَكٌ كَرِيمٌ",
+     "translit": "Falamma ra'ainahu akbarnahu wa qatta'na aidiyahunna wa qulna hasha lillahi ma hadha bashara, in hadha illa malakun karim",
+     "meaning": {
+      "en": "When they saw him they were amazed by him and cut their hands. They said: Allah is perfect! This is not a man. This is a noble angel.",
+      "ms": "Maka ketika mereka melihatnya, mereka tercengang melihat kecantikan parasnya, dan mereka dengan tidak sedar melukakan tangan mereka sambil berkata: \"Jauhnya Allah dari kekurangan! Ini bukanlah seorang manusia, ini tidak lain melainkan malaikat yang mulia.\""
+     },
+     "source": {
+      "en": "Quran, Yusuf 12:31 (part of the verse)",
+      "ms": "Al-Quran, Yusuf 12:31 (sebahagian ayat, terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-20-39",
+     "title": {
+      "en": "Love given to baby Musa",
+      "ms": "Kasih sayang untuk bayi Musa"
+     },
+     "arabic": "وَأَلْقَيْتُ عَلَيْكَ مَحَبَّةً مِّنِّي وَلِتُصْنَعَ عَلَىٰ عَيْنِيٓ",
+     "translit": "Wa alqaitu 'alaika mahabbatam-minni wa litusna'a 'ala 'aini",
+     "meaning": {
+      "en": "I placed on you love from Me, so that you would be raised under My eye.",
+      "ms": "Dan Aku telah tanamkan dari kemurahanKu perasaan kasih sayang orang terhadapmu; dan supaya engkau dibela dan dipelihara dengan pengawasanKu."
+     },
+     "source": {
+      "en": "Quran, Taha 20:39 (part of the verse)",
+      "ms": "Al-Quran, Taha 20:39 (sebahagian ayat, terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-20-36",
+     "title": {
+      "en": "Your request is granted, Musa",
+      "ms": "Permintaanmu dikabulkan, wahai Musa"
+     },
+     "arabic": "قَالَ قَدْ أُوتِيتَ سُؤْلَكَ يَٰمُوسَىٰ",
+     "translit": "Qala qad utita su'laka ya Musa",
+     "meaning": {
+      "en": "He said: Your request has been granted, Musa.",
+      "ms": "Allah berfirman: \"Sesungguhnya telah diberikan kepadamu apa yang engkau pohonkan itu, wahai Musa.\""
+     },
+     "source": {
+      "en": "Quran, Taha 20:36",
+      "ms": "Al-Quran, Taha 20:36 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-20-55",
+     "title": {
+      "en": "From the earth We created you",
+      "ms": "Dari bumi Kami ciptakan kamu"
+     },
+     "arabic": "مِنْهَا خَلَقْنَٰكُمْ وَفِيهَا نُعِيدُكُمْ وَمِنْهَا نُخْرِجُكُمْ تَارَةً أُخْرَىٰ",
+     "translit": "Minha khalaqnakum wa fiha nu'idukum wa minha nukhrijukum taratan ukhra",
+     "meaning": {
+      "en": "From the earth We created you, to it We will return you, and from it We will bring you out once more.",
+      "ms": "Dari bumilah Kami ciptakan kamu, dan ke dalamnya Kami akan mengembalikan kamu, dan daripadanya pula Kami akan mengeluarkan kamu sekali lagi."
+     },
+     "source": {
+      "en": "Quran, Taha 20:55",
+      "ms": "Al-Quran, Taha 20:55 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-27-30",
+     "title": {
+      "en": "The letter of Prophet Sulaiman",
+      "ms": "Surat Nabi Sulaiman"
+     },
+     "arabic": "إِنَّهُۥ مِن سُلَيْمَٰنَ وَإِنَّهُۥ بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ۝ أَلَّا تَعْلُواْ عَلَيَّ وَأْتُونِي مُسْلِمِينَ",
+     "translit": "Innahu min Sulaimana wa innahu bismillahir-rahmanir-rahim. Alla ta'lu 'alayya wa'tuni muslimin",
+     "meaning": {
+      "en": "It is from Sulaiman, and it says: In the name of Allah, the Most Gracious, the Most Merciful. Do not be proud towards me, but come to me in submission.",
+      "ms": "Sesungguhnya surat itu dari Nabi Sulaiman, dan kandungannya (seperti berikut). Bahawa janganlah kamu meninggi diri terhadapku, dan datanglah kamu kepadaku dengan menyerah diri (beriman dan mematuhi ajaran ugama Allah)."
+     },
+     "source": {
+      "en": "Quran, An-Naml 27:30-31",
+      "ms": "Al-Quran, An-Naml 27:30-31 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-8-17",
+     "title": {
+      "en": "It was Allah who threw",
+      "ms": "Allah jualah yang melempar"
+     },
+     "arabic": "وَمَا رَمَيْتَ إِذْ رَمَيْتَ وَلَٰكِنَّ ٱللَّهَ رَمَىٰ وَلِيُبْلِيَ ٱلْمُؤْمِنِينَ مِنْهُ بَلَآءً حَسَنًاۚ إِنَّ ٱللَّهَ سَمِيعٌ عَلِيمٌ",
+     "translit": "Wa ma ramaita idh ramaita wa lakinnallaha rama, wa liyubliyal-mu'minina minhu bala'an hasana, innallaha sami'un 'alim",
+     "meaning": {
+      "en": "You did not throw when you threw, but it was Allah who threw, to give the believers a good test from Him. Allah hears and knows all.",
+      "ms": "Dan bukanlah engkau (wahai Muhammad) yang melempar ketika engkau melempar, akan tetapi Allah jualah yang melempar (untuk membinasakan orang-orang kafir), dan untuk mengurniakan orang-orang yang beriman dengan pengurniaan yang baik (kemenangan) daripadaNya. Sesungguhnya Allah Maha Mendengar, lagi Maha Mengetahui."
+     },
+     "source": {
+      "en": "Quran, Al-Anfal 8:17 (part of the verse)",
+      "ms": "Al-Quran, Al-Anfal 8:17 (sebahagian ayat, terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-4-164",
+     "title": {
+      "en": "Allah spoke to Musa",
+      "ms": "Allah berkata-kata kepada Musa"
+     },
+     "arabic": "وَكَلَّمَ ٱللَّهُ مُوسَىٰ تَكْلِيمًا",
+     "translit": "Wa kallamallahu Musa taklima",
+     "meaning": {
+      "en": "And Allah spoke to Musa directly.",
+      "ms": "Dan Allah telah berkata-kata kepada Nabi Musa dengan kata-kata (secara langsung, tidak ada perantaraan)."
+     },
+     "source": {
+      "en": "Quran, An-Nisa 4:164 (part of the verse)",
+      "ms": "Al-Quran, An-Nisa 4:164 (sebahagian ayat, terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-38-84",
+     "title": {
+      "en": "The last verses of Surah Sad",
+      "ms": "Ayat-ayat akhir Surah Sad"
+     },
+     "arabic": "قَالَ فَٱلْحَقُّ وَٱلْحَقَّ أَقُولُ ۝ لَأَمْلَأَنَّ جَهَنَّمَ مِنكَ وَمِمَّن تَبِعَكَ مِنْهُمْ أَجْمَعِينَ ۝ قُلْ مَآ أَسْـَٔلُكُمْ عَلَيْهِ مِنْ أَجْرٍ وَمَآ أَنَا۠ مِنَ ٱلْمُتَكَلِّفِينَ ۝ إِنْ هُوَ إِلَّا ذِكْرٌ لِّلْعَٰلَمِينَ ۝ وَلَتَعْلَمُنَّ نَبَأَهُۥ بَعْدَ حِينِۭ",
+     "translit": "Qala fal-haqqu wal-haqqa aqul. La'amla'anna jahannama minka wa mimman tabi'aka minhum ajma'in. Qul ma as'alukum 'alaihi min ajrin wa ma ana minal-mutakallifin. In huwa illa dhikrul-lil-'alamin. Wa lata'lamunna naba'ahu ba'da hin",
+     "meaning": {
+      "en": "Allah said: This is the truth, and I speak the truth. I will fill Hell with you, Iblis, and all of them who follow you. Say: I ask you for no reward for this, and I am not one who pretends. It is only a reminder for all people. You will surely know its news after a while.",
+      "ms": "Allah berfirman: \" Maka Akulah Tuhan Yang Sebenar-benarnya, dan hanya perkara yang benar Aku firmankan. Demi sesungguhnya! Aku akan memenuhi neraka Jahannam dengan jenismu dan dengan orang-orang yang menurutmu di antara zuriat-zuriat Adam (yang derhaka) semuanya. Katakanlah (wahai Muhammad): \" Aku tidak meminta kepada kamu sebarang bayaran kerana menyampaikan ajaran Al-Quran ini, dan bukanlah aku dari orang-orang yang mengada-ngada. Al-Quran tidak lain hanyalah peringatan bagi penduduk seluruh alam. Dan demi sesungguhnya, kamu akan mengetahui kabenaran perkara-perkara yang diterangkannya, tidak lama lagi."
+     },
+     "source": {
+      "en": "Quran, Sad 38:84-88",
+      "ms": "Al-Quran, Sad 38:84-88 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    },
+    {
+     "id": "v-56-35",
+     "title": {
+      "en": "The companions in Paradise",
+      "ms": "Pasangan di syurga"
+     },
+     "arabic": "إِنَّآ أَنشَأْنَٰهُنَّ إِنشَآءً ۝ فَجَعَلْنَٰهُنَّ أَبْكَارًا ۝ عُرُبًا أَتْرَابًا ۝ لِّأَصْحَٰبِ ٱلْيَمِينِ",
+     "translit": "Inna ansha'nahunna insha'a. Faja'alnahunna abkara. 'Uruban atraba. Li-as-habil-yamin",
+     "meaning": {
+      "en": "We created them anew and made them pure, loving and equal in age, for the people of the right.",
+      "ms": "Sesungguhnya Kami telah menciptakan isteri-isteri mereka dengan ciptaan istimewa. Serta Kami jadikan mereka sentiasa dara (yang tidak pernah disentuh). Yang tetap mencintai jodohnya, serta yang sebaya umurnya. (Semuanya itu disediakan) bagi puak kanan."
+     },
+     "source": {
+      "en": "Quran, Al-Waqi'ah 56:35-38",
+      "ms": "Al-Quran, Al-Waqi'ah 56:35-38 (terjemahan Basmeih)"
+     },
+     "note": {
+      "en": "This is a verse of the Quran to reflect on, not a dua.",
+      "ms": "Ini ayat Al-Quran untuk direnungi, bukan doa."
+     },
+     "review": true
+    }
+   ]
+  },
+  {
+   "id": "other-rezeki",
+   "name": {
+    "en": "No source: Provision",
+    "ms": "Tiada sumber: Rezeki"
+   },
+   "items": [
+    {
+     "id": "s-ghaniyy",
+     "title": {
+      "en": "O Rich One, enrich me",
+      "ms": "Wahai Yang Maha Kaya, kayakanlah aku"
+     },
+     "arabic": "اللَّهُمَّ يَا غَنِيُّ يَا مُغْنِي أَغْنِنِي بِلَا سَبَبٍ فَإِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+     "translit": "Allahumma ya Ghaniyyu ya Mughni aghnini bila sababin fa innaka 'ala kulli shai'in qadir",
+     "meaning": {
+      "en": "O Allah, the Rich, the Enricher, enrich me without any cause, for You have power over all things.",
+      "ms": "Wahai Tuhan Yang Maha Kaya, Yang memberi kekayaan, kayakanlah aku tanpa sebarang asbab, sesungguhnya Engkau Maha Berkuasa atas tiap-tiap sesuatu."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-ghaniyyrahim",
+     "title": {
+      "en": "Enough with what is halal",
+      "ms": "Cukup dengan rezeki halal"
+     },
+     "arabic": "اللَّهُمَّ يَا غَنِيُّ يَا مُغْنِي، يَا رَحِيمُ يَا وَدُودُ، أَغْنِنَا بِحَلَالِكَ عَنْ حَرَامِكَ، وَبِفَضْلِكَ عَمَّنْ سِوَاكَ",
+     "translit": "Allahumma ya Ghaniyyu ya Mughni, ya Rahimu ya Wadud, aghnina bihalalika 'an haramik, wa bifadlika 'amman siwak",
+     "meaning": {
+      "en": "O Allah, the Rich, the Enricher, the Merciful, the Loving, make us content with what You have made halal so we do not need the haram, and by Your favour make us independent of all but You.",
+      "ms": "Ya Allah, Wahai Yang Maha Kaya, Pemberi Kekayaan, Maha Penyayang, Maha Mengasihi, cukupkanlah kami dengan rezeki-Mu yang halal sehingga kami tidak memerlukan yang haram, dan dengan kurnia-Mu sehingga kami tidak bergantung kepada selain-Mu."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-rizqan",
+     "title": {
+      "en": "For wide and halal provision",
+      "ms": "Rezeki yang halal dan luas"
+     },
+     "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ أَنْ تَرْزُقَنِي رِزْقًا حَلَالًا وَاسِعًا طَيِّبًا مِنْ غَيْرِ تَعَبٍ وَلَا مَشَقَّةٍ وَلَا ضَيْرٍ وَلَا نَصَبٍ، إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+     "translit": "Allahumma inni as'aluka an tarzuqani rizqan halalan wasi'an tayyiban min ghairi ta'abin wa la mashaqqatin wa la dairin wa la nasabin, innaka 'ala kulli shai'in qadir",
+     "meaning": {
+      "en": "O Allah, I ask You to give me provision that is halal, wide and good, without exhaustion, hardship, harm or strain. You have power over all things.",
+      "ms": "Ya Allah, aku mohon kepada-Mu rezeki yang halal, luas dan baik, yang didapat tanpa letih, kesukaran, kemudaratan dan kepayahan. Sungguh Engkau Maha Kuasa atas segala sesuatu."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-fadhlika2",
+     "title": {
+      "en": "For good and blessed provision",
+      "ms": "Rezeki yang baik dan berkat"
+     },
+     "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ وَعَطَائِكَ رِزْقًا طَيِّبًا مُبَارَكًا",
+     "translit": "Allahumma inni as'aluka min fadlika wa 'ata'ika rizqan tayyiban mubarakan",
+     "meaning": {
+      "en": "O Allah, I ask You from Your favour and giving for good and blessed provision.",
+      "ms": "Ya Allah, aku memohon dari kurnia dan pemberian-Mu rezeki yang baik lagi diberkati."
+     },
+     "source": {
+      "en": "The post cited at-Tabarani without a number. Not yet traced.",
+      "ms": "Hantaran asal menyebut at-Tabarani tanpa nombor. Belum dikesan."
+     },
+     "review": true
+    },
+    {
+     "id": "s-dainfaqr",
+     "title": {
+      "en": "To clear debt",
+      "ms": "Melunaskan hutang"
+     },
+     "arabic": "اللَّهُمَّ اقْضِ عَنِّي دَيْنِي وَاكْفِنِي فَقْرِي",
+     "translit": "Allahummaqdi 'anni daini wakfini faqri",
+     "meaning": {
+      "en": "O Allah, settle my debt for me and free me from poverty.",
+      "ms": "Ya Allah, lunaskanlah hutangku dan cukupkanlah aku daripada kefakiran."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-fatih",
+     "title": {
+      "en": "Opener of doors",
+      "ms": "Pembuka segala pintu"
+     },
+     "arabic": "اللَّهُمَّ يَا فَاتِحَ الْأَبْوَابِ، وَيَا مُسَبِّبَ الْأَسْبَابِ، وَيَا دَلِيلَ الْمُتَحَيِّرِينَ، افْتَحْ لِي بَابَ رِزْقِكَ وَرَحْمَتِكَ بِحَقِّ كُنْ فَيَكُونُ",
+     "translit": "Allahumma ya Fatihal-abwab, wa ya Musabbibal-asbab, wa ya Dalilal-mutahayyirin, iftah li baba rizqika wa rahmatika bihaqqi kun fa yakun",
+     "meaning": {
+      "en": "O Allah, Opener of doors, Maker of causes, Guide of the confused, open for me the door of Your provision and mercy, by the truth of Be, and it is.",
+      "ms": "Wahai Yang Membuka segala pintu, Yang Mengadakan segala sebab, Penunjuk bagi mereka yang kebingungan, bukakanlah untukku pintu rezeki dan rahmat-Mu dengan kekuasaan-Mu Kun Fayakun."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-ikhlasrezeki",
+     "title": {
+      "en": "For provision, by Surah Al-Ikhlas",
+      "ms": "Rezeki dengan kemuliaan Al-Ikhlas"
+     },
+     "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِحُرْمَةِ سُورَةِ الْإِخْلَاصِ، وَبِحُرْمَةِ قُلْ هُوَ اللَّهُ أَحَدٌ إِلَى آخِرِهَا، أَنْ تَرْزُقَنِي مَالًا وَرِزْقًا مِنَ الْمَشَارِقِ وَالْمَغَارِبِ",
+     "translit": "Allahumma inni as'aluka bihurmati suratil ikhlas, wa bihurmati qul huwallahu ahad ila akhiriha, an tarzuqani malan wa rizqan minal mashariqi wal magharib",
+     "meaning": {
+      "en": "O Allah, I ask You by the honour of Surah Al-Ikhlas, and by the honour of Say: He is Allah, the One, to its end, to give me wealth and provision from the east and the west.",
+      "ms": "Ya Allah, aku memohon kepada-Mu dengan kemuliaan Surah Al-Ikhlas agar Engkau mengurniakan kepadaku rezeki berupa harta dari timur dan barat bumi."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-razzaqmatin",
+     "title": {
+      "en": "O Provider, provide for me",
+      "ms": "Wahai Pemberi rezeki"
+     },
+     "arabic": "يَا اللَّهُ يَا رَزَّاقُ ذَا الْقُوَّةِ الْمَتِينُ ارْزُقْنِي",
+     "translit": "Ya Allah, ya Razzaq, dhul quwwatil matin, urzuqni",
+     "meaning": {
+      "en": "O Allah, O Provider, Lord of firm power, provide for me.",
+      "ms": "Ya Allah, wahai Yang Maha Pemberi Rezeki, Yang Mempunyai Kekuatan yang teguh, kurniakanlah rezeki kepadaku."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-hannanmannan",
+     "title": {
+      "en": "Calling Allah by six names",
+      "ms": "Menyeru Allah dengan enam nama"
+     },
+     "arabic": "يَا حَنَّانُ يَا مَنَّانُ يَا فَتَّاحُ يَا رَزَّاقُ يَا غَنِيُّ يَا مُغْنِي",
+     "translit": "Ya Hannan, ya Mannan, ya Fattah, ya Razzaq, ya Ghaniyy, ya Mughni",
+     "meaning": {
+      "en": "O Compassionate, O Giver, O Opener, O Provider, O Rich, O Enricher.",
+      "ms": "Wahai Yang Maha Pengasih, Yang Maha Pemberi Kurnia, Yang Maha Pembuka, Yang Maha Pemberi Rezeki, Yang Maha Kaya, Yang Maha Memberi Kekayaan."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-umrah",
+     "title": {
+      "en": "To reach Umrah and Hajj",
+      "ms": "Sampai ke Umrah dan Haji"
+     },
+     "arabic": "اللَّهُمَّ بَلِّغْنِي عُمْرَةً وَحَجًّا مَقْبُولًا وَلَا تَجْعَلْنِي مِنَ الْغَافِلِينَ",
+     "translit": "Allahumma ballighni 'umratan wa hajjan maqbula wa la taj'alni minal ghafilin",
+     "meaning": {
+      "en": "O Allah, let me reach an accepted Umrah and Hajj, and do not make me one of the heedless.",
+      "ms": "Ya Allah, sampaikan aku menunaikan umrah dan haji yang diterima, dan jangan jadikan aku termasuk orang yang lalai."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    }
+   ]
+  },
+  {
+   "id": "other-jodoh",
+   "name": {
+    "en": "No source: Marriage",
+    "ms": "Tiada sumber: Jodoh"
+   },
+   "items": [
+    {
+     "id": "s-zawaji",
+     "title": {
+      "en": "For an easy marriage",
+      "ms": "Dipermudahkan perkahwinan"
+     },
+     "arabic": "اللَّهُمَّ يَسِّرْ لِي زَوَاجِي، وَاجْعَلْهُ خَيْرًا لِي فِي دِينِي وَدُنْيَايَ",
+     "translit": "Allahumma yassir li zawaji, waj'alhu khayran li fi dini wa dunyaya",
+     "meaning": {
+      "en": "O Allah, make my marriage easy for me, and make it good for me in my religion and worldly life.",
+      "ms": "Ya Allah, permudahkanlah perkahwinanku dan jadikanlah ia baik untuk agama dan duniaku."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-zawajan",
+     "title": {
+      "en": "A good and blessed marriage",
+      "ms": "Perkahwinan yang baik dan berkat"
+     },
+     "arabic": "اللَّهُمَّ يَسِّرْ لِي زَوَاجًا طَيِّبًا مُبَارَكًا فِيهِ",
+     "translit": "Allahumma yassir li zawajan tayyiban mubarakan fih",
+     "meaning": {
+      "en": "O Allah, make marriage easy for me, a good and blessed one.",
+      "ms": "Ya Allah, permudahkanlah bagiku perkahwinan yang baik lagi diberkati."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-ikhtarli",
+     "title": {
+      "en": "Choose for me",
+      "ms": "Pilihkanlah untukku"
+     },
+     "arabic": "اللَّهُمَّ اخْتَرْ لِي وَلَا تَخْتَرْ لِي نَفْسِي",
+     "translit": "Allahummakhtar li wa la takhtar li nafsi",
+     "meaning": {
+      "en": "O Allah, choose for me and do not leave the choice to my own self.",
+      "ms": "Ya Allah, pilihkanlah untukku dan jangan serahkan pilihan itu kepada diriku sendiri."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-mahbubah",
+     "title": {
+      "en": "To be loved by the believers (women)",
+      "ms": "Dikasihi orang beriman (wanita)"
+     },
+     "arabic": "اللَّهُمَّ اجْعَلْنِي مَحْبُوبَةً فِي قُلُوبِ الْمُؤْمِنِينَ، وَبَشِّرْنِي بِالْغِنَى إِلَى مِئَةٍ وَعِشْرِينَ حَسَنَةً، فَاللَّهُ خَيْرٌ حَافِظًا وَهُوَ أَرْحَمُ الرَّاحِمِينَ",
+     "translit": "Allahummaj'alni mahbubatan fi qulubil-mu'minin, wa bashshirni bil-ghina ila mi'atin wa 'ishrina hasanah, fallahu khairun hafizan wa huwa arhamur-rahimin",
+     "meaning": {
+      "en": "O Allah, make me loved in the hearts of the believers and give me the good news of wealth up to a hundred and twenty good deeds. Allah is the best protector and the Most Merciful of the merciful.",
+      "ms": "Ya Allah, jadikanlah daku dikasihi pada hati mereka yang beriman dan gembirakanlah daku dengan kekayaan sehingga memperoleh seratus dua puluh kebaikan. Allah sebaik-baik pemelihara dan Dia amat mengasihi daripada segala-galanya."
+     },
+     "source": {
+      "en": "The post credited darussyifa.org. The last line is from the Quran, Yusuf 12:64.",
+      "ms": "Hantaran asal menyebut darussyifa.org. Baris terakhir daripada Al-Quran, Yusuf 12:64."
+     },
+     "review": true
+    },
+    {
+     "id": "s-zaujansaliha",
+     "title": {
+      "en": "For a righteous husband",
+      "ms": "Memohon suami yang soleh"
+     },
+     "arabic": "اللَّهُمَّ سَخِّرْ لِي زَوْجًا صَالِحًا يَخْطُبُنِي وَيَتَزَوَّجُ بِي وَيَكُونُ صَاحِبًا لِي فِي الدُّنْيَا وَالْجَنَّةِ",
+     "translit": "Allahumma sakhkhir li zaujan salihan yakhtubuni wa yatazawwaju bi wa yakunu sahiban li fid-dunya wal-jannah",
+     "meaning": {
+      "en": "O Allah, make easy for me a righteous husband who will propose to me and marry me, and be my companion in this world and in Paradise.",
+      "ms": "Ya Allah, pilihlah bagiku suami yang soleh, yang meminang dan berkahwin denganku, dan menjadi penemanku di dunia dan syurga."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-habli",
+     "title": {
+      "en": "A good husband and companion",
+      "ms": "Suami yang baik dan sahabat"
+     },
+     "arabic": "رَبِّ هَبْ لِي مِنْ لَدُنْكَ زَوْجًا طَيِّبًا وَيَكُونُ صَاحِبًا لِي فِي الدِّينِ وَالدُّنْيَا وَالْآخِرَةِ",
+     "translit": "Rabbi habli min ladunka zawjan tayyiban wa yakunu sahiban li fiddini wad dunya wal akhirah",
+     "meaning": {
+      "en": "My Lord, grant me from Yourself a good husband who will be my companion in religion, in this world and the next.",
+      "ms": "Ya Tuhanku, berikanlah kepadaku suami yang terbaik dari sisi-Mu, yang juga menjadi sahabatku dalam urusan agama, dunia dan akhirat."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-ijma",
+     "title": {
+      "en": "For a halal union",
+      "ms": "Disatukan secara halal"
+     },
+     "arabic": "اللَّهُمَّ اجْمَعْ بَيْنِي وَبَيْنَ مَنْ أُحِبُّ فِي حَلَالِكَ، وَاجْعَلْ بَيْنَنَا الْمَوَدَّةَ وَالرَّحْمَةَ، وَبَارِكْ لَنَا فِي عَلَاقَتِنَا، وَعَجِّلْ لَنَا بِالزَّوَاجِ الْمُبَارَكِ يَا أَرْحَمَ الرَّاحِمِينَ",
+     "translit": "Allahummajma' baini wa baina man uhibbu fi halalik, waj'al bainanal mawaddata war rahmah, wa barik lana fi 'alaqatina, wa 'ajjil lana biz zawajil mubarak, ya Arhamar Rahimin",
+     "meaning": {
+      "en": "O Allah, unite me with the one I love in a halal way, place affection and mercy between us, bless our relationship and hasten our blessed marriage, O Most Merciful.",
+      "ms": "Ya Allah, satukanlah aku dengan orang yang aku kasihi secara halal, jadikanlah antara kami kasih sayang dan rahmat, berkatilah hubungan kami, dan segerakanlah perkahwinan yang diberkati untuk kami, wahai Yang Maha Penyayang."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-rizqizawaj",
+     "title": {
+      "en": "Blessed provision for marriage",
+      "ms": "Rezeki berkat untuk perkahwinan"
+     },
+     "arabic": "اللَّهُمَّ اجْعَلْ رِزْقِي حَلَالًا طَيِّبًا مُبَارَكًا لِي فِي زَوَاجِي",
+     "translit": "Allahummaj'al rizqi halalan tayyiban mubarakan li fi zawaji",
+     "meaning": {
+      "en": "O Allah, make my sustenance permissible, good and blessed for me in my marriage.",
+      "ms": "Ya Allah, jadikanlah rezekiku halal, baik dan penuh keberkatan untuk perkahwinanku."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    }
+   ]
+  },
+  {
+   "id": "other-heart",
+   "name": {
+    "en": "No source: Heart & Daily Life",
+    "ms": "Tiada sumber: Hati & Kehidupan"
+   },
+   "items": [
+    {
+     "id": "s-taubatnasuha",
+     "title": {
+      "en": "For repentance and a good end",
+      "ms": "Memohon taubat dan husnul khatimah"
+     },
+     "arabic": "اللَّهُمَّ ارْزُقْنِي تَوْبَةً نَصُوحًا قَبْلَ الْمَوْتِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ حُسْنَ الْخَاتِمَةِ، يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ",
+     "translit": "Allahummarzuqni taubatan nasuha qablal maut, Allahumma inni as'aluka husnal khatimah, ya Muqallibal qulub thabbit qalbi 'ala dinik",
+     "meaning": {
+      "en": "O Allah, grant me sincere repentance before death. O Allah, I ask You for a good end. O Turner of hearts, keep my heart firm on Your religion.",
+      "ms": "Ya Allah, kurniakanlah kepadaku taubat nasuha sebelum mati. Ya Allah, aku memohon kepada-Mu husnul khatimah. Wahai Yang Membolak-balikkan hati, tetapkanlah hatiku atas agama-Mu."
+     },
+     "source": {
+      "en": "The last line is from Tirmidhi 2140. No hadith source found for the rest.",
+      "ms": "Baris terakhir daripada Tirmizi 2140. Tiada sumber hadis ditemui untuk bahagian lain."
+     },
+     "review": true
+    },
+    {
+     "id": "s-tawakkaltu",
+     "title": {
+      "en": "Trust in the Ever-Living",
+      "ms": "Bertawakal kepada Yang Maha Hidup"
+     },
+     "arabic": "إِنِّي تَوَكَّلْتُ عَلَى الْحَيِّ الَّذِي لَا يَمُوتُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ",
+     "translit": "Inni tawakkaltu 'alal hayyil ladhi la yamut, wa la hawla wa la quwwata illa billahil 'aliyyil 'azim",
+     "meaning": {
+      "en": "I put my trust in the Ever-Living who never dies. There is no might or power except with Allah, the Exalted, the Mighty.",
+      "ms": "Sesungguhnya aku berserah diri kepada Yang Maha Hidup yang tidak akan mati. Tiada daya dan kekuatan kecuali dengan Allah Yang Maha Tinggi lagi Maha Agung."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-yassir",
+     "title": {
+      "en": "Make it easy",
+      "ms": "Permudahkanlah"
+     },
+     "arabic": "رَبِّ يَسِّرْ وَلَا تُعَسِّرْ، رَبِّ تَمِّمْ بِالْخَيْرِ",
+     "translit": "Rabbi yassir wa la tu'assir, rabbi tammim bil khair",
+     "meaning": {
+      "en": "My Lord, make it easy and do not make it hard. My Lord, complete it with goodness.",
+      "ms": "Tuhanku, permudahkanlah dan janganlah persulitkan. Tuhanku, sempurnakanlah urusanku dengan kebaikan."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-bismillah5",
+     "title": {
+      "en": "Bismillah 5",
+      "ms": "Bismillah 5"
+     },
+     "arabic": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ۝ بِسْمِ اللَّهِ الشَّافِي ۝ بِسْمِ اللَّهِ الْكَافِي ۝ بِسْمِ اللَّهِ الْمُعَافِي ۝ بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+     "translit": "Bismillahir Rahmanir Rahim, Bismillahish Shafi, Bismillahil Kafi, Bismillahil Mu'afi, Bismillahilladhi la yadurru ma'asmihi shai'un fil ardi wa la fis sama' wa huwas Sami'ul 'Alim",
+     "meaning": {
+      "en": "In the name of Allah, the Most Gracious, the Most Merciful. In the name of Allah, the Healer. In the name of Allah, the Sufficient. In the name of Allah, the Giver of wellbeing. In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, the All-Knowing.",
+      "ms": "Dengan nama Allah Yang Maha Pemurah lagi Maha Penyayang; Yang Menyembuhkan; Yang Mencukupi; Yang Memberi Kesejahteraan; yang dengan nama-Nya tiada sesuatu memberi mudarat di bumi dan di langit, Dia Maha Mendengar lagi Maha Mengetahui."
+     },
+     "source": {
+      "en": "The last line is from Tirmidhi 3388. No hadith source found for the five together.",
+      "ms": "Baris terakhir daripada Tirmizi 3388. Tiada sumber hadis ditemui untuk gabungan lima bacaan ini."
+     },
+     "review": true
+    },
+    {
+     "id": "s-jabbar",
+     "title": {
+      "en": "Ya Jabbar, mend me",
+      "ms": "Ya Jabbar, pulihkanlah aku"
+     },
+     "arabic": "يَا جَبَّارُ اجْبُرْنِي",
+     "translit": "Ya Jabbar ujburni",
+     "meaning": {
+      "en": "O Mender, mend me.",
+      "ms": "Wahai Yang Maha Memperbaiki, pulihkanlah aku."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-makhraja",
+     "title": {
+      "en": "A way out",
+      "ms": "Memohon jalan keluar"
+     },
+     "arabic": "اللَّهُمَّ ارْزُقْنَا مَخْرَجًا",
+     "translit": "Allahummarzuqna makhraja",
+     "meaning": {
+      "en": "O Allah, grant us a way out.",
+      "ms": "Ya Allah, berikanlah kami jalan keluar."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-khairan",
+     "title": {
+      "en": "The best in what I wait for",
+      "ms": "Yang terbaik dalam penantian"
+     },
+     "arabic": "اللَّهُمَّ خَيْرًا فِي كُلِّ أَمْرٍ أَنْتَظِرُهُ",
+     "translit": "Allahumma khairan fi kulli amrin antaziruh",
+     "meaning": {
+      "en": "O Allah, grant me the best in everything I am waiting for.",
+      "ms": "Ya Allah, berikanlah yang terbaik dalam segala hal yang sedang aku tunggu."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-basysyirni",
+     "title": {
+      "en": "For good news",
+      "ms": "Memohon khabar gembira"
+     },
+     "arabic": "اللَّهُمَّ بَشِّرْنِي بِمَا أَنْتَظِرُهُ وَأَنْتَ خَيْرُ الْمُبَشِّرِينَ",
+     "translit": "Allahumma bashshirni bima antaziruhu wa anta khairul mubashshirin",
+     "meaning": {
+      "en": "O Allah, give me good news of what I am waiting for. You are the best of those who bring good news.",
+      "ms": "Ya Allah, berilah aku khabar gembira tentang apa yang aku nantikan. Engkau sebaik-baik Pemberi khabar gembira."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-abwab",
+     "title": {
+      "en": "When doors feel closed",
+      "ms": "Ketika jalan terasa tertutup"
+     },
+     "arabic": "اللَّهُمَّ إِذَا أُغْلِقَتِ الْأَبْوَابُ فَافْتَحْ لِي بَابَكَ، وَإِذَا ضَاقَ الطَّرِيقُ فَسِّحْهُ بِلُطْفِكَ",
+     "translit": "Allahumma idha ughliqatil abwabu faftah li babak, wa idha daqat tariqu fassihhu bi lutfik",
+     "meaning": {
+      "en": "O Allah, when doors are closed, open for me Your door. And when the path becomes narrow, make it spacious through Your gentleness.",
+      "ms": "Ya Allah, apabila pintu-pintu tertutup, bukakanlah untukku pintu-Mu. Dan apabila jalan menjadi sempit, lapangkanlah ia dengan kelembutan-Mu."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-haqqan",
+     "title": {
+      "en": "To see what is true",
+      "ms": "Ditunjukkan kebenaran"
+     },
+     "arabic": "اللَّهُمَّ أَرِنَا الْحَقَّ حَقًّا وَارْزُقْنَا اتِّبَاعَهُ، وَأَرِنَا الْبَاطِلَ بَاطِلًا وَارْزُقْنَا اجْتِنَابَهُ، وَلَا تَجْعَلْهُ مُلْتَبِسًا عَلَيْنَا فَنَضِلَّ، وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+     "translit": "Allahumma arinal-haqqa haqqan warzuqnat-tiba'ah, wa arinal-batila batilan warzuqnaj-tinabah, wa la taj'alhu multabisan 'alaina fanadill, waj'alna lil-muttaqina imama",
+     "meaning": {
+      "en": "O Allah, show us the truth as truth and let us follow it. Show us falsehood as falsehood and let us avoid it. Do not make it unclear to us so that we go astray, and make us leaders for those who are mindful of You.",
+      "ms": "Ya Allah, tunjukkanlah kepada kami kebenaran itu sebagai kebenaran dan rezekikanlah kami untuk mengikutinya. Tunjukkanlah kebatilan itu sebagai kebatilan dan rezekikanlah kami untuk menjauhinya. Jangan jadikannya terkeliru atas kami sehingga kami sesat, dan jadikanlah kami pemimpin bagi orang yang bertakwa."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-ampundosa",
+     "title": {
+      "en": "When your sins feel too many",
+      "ms": "Bila dosa terasa terlalu banyak"
+     },
+     "arabic": "اللَّهُمَّ اغْفِرْ لِي ذُنُوبِي كُلَّهَا، دِقَّهَا وَجِلَّهَا، أَوَّلَهَا وَآخِرَهَا، سِرَّهَا وَعَلَانِيَتَهَا، اللَّهُمَّ نَقِّ قَلْبِي مِنَ الذُّنُوبِ كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ، وَتُبْ عَلَيَّ تَوْبَةً نَصُوحًا، وَلَا تَرُدَّنِي إِلَى الذَّنْبِ مَرَّةً أُخْرَى",
+     "translit": "Allahummaghfir li dhunubi kullaha, diqqaha wa jillaha, awwalaha wa akhiraha, sirraha wa 'alaniyataha, Allahumma naqqi qalbi minadh-dhunubi kama yunaqqath-thaubul-abyadu minad-danas, wa tub 'alayya taubatan nasuha, wa la taruddani iladh-dhanbi marratan ukhra",
+     "meaning": {
+      "en": "O Allah, forgive all my sins, small and great, first and last, hidden and open. O Allah, cleanse my heart of sins as a white cloth is cleansed of dirt. Accept my repentance sincerely and do not return me to that sin again.",
+      "ms": "Ya Allah, ampunkan segala dosaku, yang kecil dan besar, yang awal dan akhir, yang tersembunyi dan terang-terangan. Bersihkanlah hatiku dari dosa sebagaimana kain putih dibersihkan dari kotoran, terimalah taubatku dengan taubat yang sebenar, dan janganlah kembalikan aku kepada dosa itu lagi."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-tahajud",
+     "title": {
+      "en": "After Tahajjud",
+      "ms": "Selepas Tahajud"
+     },
+     "arabic": "اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ قَيِّمُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ أَنْتَ نُورُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، اللَّهُمَّ إِنِّي أَسْأَلُكَ رَحْمَةً مِنْ عِنْدِكَ تَهْدِي بِهَا قَلْبِي، وَتَجْمَعُ بِهَا شَمْلِي، وَتُصْلِحُ بِهَا دِينِي وَدُنْيَايَ",
+     "translit": "Allahumma lakal-hamdu anta qayyimus-samawati wal-ardi wa man fihinn, wa lakal-hamdu anta nurus-samawati wal-ardi wa man fihinn, Allahumma inni as'aluka rahmatan min 'indika tahdi biha qalbi, wa tajma'u biha shamli, wa tuslihu biha dini wa dunyaya",
+     "meaning": {
+      "en": "O Allah, all praise is Yours. You sustain the heavens and the earth and all in them. All praise is Yours, You are the light of the heavens and the earth and all in them. O Allah, I ask for mercy from You that guides my heart, brings my affairs together, and sets right my religion and my worldly life.",
+      "ms": "Ya Allah, bagi-Mu segala puji. Engkaulah yang mengurus langit dan bumi serta segala isinya. Bagi-Mu segala puji, Engkaulah cahaya langit dan bumi serta segala isinya. Ya Allah, aku memohon rahmat dari sisi-Mu yang memberi petunjuk kepada hatiku, menyatukan urusanku serta memperbaiki agama dan duniaku."
+     },
+     "source": {
+      "en": "The opening is close to Sahih al-Bukhari 1120. The rest has not been traced.",
+      "ms": "Bahagian awal hampir sama dengan Sahih al-Bukhari 1120. Bahagian lain belum dikesan sumbernya."
+     },
+     "review": true
+    },
+    {
+     "id": "s-afiah",
+     "title": {
+      "en": "For lasting wellbeing",
+      "ms": "Memohon 'afiah yang berpanjangan"
+     },
+     "arabic": "اللَّهُمَّ إِنَّا نَسْأَلُكَ الْعَافِيَةَ، وَنَسْأَلُكَ دَوَامَ الْعَافِيَةِ، وَنَسْأَلُكَ تَمَامَ الْعَافِيَةِ، وَنَسْأَلُكَ الشُّكْرَ عَلَى الْعَافِيَةِ",
+     "translit": "Allahumma inna nas'alukal 'afiyah, wa nas'aluka dawamal 'afiyah, wa nas'aluka tamamal 'afiyah, wa nas'alukash shukra 'alal 'afiyah",
+     "meaning": {
+      "en": "O Allah, we ask You for wellbeing, lasting wellbeing, complete wellbeing, and thankfulness for wellbeing.",
+      "ms": "Ya Allah, kami memohon kepada-Mu 'afiah, 'afiah yang berpanjangan, 'afiah yang sempurna, dan rasa syukur atas 'afiah itu."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-selamat",
+     "title": {
+      "en": "Safety in this life and the next",
+      "ms": "Selamat dunia dan akhirat"
+     },
+     "arabic": "اللَّهُمَّ إِنَّا نَسْأَلُكَ سَلَامَةً فِي الدِّينِ، وَعَافِيَةً فِي الْجَسَدِ، وَزِيَادَةً فِي الْعِلْمِ، وَبَرَكَةً فِي الرِّزْقِ، وَتَوْبَةً قَبْلَ الْمَوْتِ، وَرَحْمَةً عِنْدَ الْمَوْتِ، وَمَغْفِرَةً بَعْدَ الْمَوْتِ، اللَّهُمَّ هَوِّنْ عَلَيْنَا فِي سَكَرَاتِ الْمَوْتِ، وَالنَّجَاةَ مِنَ النَّارِ، وَالْعَفْوَ عِنْدَ الْحِسَابِ",
+     "translit": "Allahumma inna nas'aluka salamatan fid din, wa 'afiyatan fil jasad, wa ziyadatan fil 'ilm, wa barakatan fir rizq, wa taubatan qablal maut, wa rahmatan 'indal maut, wa maghfiratan ba'dal maut, Allahumma hawwin 'alaina fi sakaratil maut, wan najata minan nar, wal 'afwa 'indal hisab",
+     "meaning": {
+      "en": "O Allah, we ask You for safety in religion, health in body, more knowledge, blessing in provision, repentance before death, mercy at death and forgiveness after death. O Allah, make the pains of death easy for us, save us from the Fire and pardon us at the reckoning.",
+      "ms": "Ya Allah, kami memohon keselamatan dalam agama, kesihatan tubuh, tambahan ilmu, keberkatan rezeki, taubat sebelum mati, rahmat ketika mati dan keampunan selepas mati. Ya Allah, permudahkanlah kami menghadapi sakaratul maut, selamatkanlah kami dari neraka dan maafkanlah kami ketika hisab."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-nurwajhik",
+     "title": {
+      "en": "By the light of Your Face",
+      "ms": "Dengan cahaya wajah-Mu"
+     },
+     "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِنُورِ وَجْهِكَ الَّذِي أَشْرَقَتْ لَهُ السَّمَاوَاتُ وَالْأَرْضُ",
+     "translit": "Allahumma inni as'aluka binuri wajhikal-ladhi ashraqat lahus-samawatu wal-ard",
+     "meaning": {
+      "en": "O Allah, I ask You by the light of Your Face, by which the heavens and the earth shine.",
+      "ms": "Ya Allah, aku memohon kepada-Mu dengan cahaya wajah-Mu yang menerangi langit dan bumi."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "note": {
+      "en": "The post said this was a dua of the Prophet but named no book.",
+      "ms": "Hantaran asal menyatakan ini doa Rasulullah tetapi tidak menyebut kitabnya."
+     },
+     "review": true
+    },
+    {
+     "id": "s-maghlub",
+     "title": {
+      "en": "When you feel overpowered",
+      "ms": "Ketika merasa tewas"
+     },
+     "arabic": "اللَّهُمَّ إِنِّي مَغْلُوبٌ فَانْتَصِرْ",
+     "translit": "Allahumma inni maghlubun fantasir",
+     "meaning": {
+      "en": "O Allah, I am overcome, so help me.",
+      "ms": "Ya Allah, sesungguhnya aku telah dikalahkan, maka tolonglah aku."
+     },
+     "source": {
+      "en": "Adapted from the dua of Prophet Nuh, Quran Al-Qamar 54:10",
+      "ms": "Disesuaikan daripada doa Nabi Nuh, Al-Quran Al-Qamar 54:10"
+     },
+     "review": true
+    },
+    {
+     "id": "s-basyar",
+     "title": {
+      "en": "If you have hurt someone",
+      "ms": "Jika pernah menyakiti seseorang"
+     },
+     "arabic": "اللَّهُمَّ إِنَّمَا أَنَا بَشَرٌ، فَلَا تُعَذِّبْنِي لِشَتْمِ رَجُلٍ شَتَمْتُهُ أَوْ آذَيْتُهُ",
+     "translit": "Allahumma innama ana basharun fala tu'adhdhibni lishatmi rajulin shatamtuhu aw adhaituhu",
+     "meaning": {
+      "en": "O Allah, I am only human, so do not punish me for insulting or hurting a person.",
+      "ms": "Ya Allah, aku hanya manusia, maka janganlah Engkau seksa aku kerana mencela atau menyakiti seseorang."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-takdir",
+     "title": {
+      "en": "Asking for a good destiny",
+      "ms": "Memohon takdir yang baik"
+     },
+     "arabic": "اللَّهُمَّ إِنْ كُنْتَ كَتَبْتَنِي مِنْ أَهْلِ الشَّقَاوَةِ فَامْحُنِي مِنْ أَهْلِ الشَّقَاوَةِ وَاكْتُبْنِي مِنْ أَهْلِ السَّعَادَةِ، وَإِنْ كُنْتَ كَتَبْتَنِي عِنْدَكَ فِي أُمِّ الْكِتَابِ شَقِيًّا أَوْ مَحْرُومًا أَوْ مَقْتُورًا عَلَيَّ فِي الرِّزْقِ فَامْحُ اللَّهُمَّ بِفَضْلِكَ شَقَاوَتِي وَحِرْمَانِي وَإِقْتَارَ رِزْقِي وَاكْتُبْنِي عِنْدَكَ فِي أُمِّ الْكِتَابِ سَعِيدًا مَرْزُوقًا مُوَفَّقًا لِلْخَيْرَاتِ",
+     "translit": "Allahumma in kunta katabtani min ahlish shaqawah famhuni min ahlish shaqawah waktubni min ahlis sa'adah, wa in kunta katabtani 'indaka fi ummil kitabi shaqiyyan aw mahruman aw maqturan 'alayya fir rizqi famhullahumma bifadlika shaqawati wa hirmani wa iqtara rizqi, waktubni 'indaka fi ummil kitabi sa'idan marzuqan muwaffaqan lil khairat",
+     "meaning": {
+      "en": "O Allah, if You have written me among the wretched, erase it and write me among the happy. If You have written me with You in the Mother of the Book as wretched, deprived or tight in provision, then by Your favour, O Allah, erase my misery, deprivation and tight provision, and write me with You as happy, provided for and guided to good deeds.",
+      "ms": "Ya Allah, jika Engkau telah menetapkan aku termasuk golongan yang celaka, maka hapuskanlah dan masukkan aku ke golongan yang berbahagia. Jika aku tercatat sengsara, terhalang atau disempitkan rezeki, hapuskanlah dengan kurnia-Mu, dan tetapkan aku sebagai orang yang bahagia, diberi rezeki dan diberi taufik untuk kebaikan."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "note": {
+      "en": "Destiny is a deep topic. Please ask your teacher about this dua.",
+      "ms": "Takdir ialah topik yang mendalam. Sila tanya guru anda tentang doa ini."
+     },
+     "review": true
+    },
+    {
+     "id": "s-azil",
+     "title": {
+      "en": "For allergies or sensitive skin",
+      "ms": "Alahan atau kulit sensitif"
+     },
+     "arabic": "اللَّهُمَّ أَزِلْ عَنِّي مَا يُؤْذِينِي، ظَاهِرًا وَبَاطِنًا",
+     "translit": "Allahumma azil 'anni ma yu'dhini, zahiran wa batinan",
+     "meaning": {
+      "en": "O Allah, remove from me whatever harms me outwardly and inwardly.",
+      "ms": "Ya Allah, hilangkanlah daripadaku segala yang menyakitiku, zahir dan batin."
+     },
+     "source": {
+      "en": "The post said it was inspired by Mishkat al-Masabih 374, graded weak",
+      "ms": "Hantaran asal menyatakan ia diilhamkan dari Mishkat al-Masabih 374, dinilai daif"
+     },
+     "note": {
+      "en": "A dua does not replace treatment. Please see a doctor if you need one.",
+      "ms": "Doa tidak menggantikan rawatan. Sila jumpa doktor jika perlu."
+     },
+     "review": true
+    },
+    {
+     "id": "s-rambut",
+     "title": {
+      "en": "For healthy hair",
+      "ms": "Rambut yang sihat"
+     },
+     "arabic": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ، وَاجْعَلْ فِي بَدَنِي بَرَكَةً، وَفِي شَعْرِي نُمُوًّا وَحُسْنًا",
+     "translit": "Allahumma salli 'ala Muhammad, waj'al fi badani barakah, wa fi sha'ri numuwwan wa husnan",
+     "meaning": {
+      "en": "O Allah, send blessings upon Muhammad, and place barakah in my body, and growth and beauty in my hair.",
+      "ms": "Ya Allah, limpahkanlah rahmat ke atas Muhammad, jadikanlah keberkatan pada tubuhku, serta kesuburan dan keindahan pada rambutku."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-daud",
+     "title": {
+      "en": "To soften a heart",
+      "ms": "Melembutkan hati"
+     },
+     "arabic": "اللَّهُمَّ لَيِّنْ لِي قَلْبَهُ كَمَا لَيَّنْتَ لِدَاوُدَ الْحَدِيدَ",
+     "translit": "Allahumma layyin li qalbahu kama layyanta li Dawudal hadid",
+     "meaning": {
+      "en": "O Allah, soften his heart for me as You softened iron for Dawud.",
+      "ms": "Ya Allah, lembutkanlah hatinya untukku sebagaimana Engkau melembutkan besi untuk Nabi Daud."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "note": {
+      "en": "It refers to the story of Prophet Dawud in Saba 34:10. The dua itself is not a verse.",
+      "ms": "Merujuk kisah Nabi Daud dalam Saba 34:10. Doa ini sendiri bukan ayat."
+     },
+     "review": true
+    },
+    {
+     "id": "s-muflihin",
+     "title": {
+      "en": "To be among the successful",
+      "ms": "Tergolong dalam orang berjaya"
+     },
+     "arabic": "اللَّهُمَّ اجْعَلْنَا مُفْلِحِينَ",
+     "translit": "Allahummaj'alna muflihin",
+     "meaning": {
+      "en": "O Allah, make us among the successful.",
+      "ms": "Ya Allah, jadikanlah kami dalam kalangan orang yang berjaya."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-ismika",
+     "title": {
+      "en": "By Your Highest Name",
+      "ms": "Dengan nama-Mu yang tertinggi"
+     },
+     "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِاسْمِكَ الْأَعْلَى الْأَعَزِّ الْأَجَلِّ الْأَكْرَمِ",
+     "translit": "Allahumma inni as'aluka bismikal a'la, al-a'azzi, al-ajalli, al-akram",
+     "meaning": {
+      "en": "O Allah, I ask You by Your Name which is the Most High, the Most Mighty, the Most Majestic and the Most Generous.",
+      "ms": "Ya Allah, aku memohon kepada-Mu dengan nama-Mu yang Maha Tinggi, Maha Mulia, Maha Agung dan Maha Pemurah."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-hasbuna2",
+     "title": {
+      "en": "Allah is enough for us (longer)",
+      "ms": "Hasbunallah (panjang)"
+     },
+     "arabic": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ، نِعْمَ الْمَوْلَى وَنِعْمَ النَّصِيرُ",
+     "translit": "Hasbunallahu wa ni'mal wakil, ni'mal maula wa ni'man nasir",
+     "meaning": {
+      "en": "Allah is enough for us, and He is the best to rely on, the best protector and the best helper.",
+      "ms": "Cukuplah Allah bagi kami dan Dia sebaik-baik pelindung, sebaik-baik penolong."
+     },
+     "source": {
+      "en": "Words from the Quran, Ali 'Imran 3:173 and Al-Anfal 8:40, joined together",
+      "ms": "Lafaz daripada Al-Quran, Ali Imran 3:173 dan Al-Anfal 8:40, digabungkan"
+     },
+     "review": true
+    },
+    {
+     "id": "s-allahulkafi",
+     "title": {
+      "en": "Allahul-Kafi",
+      "ms": "Allahul Kafi"
+     },
+     "arabic": "اللَّهُ الْكَافِي رَبُّنَا الْكَافِي، قَصَدْنَا الْكَافِي وَجَدْنَا الْكَافِي، لِكُلِّ كَافٍ كَفَانَا الْكَافِي، وَنِعْمَ الْكَافِي فَالْحَمْدُ لِلَّهِ",
+     "translit": "Allahul Kafi Rabbunal Kafi, qasadnal Kafi wajadnal Kafi, likulli kafin kafanal Kafi, wa ni'mal Kafi, falhamdulillah",
+     "meaning": {
+      "en": "Allah is the Sufficient. Our Lord is the Sufficient. We turned to the Sufficient and found the Sufficient. The Sufficient has been enough for us against everything. How excellent is the Sufficient, and all praise is for Allah.",
+      "ms": "Allah Maha Mencukupi. Tuhan kami Maha Mencukupi. Kami menuju kepada Yang Maha Mencukupi dan kami temui Yang Maha Mencukupi. Yang Maha Mencukupi telah mencukupkan kami daripada segala sesuatu. Dialah sebaik-baik Yang Mencukupi, dan segala puji bagi Allah."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
+     },
+     "review": true
+    },
+    {
+     "id": "s-ghaffara",
+     "title": {
+      "en": "He is ever forgiving",
+      "ms": "Dia Maha Pengampun"
+     },
+     "arabic": "أَسْتَغْفِرُ اللَّهَ إِنَّهُ كَانَ غَفَّارًا",
+     "translit": "Astaghfirullah innahu kana ghaffara",
+     "meaning": {
+      "en": "I ask forgiveness from Allah. He is ever forgiving.",
+      "ms": "Aku memohon ampun kepada Allah, sesungguhnya Dia Maha Pengampun."
+     },
+     "source": {
+      "en": "Adapted from the Quran, Nuh 71:10",
+      "ms": "Disesuaikan daripada Al-Quran, Nuh 71:10"
+     },
+     "review": true
+    },
+    {
+     "id": "s-malikulhaq",
+     "title": {
+      "en": "The King, the Truth",
+      "ms": "Raja Yang Maha Benar"
+     },
+     "arabic": "لَا إِلَهَ إِلَّا اللَّهُ الْمَلِكُ الْحَقُّ الْمُبِينُ",
+     "translit": "La ilaha illallahul Malikul Haqqul Mubin",
+     "meaning": {
+      "en": "There is no god but Allah, the King, the Truth, the Clear.",
+      "ms": "Tiada Tuhan selain Allah, Raja Yang Maha Benar lagi Nyata."
+     },
+     "source": {
+      "en": "No hadith source found. Shared on social media.",
+      "ms": "Tiada sumber hadis ditemui. Dikongsi di media sosial."
      },
      "review": true
     }
@@ -1986,6 +4374,207 @@
       "en": "O Allah, send blessings upon Muhammad and his family as You sent blessings upon Ibrahim and his family. You are Praiseworthy, Glorious. O Allah, bless Muhammad and his family as You blessed Ibrahim and his family. You are Praiseworthy, Glorious.",
       "ms": "Ya Allah, limpahkan rahmat ke atas Muhammad dan keluarganya sebagaimana Engkau limpahkan ke atas Ibrahim dan keluarganya. Engkau Maha Terpuji lagi Maha Mulia. Ya Allah, berkatilah Muhammad dan keluarganya sebagaimana Engkau berkati Ibrahim dan keluarganya. Engkau Maha Terpuji lagi Maha Mulia."
      }
+    },
+    {
+     "id": "s-tasbih4",
+     "title": {
+      "en": "Four words Allah loves",
+      "ms": "Empat kalimah yang dicintai Allah"
+     },
+     "arabic": "سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ",
+     "translit": "Subhanallah walhamdulillah wa la ilaha illallah wallahu akbar",
+     "meaning": {
+      "en": "Glory be to Allah, all praise is for Allah, there is no god but Allah, and Allah is the Greatest.",
+      "ms": "Maha Suci Allah, segala puji bagi Allah, tiada Tuhan selain Allah, dan Allah Maha Besar."
+     },
+     "source": {
+      "en": "Sahih Muslim 2695",
+      "ms": "Sahih Muslim 2695"
+     },
+     "review": true
+    },
+    {
+     "id": "s-tasbih5",
+     "title": {
+      "en": "Praise and reliance on Allah",
+      "ms": "Pujian dan pergantungan kepada Allah"
+     },
+     "arabic": "سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+     "translit": "Subhanallah walhamdulillah wa la ilaha illallah wallahu akbar wa la hawla wa la quwwata illa billah",
+     "meaning": {
+      "en": "Glory be to Allah, praise be to Allah, there is no god but Allah, Allah is most great, and there is no might and no strength but in Allah.",
+      "ms": "Maha Suci Allah, segala puji bagi Allah, tiada Tuhan selain Allah, Allah Maha Besar, dan tiada daya serta kekuatan kecuali dengan Allah."
+     },
+     "source": {
+      "en": "Abu Dawud 832",
+      "ms": "Abu Dawud 832"
+     },
+     "review": true
+    },
+    {
+     "id": "s-subhanazim",
+     "title": {
+      "en": "SubhanAllahil-'Azim wa bihamdih",
+      "ms": "SubhanAllahil-'Azim wa bihamdih"
+     },
+     "arabic": "سُبْحَانَ اللَّهِ الْعَظِيمِ وَبِحَمْدِهِ",
+     "translit": "Subhanallahil 'azimi wa bihamdih",
+     "meaning": {
+      "en": "Glory be to Allah the Mighty, and praise be to Him.",
+      "ms": "Maha Suci Allah Yang Maha Agung dan segala puji bagi-Nya."
+     },
+     "source": {
+      "en": "Tirmidhi 3464",
+      "ms": "Tirmizi 3464"
+     },
+     "review": true
+    },
+    {
+     "id": "s-istighfar",
+     "title": {
+      "en": "Astaghfirullahal-'Azim",
+      "ms": "Astaghfirullahal-'Azim"
+     },
+     "arabic": "أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ",
+     "translit": "Astaghfirullahal 'azim",
+     "meaning": {
+      "en": "I ask forgiveness from Allah the Mighty.",
+      "ms": "Aku memohon ampun kepada Allah Yang Maha Agung."
+     },
+     "source": {
+      "en": "The wording is common; seeking forgiveness is taught in the Quran (Nuh 71:10)",
+      "ms": "Lafaz yang lazim; memohon ampun disuruh dalam Al-Quran (Nuh 71:10)"
+     },
+     "review": true
+    },
+    {
+     "id": "s-salamrumah",
+     "title": {
+      "en": "Greeting an empty place",
+      "ms": "Salam ketika masuk tempat kosong"
+     },
+     "arabic": "السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ",
+     "translit": "Assalamu 'alaina wa 'ala 'ibadillahis salihin",
+     "meaning": {
+      "en": "Peace be upon us and upon the righteous servants of Allah.",
+      "ms": "Salam sejahtera ke atas kami dan ke atas hamba-hamba Allah yang soleh."
+     },
+     "source": {
+      "en": "Muwatta Malik 202-205 (words from the tashahhud)",
+      "ms": "Muwatta Malik 202-205 (lafaz daripada tasyahud)"
+     },
+     "review": true
+    }
+   ]
+  },
+  {
+   "id": "selawat",
+   "name": {
+    "en": "Selawat",
+    "ms": "Selawat"
+   },
+   "items": [
+    {
+     "id": "s-jibril",
+     "title": {
+      "en": "Short selawat",
+      "ms": "Selawat ringkas"
+     },
+     "arabic": "صَلَّى اللَّهُ عَلَى مُحَمَّدٍ",
+     "translit": "Sallallahu 'ala Muhammad",
+     "meaning": {
+      "en": "May Allah send blessings on Muhammad.",
+      "ms": "Semoga Allah mencucuri rahmat ke atas Muhammad."
+     },
+     "source": {
+      "en": "Sending blessings on the Prophet is taught in the Quran, Al-Ahzab 33:56",
+      "ms": "Berselawat ke atas Nabi disuruh dalam Al-Quran, Al-Ahzab 33:56"
+     },
+     "note": {
+      "en": "Often called Selawat Jibril.",
+      "ms": "Sering dipanggil Selawat Jibril."
+     },
+     "review": true
+    },
+    {
+     "id": "s-selawat",
+     "title": {
+      "en": "Selawat on the Prophet and his family",
+      "ms": "Selawat ke atas Nabi dan keluarga"
+     },
+     "arabic": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ",
+     "translit": "Allahumma salli 'ala sayyidina Muhammad wa 'ala ali sayyidina Muhammad",
+     "meaning": {
+      "en": "O Allah, send blessings on our master Muhammad and on the family of our master Muhammad.",
+      "ms": "Ya Allah, limpahkanlah rahmat ke atas penghulu kami Muhammad dan ke atas keluarga penghulu kami Muhammad."
+     },
+     "source": {
+      "en": "Sending blessings on the Prophet is taught in the Quran, Al-Ahzab 33:56",
+      "ms": "Berselawat ke atas Nabi disuruh dalam Al-Quran, Al-Ahzab 33:56"
+     },
+     "review": true
+    },
+    {
+     "id": "s-munjiyat",
+     "title": {
+      "en": "Selawat Munjiyat",
+      "ms": "Selawat Munjiyat"
+     },
+     "arabic": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ صَلَاةً تُنْجِينَا بِهَا مِنْ جَمِيعِ الْأَهْوَالِ وَالْآفَاتِ، وَتَقْضِي لَنَا بِهَا جَمِيعَ الْحَاجَاتِ، وَتُطَهِّرُنَا بِهَا مِنْ جَمِيعِ السَّيِّئَاتِ، وَتَرْفَعُنَا بِهَا عِنْدَكَ أَعْلَى الدَّرَجَاتِ، وَتُبَلِّغُنَا بِهَا أَقْصَى الْغَايَاتِ مِنْ جَمِيعِ الْخَيْرَاتِ فِي الْحَيَاةِ وَبَعْدَ الْمَمَاتِ",
+     "translit": "Allahumma salli 'ala sayyidina Muhammadin salatan tunjina biha min jami'il ahwali wal afat, wa taqdi lana biha jami'al hajat, wa tutahhiruna biha min jami'is sayyi'at, wa tarfa'una biha 'indaka a'lad darajat, wa tuballighuna biha aqsal ghayat min jami'il khairati fil hayati wa ba'dal mamat",
+     "meaning": {
+      "en": "O Allah, send blessings on our master Muhammad, blessings by which You save us from all fears and harms, fulfil all our needs, cleanse us of all sins, raise us to the highest ranks with You, and bring us to the furthest goals in all good things, in life and after death.",
+      "ms": "Ya Allah, limpahkanlah rahmat ke atas penghulu kami Muhammad, rahmat yang dengannya Engkau selamatkan kami dari segala ketakutan dan bencana, Engkau tunaikan segala hajat kami, Engkau sucikan kami dari segala dosa, Engkau angkat kami ke darjat tertinggi di sisi-Mu, dan Engkau sampaikan kami ke puncak segala kebaikan ketika hidup dan selepas mati."
+     },
+     "source": {
+      "en": "Composed by scholars, not from a hadith",
+      "ms": "Susunan ulama, bukan daripada hadis"
+     },
+     "review": true
+    },
+    {
+     "id": "s-nariyah",
+     "title": {
+      "en": "Selawat Nariyah (Tafrijiyah)",
+      "ms": "Selawat Nariyah (Tafrijiyah)"
+     },
+     "arabic": "اللَّهُمَّ صَلِّ صَلَاةً كَامِلَةً وَسَلِّمْ سَلَامًا تَامًّا عَلَى سَيِّدِنَا مُحَمَّدٍ الَّذِي تَنْحَلُّ بِهِ الْعُقَدُ، وَتَنْفَرِجُ بِهِ الْكُرَبُ، وَتُقْضَى بِهِ الْحَوَائِجُ، وَتُنَالُ بِهِ الرَّغَائِبُ وَحُسْنُ الْخَوَاتِيمِ، وَيُسْتَسْقَى الْغَمَامُ بِوَجْهِهِ الْكَرِيمِ، وَعَلَى آلِهِ وَصَحْبِهِ فِي كُلِّ لَمْحَةٍ وَنَفَسٍ بِعَدَدِ كُلِّ مَعْلُومٍ لَكَ",
+     "translit": "Allahumma salli salatan kamilatan wa sallim salaman tamman 'ala sayyidina Muhammadinilladhi tanhallu bihil 'uqad, wa tanfariju bihil kurab, wa tuqda bihil hawa'ij, wa tunalu bihir ragha'ibu wa husnul khawatim, wa yustasqal ghamamu bi wajhihil karim, wa 'ala alihi wa sahbihi fi kulli lamhatin wa nafasin bi 'adadi kulli ma'lumin lak",
+     "meaning": {
+      "en": "O Allah, send complete blessings and perfect peace on our master Muhammad, by whom knots are untied, hardships are relieved, needs are met, hopes and good endings are reached, and rain is sought by his noble face, and on his family and companions, in every moment and breath, as many times as all that You know.",
+      "ms": "Ya Allah, limpahkanlah rahmat yang sempurna dan salam yang lengkap ke atas penghulu kami Muhammad, yang dengannya terurai segala simpulan, terlepas segala kesusahan, tertunai segala hajat, tercapai segala keinginan dan kesudahan yang baik, dan dimohon hujan dengan wajahnya yang mulia, serta ke atas keluarga dan sahabatnya, pada setiap kelip mata dan nafas, sebanyak bilangan segala yang Engkau ketahui."
+     },
+     "source": {
+      "en": "Composed by scholars, not from a hadith",
+      "ms": "Susunan ulama, bukan daripada hadis"
+     },
+     "note": {
+      "en": "Scholars differ about this selawat. Please ask your teacher.",
+      "ms": "Ulama berbeza pendapat tentang selawat ini. Sila tanya guru anda."
+     },
+     "review": true
+    },
+    {
+     "id": "s-adrikni",
+     "title": {
+      "en": "Selawat Adrikni",
+      "ms": "Selawat Adrikni"
+     },
+     "arabic": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ قَدْ ضَاقَتْ حِيلَتِي أَدْرِكْنِي يَا رَسُولَ اللَّهِ",
+     "translit": "Allahumma salli 'ala sayyidina Muhammad, qad daqat hilati, adrikni ya Rasulallah",
+     "meaning": {
+      "en": "O Allah, send blessings on our master Muhammad. My means have run out, so reach me, O Messenger of Allah.",
+      "ms": "Ya Allah, limpahkanlah rahmat ke atas penghulu kami Muhammad. Telah sempit ikhtiarku, maka bantulah aku, wahai Rasulullah."
+     },
+     "source": {
+      "en": "Not from a hadith",
+      "ms": "Bukan daripada hadis"
+     },
+     "note": {
+      "en": "Scholars differ about calling on the Prophet directly for help. Many teach to ask Allah alone. Please ask your teacher before reading it.",
+      "ms": "Ulama berbeza pendapat tentang menyeru Rasulullah secara langsung untuk meminta bantuan. Ramai mengajar supaya memohon kepada Allah sahaja. Sila tanya guru anda sebelum membacanya."
+     },
+     "review": true
     }
    ]
   }
@@ -2211,6 +4800,24 @@
     "en": "Glorify the name of your Lord, the Most High — He who created and made everything even, who fixed each thing's measure and guided it, who brings out the pasture and then turns it into dark, dry stubble. We will make you recite, and you will not forget, except what Allah wills. He knows what is said openly and what is hidden. We will make your way easy. So remind, if the reminder helps. The one who fears Allah will take it as a lesson, but the most wretched will turn away from it — the one who enters the great Fire, where he will not die and not live. Truly successful is the one who purifies himself, remembers the name of his Lord, and prays. But you prefer the life of this world, while the Hereafter is better and lasts longer. This was in the earliest scrolls — the scrolls of Ibrahim and Musa.",
     "ms": "Bertasbihlah menyebut nama Tuhanmu Yang Maha Tinggi — Tuhan yang menciptakan lalu menyempurnakan ciptaan-Nya, yang menentukan kadar bagi tiap-tiap sesuatu lalu memberi petunjuk, yang menumbuhkan rumput lalu dijadikan-Nya kering menghitam. Kami akan membacakan (Al-Quran) kepadamu, maka kamu tidak akan lupa, kecuali jika Allah menghendaki. Sesungguhnya Dia mengetahui perkara yang terang dan yang tersembunyi. Dan Kami mudahkan bagimu jalan yang mudah. Maka berilah peringatan, jika peringatan itu bermanfaat. Orang yang takut kepada Allah akan mengambil pelajaran, tetapi orang yang paling celaka akan menjauhinya, iaitu orang yang masuk ke dalam neraka yang besar, di dalamnya dia tidak mati dan tidak (pula) hidup. Sesungguhnya berjayalah orang yang menyucikan dirinya, menyebut nama Tuhannya, lalu dia solat. Tetapi kamu mengutamakan kehidupan dunia, padahal akhirat itu lebih baik dan lebih kekal. Sesungguhnya sifat-sifat itu terdapat dalam kitab-kitab yang dahulu, iaitu kitab-kitab Ibrahim dan Musa."
    }
+  },
+  {
+   "id": "q-sharh",
+   "title": {
+    "en": "Surah Ash-Sharh (Al-Insyirah)",
+    "ms": "Surah Al-Insyirah (Ash-Sharh)"
+   },
+   "arabic": "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ ۝ وَوَضَعْنَا عَنكَ وِزْرَكَ ۝ ٱلَّذِيٓ أَنقَضَ ظَهْرَكَ ۝ وَرَفَعْنَا لَكَ ذِكْرَكَ ۝ فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا ۝ فَإِذَا فَرَغْتَ فَٱنصَبْ ۝ وَإِلَىٰ رَبِّكَ فَٱرْغَب",
+   "translit": "Alam nashrah laka sadrak. Wa wada'na 'anka wizrak. Alladhi anqada zahrak. Wa rafa'na laka dhikrak. Fa inna ma'al-'usri yusra. Inna ma'al-'usri yusra. Fa idha faraghta fansab. Wa ila rabbika farghab.",
+   "meaning": {
+    "en": "Did We not open your heart for you, lift from you the burden that weighed on your back, and raise your name high? So truly, with hardship comes ease. Truly, with hardship comes ease. When you have finished, stand up in devotion, and turn to your Lord with hope.",
+    "ms": "Bukankah Kami telah melapangkan bagimu: dadamu (wahai Muhammad serta mengisinya dengan iman dan hidayah petunjuk). Dan Kami telah meringankan daripadamu: bebanmu (menyiarkan Islam). Yang memberati tanggunganmu, (dengan memberikan berbagai kemudahan dalam melaksanakannya). Dan Kami telah meninggikan bagimu: sebutan namamu (dengan mengurniakan pangkat Nabi dan berbagai kemuliaan). Oleh itu, maka (tetapkanlah kepercayaanmu) bahawa sesungguhnya tiap-tiap kesukaran disertai kemudahan. (Sekali lagi ditegaskan): bahawa sesungguhnya tiap-tiap kesukaran disertai kemudahan. Kemudian apabila engkau telah selesai (daripada sesuatu amal soleh), maka bersungguh-sungguhlah engkau berusaha (mengerjakan amal soleh yang lain). Dan kepada Tuhanmu sahaja hendaklah engkau memohon (apa yang engkau gemar dan ingini)."
+   },
+   "source": {
+    "en": "Quran, Ash-Sharh 94:1-8",
+    "ms": "Al-Quran, Ash-Sharh 94:1-8 (terjemahan Basmeih)"
+   },
+   "review": true
   }
  ],
  "daily": [
