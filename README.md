@@ -34,6 +34,8 @@ Every dua added from saved posts shows its source and "Not yet checked by an ust
 - Malay Quran translation: Abdullah Muhammad Basmeih, via [tanzil.net](https://tanzil.net).
 - Quran reader: Arabic text from the [Tanzil Project](https://tanzil.net) (Uthmani, not changed), English by Saheeh International and Malay by Abdullah Muhammad Basmeih, all through [alquran.cloud](https://alquran.cloud). The rumi is Tanzil's English transliteration, through quran-json. The translations are for non-commercial use, so keep this app free.
 - Prayer times for Malaysia: [JAKIM e-Solat](https://www.e-solat.gov.my). Other places are worked out with [adhan](https://github.com/batoulapps/adhan-js) and are labelled as estimates.
+- Dictionary: words, root letters, counts and verses from the [Quranic Arabic Corpus](http://corpus.quran.com) (version 0.4, © 2011 Kais Dukes, GNU GPL), which is built on the Tanzil text. The short meanings and name notes were written for this app, compared with a word-by-word translation, and are not yet checked by a scholar. To change them, edit `scripts/quran-words.txt` and run `scripts/build-words.py`.
+- Automatic location: zone borders from [jakim.geojson](https://github.com/mptwaktusolat/jakim.geojson), simplified and corrected to match JAKIM's zone list (`scripts/build-zone-map.py`). The location is only used on the phone and is never sent anywhere.
 
 ## Every December: add next year's prayer times
 

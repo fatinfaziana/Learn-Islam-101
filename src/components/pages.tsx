@@ -280,19 +280,3 @@ export function FavPage() {
     </Section>
   )
 }
-
-export function GlossaryPage() {
-  const { t, lang } = useApp()
-  return (
-    <Section title={t(homeCard('glossary').title)}>
-      <dl className="space-y-3">
-        {guide.glossary.map((g) => (
-          <div key={g.term} className="rounded-xl bg-card p-4">
-            <dt className="font-display text-lg text-primary">{lang === 'ms' ? g.ms : g.term}</dt>
-            <dd className="mt-1 text-muted-foreground">{t(g.def as L)}</dd>
-          </div>
-        ))}
-      </dl>
-    </Section>
-  )
-}

@@ -1,4 +1,5 @@
 import { createContext, useContext } from 'react'
+import type { PlaceState } from './lib/place'
 import type { Lang, L } from './types'
 
 export interface AppState {
@@ -8,6 +9,7 @@ export interface AppState {
   toggleFav: (id: string) => void
   counts: Record<string, number>
   setCount: (id: string, n: number) => void
+  where: PlaceState
   go: (page: string, param?: string) => void
 }
 

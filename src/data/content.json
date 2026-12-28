@@ -108,10 +108,6 @@
    "en": "Optional",
    "ms": "Pilihan"
   },
-  "glossary": {
-   "en": "Words explained",
-   "ms": "Maksud istilah"
-  },
   "installHint": {
    "en": "Works offline once opened. You can add it to your home screen.",
    "ms": "Boleh digunakan tanpa internet selepas dibuka. Anda boleh tambah ke skrin utama."
@@ -225,8 +221,8 @@
    "ms": "Lokasi saya"
   },
   "solatLocate": {
-   "en": "Use my location (outside Malaysia)",
-   "ms": "Guna lokasi saya (luar Malaysia)"
+   "en": "Use my location",
+   "ms": "Guna lokasi saya"
   },
   "solatLocating": {
    "en": "Finding your location…",
@@ -283,6 +279,182 @@
   "solatEstimateShort": {
    "en": "⚠️ Estimate only, follow your mosque",
    "ms": "⚠️ Anggaran sahaja, ikut masjid anda"
+  },
+  "solatAutoOn": {
+   "en": "Your location is used each time you open the app. It stays on this phone.",
+   "ms": "Lokasi anda digunakan setiap kali aplikasi dibuka. Ia kekal dalam telefon ini."
+  },
+  "solatDenied": {
+   "en": "Location is turned off for this site. Choose your place from the list, or allow location in your browser's settings and try again.",
+   "ms": "Lokasi dimatikan untuk laman ini. Pilih tempat anda daripada senarai, atau benarkan lokasi dalam tetapan pelayar dan cuba lagi."
+  },
+  "qiblaTitle": {
+   "en": "Qibla",
+   "ms": "Kiblat"
+  },
+  "qiblaStart": {
+   "en": "Start the compass",
+   "ms": "Mulakan kompas"
+  },
+  "qiblaWaiting": {
+   "en": "Starting the compass…",
+   "ms": "Memulakan kompas…"
+  },
+  "qiblaNone": {
+   "en": "This device has no compass. Use a real compass and face the direction above.",
+   "ms": "Peranti ini tiada kompas. Gunakan kompas biasa dan hadap arah di atas."
+  },
+  "qiblaDenied": {
+   "en": "The compass was not allowed. Close this page fully, open it again and tap Allow.",
+   "ms": "Kompas tidak dibenarkan. Tutup halaman ini sepenuhnya, buka semula dan tekan Benarkan."
+  },
+  "qiblaFlat": {
+   "en": "Hold your phone flat",
+   "ms": "Pegang telefon secara mendatar"
+  },
+  "qiblaFacing": {
+   "en": "You are facing the Qibla",
+   "ms": "Anda menghadap kiblat"
+  },
+  "qiblaRight": {
+   "en": "Turn right",
+   "ms": "Pusing ke kanan"
+  },
+  "qiblaLeft": {
+   "en": "Turn left",
+   "ms": "Pusing ke kiri"
+  },
+  "qiblaPoor": {
+   "en": "The compass is not sure. Move your phone in a figure 8 a few times.",
+   "ms": "Kompas kurang tepat. Gerakkan telefon membentuk angka 8 beberapa kali."
+  },
+  "qiblaHowTitle": {
+   "en": "How to use it",
+   "ms": "Cara guna"
+  },
+  "qiblaHow1": {
+   "en": "Hold your phone flat, away from metal, magnets and cars.",
+   "ms": "Pegang telefon secara mendatar, jauh daripada besi, magnet dan kereta."
+  },
+  "qiblaHow2": {
+   "en": "Turn your whole body until 🕋 is at the top, under the small arrow.",
+   "ms": "Pusingkan seluruh badan sehingga 🕋 berada di atas, di bawah anak panah kecil."
+  },
+  "qiblaHow3": {
+   "en": "When the ring turns gold, you are facing the Qibla.",
+   "ms": "Apabila bulatan menjadi emas, anda menghadap kiblat."
+  },
+  "qiblaNote": {
+   "en": "This is a guide. A phone compass can be wrong by several degrees, more so near metal or outside Malaysia. In a mosque or surau, follow the direction marked there.",
+   "ms": "Ini panduan sahaja. Kompas telefon boleh tersasar beberapa darjah, terutama berhampiran besi atau di luar Malaysia. Di masjid atau surau, ikut arah yang ditandakan."
+  },
+  "dictQuran": {
+   "en": "Quran words & names",
+   "ms": "Perkataan al-Quran & nama"
+  },
+  "dictPrayer": {
+   "en": "Prayer words",
+   "ms": "Istilah solat"
+  },
+  "dictSearch": {
+   "en": "Search a name or meaning",
+   "ms": "Cari nama atau maksud"
+  },
+  "dictNames": {
+   "en": "Names for",
+   "ms": "Nama untuk"
+  },
+  "dictAll": {
+   "en": "All",
+   "ms": "Semua"
+  },
+  "dictGirls": {
+   "en": "Girl names",
+   "ms": "Nama perempuan"
+  },
+  "dictBoys": {
+   "en": "Boy names",
+   "ms": "Nama lelaki"
+  },
+  "dictGirl": {
+   "en": "Often a girl’s name",
+   "ms": "Biasanya nama perempuan"
+  },
+  "dictBoy": {
+   "en": "Often a boy’s name",
+   "ms": "Biasanya nama lelaki"
+  },
+  "dictEither": {
+   "en": "Used for girls or boys",
+   "ms": "Digunakan untuk perempuan atau lelaki"
+  },
+  "dictGroup": {
+   "en": "Choose a kind of meaning",
+   "ms": "Pilih jenis maksud"
+  },
+  "dictWords": {
+   "en": "words",
+   "ms": "perkataan"
+  },
+  "dictRoot": {
+   "en": "Root letters",
+   "ms": "Huruf akar"
+  },
+  "dictCount": {
+   "en": "Times this word is in the Quran",
+   "ms": "Bilangan perkataan ini dalam al-Quran"
+  },
+  "dictMore": {
+   "en": "Also in",
+   "ms": "Juga dalam"
+  },
+  "dictOpen": {
+   "en": "open in the Quran",
+   "ms": "buka dalam al-Quran"
+  },
+  "dictNone": {
+   "en": "Not in this list. That does not mean the name is bad: many good names are not words from the Quran. Ask an ustaz or someone who knows Arabic about its meaning.",
+   "ms": "Tiada dalam senarai ini. Itu tidak bermakna nama itu tidak baik: banyak nama yang baik bukan perkataan daripada al-Quran. Tanya ustaz atau orang yang mahir bahasa Arab tentang maksudnya."
+  },
+  "dictNoTerm": {
+   "en": "No prayer word found.",
+   "ms": "Tiada istilah solat ditemui."
+  },
+  "dictAllah": {
+   "en": "This is a name of Allah. People usually put Abdul (\"servant of\") before it, such as Abdul Rahman. Ask an ustaz before using it alone.",
+   "ms": "Ini nama Allah. Biasanya diletakkan Abdul (\"hamba kepada\") di hadapannya, seperti Abdul Rahman. Tanya ustaz sebelum menggunakannya sendirian."
+  },
+  "dictAlso": {
+   "en": "This is also known as one of the names of Allah. Many people have this name, and some add Abdul before it. Ask an ustaz which is better.",
+   "ms": "Ini juga dikenali sebagai salah satu nama Allah. Ramai orang memakai nama ini, dan ada yang menambah Abdul di hadapannya. Tanya ustaz yang mana lebih baik."
+  },
+  "dictHard": {
+   "en": "This word has a hard or bad meaning in the Quran, so think carefully before using it as a name.",
+   "ms": "Perkataan ini membawa maksud yang berat atau buruk dalam al-Quran, jadi fikir dengan teliti sebelum menjadikannya nama."
+  },
+  "dictTipsTitle": {
+   "en": "Before you choose a name",
+   "ms": "Sebelum memilih nama"
+  },
+  "dictTip1": {
+   "en": "Being in the Quran does not make a word a good name. Read its meaning and its verse first.",
+   "ms": "Tidak semua perkataan dalam al-Quran sesuai dijadikan nama. Baca maksud dan ayatnya dahulu."
+  },
+  "dictTip2": {
+   "en": "Check the Arabic spelling. Two names can sound the same but mean different things, such as Sadiq (truthful) and Sadiq (friend).",
+   "ms": "Semak ejaan Arabnya. Dua nama boleh berbunyi sama tetapi berbeza maksud, seperti Sadiq (yang benar) dan Sadiq (sahabat)."
+  },
+  "dictTip3": {
+   "en": "Ask an ustaz before you register the name.",
+   "ms": "Tanya ustaz sebelum mendaftarkan nama."
+  },
+  "dictCheck": {
+   "en": "Short meanings and name notes: not yet checked by an ustaz.",
+   "ms": "Maksud ringkas dan catatan nama: belum disemak oleh ustaz."
+  },
+  "dictSource": {
+   "en": "Words, root letters and counts: Quranic Arabic Corpus,",
+   "ms": "Perkataan, huruf akar dan bilangan: Quranic Arabic Corpus,"
   }
  },
  "home": [
@@ -371,8 +543,20 @@
    }
   },
   {
-   "id": "quran",
+   "id": "qibla",
    "icon": "🕋",
+   "title": {
+    "en": "Qibla",
+    "ms": "Kiblat"
+   },
+   "sub": {
+    "en": "Compass to the Kaaba",
+    "ms": "Kompas ke arah Kaabah"
+   }
+  },
+  {
+   "id": "quran",
+   "icon": "📗",
    "title": {
     "en": "The Quran",
     "ms": "Al-Quran"
@@ -380,6 +564,18 @@
    "sub": {
     "en": "All 114 surahs, works offline",
     "ms": "Semua 114 surah, tanpa internet"
+   }
+  },
+  {
+   "id": "glossary",
+   "icon": "📚",
+   "title": {
+    "en": "Dictionary",
+    "ms": "Kamus"
+   },
+   "sub": {
+    "en": "Quran words, names for children & prayer words",
+    "ms": "Perkataan al-Quran, nama anak & istilah solat"
    }
   },
   {
@@ -404,18 +600,6 @@
    "sub": {
     "en": "What to read for everyday moments",
     "ms": "Bacaan untuk setiap urusan harian"
-   }
-  },
-  {
-   "id": "glossary",
-   "icon": "📚",
-   "title": {
-    "en": "Words Explained",
-    "ms": "Maksud Istilah"
-   },
-   "sub": {
-    "en": "Simple meanings of prayer words",
-    "ms": "Maksud mudah istilah solat"
    }
   }
  ],

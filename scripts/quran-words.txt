@@ -1,0 +1,259 @@
+# lemma in the Quranic Arabic Corpus | name or spelling | English meaning | Malay meaning | group | use | best verse
+# + after use: also one of the well-known names of Allah
+# use: g girl, b boy, u either, w a word more than a name, a a name of Allah, x hard meaning
+nuwr|Nur / Noor|light|cahaya|light|u+|24:35
+DiyaA^'|Dhiya / Diya / Zia|shining light|sinar cahaya|light|u|10:5
+siraAj|Siraj|lamp|pelita|light|b|33:46
+miSobaAH|Misbah|lamp|lampu, pelita|light|b|24:35
+m~uniyr|Munir / Munirah|giving light|yang menerangi|light|u|33:46
+qamar|Qamar|moon|bulan|light|u|10:5
+$amos|Syams / Shams|sun|matahari|light|u|91:1
+n~ajom|Najm|star|bintang|light|b|53:1
+kawokab|Kaukab / Kawkab|star, planet|bintang|light|u|24:35
+vaAqib|Thaqib / Saqib|piercing, very bright|yang bersinar tembus|light|b|86:3
+fajor|Fajr / Fajar|dawn|waktu fajar|light|u|89:1
+SuboH|Subh / Subuh|morning|waktu pagi|light|w|81:18
+DuHFY|Duha / Dhuha|morning brightness|waktu dhuha|light|g|93:1
+<i$oraAq|Isyraq / Ishraq|sunrise|terbit matahari|light|u|38:18
+m~usofirap|Musfirah|bright, shining|berseri-seri|light|g|80:38
+$~afaq|Syafaq / Shafaq|glow of the sky at dusk|cahaya merah waktu senja|light|u|84:16
+saHar|Sahar|the time before dawn|waktu sahur, sebelum fajar|light|g|54:34
+layol|Lail / Layl|night|malam|light|w|92:1
+>ufuq|Ufuq / Ufuk|horizon|ufuk, kaki langit|light|b|81:23
+<iyma`n|Iman|faith|iman, kepercayaan|faith|u|49:7
+<isola`m|Islam|submission to Allah|penyerahan diri kepada Allah|faith|b|3:19
+taqowaY|Taqwa|being mindful of Allah|takwa|faith|g|2:197
+taqiy~|Taqi / Taqiy|mindful of Allah|orang yang bertakwa|faith|b|19:13
+hudFY|Huda|guidance|petunjuk|faith|g|2:2
+ru$od|Rusyd / Rushd|the right way, good sense|jalan yang benar|faith|b|2:256
+r~a$iyd|Rasyid / Rashid|rightly guided, sensible|yang berfikiran waras|faith|b|11:78
+yaqiyn|Yaqin / Yakin|certainty|keyakinan|faith|b|102:5
+Haniyf|Hanif|turning only to the truth|cenderung kepada agama yang benar|faith|b|3:67
+m~uniyb|Munib|turning back to Allah|yang sentiasa kembali kepada Allah|faith|b|11:75
+>aw~aAb|Awwab|always turning back to Allah|yang selalu kembali kepada Allah|faith|b|38:30
+EaAbid|Abid|worshipper|orang yang beribadat|faith|b|21:73
+saAjid|Sajid / Sajidah|one who prostrates|orang yang sujud|faith|u|39:9
+qaAnit|Qanit|devoutly obedient|yang taat dengan khusyuk|faith|b|39:9
+*ikor|Zikr / Zikir|remembrance|peringatan, zikir|faith|w|13:28
+*ikoraY`|Zikra / Dhikra|reminder|peringatan|faith|g|51:55
+tawobap|Taubah / Tawbah|repentance|taubat|faith|w|66:8
+suboHa`n|Subhan|glory be to Allah|Maha Suci Allah|faith|w|17:1
+tasobiyH|Tasbih|glorifying Allah|tasbih, menyucikan Allah|faith|w|17:44
+s~ujuwd|Sujud|prostration|sujud|faith|w|48:29
+fiTorat|Fitrah|the nature Allah created people with|fitrah, sifat semula jadi|faith|w|30:30
+raHomap|Rahmah / Rahmat|mercy|rahmat, belas kasihan|kind|g|21:107
+ra>ofap|Ra'fah|tender pity|belas kasihan|kind|g|57:27
+HanaAn|Hanan|tenderness|kelembutan, kasih sayang|kind|g|19:13
+wud~|Wudd / Wud|affection|kasih sayang|kind|w|19:96
+m~awad~ap|Mawaddah|love|rasa kasih sayang|kind|g|30:21
+Hub~|Hubb|love|kasih, cinta|kind|w|2:165
+maHab~ap|Mahabbah|love|kasih sayang|kind|g|20:39
+xaliyl|Khalil|close friend|sahabat karib|kind|b|4:125
+Sadiyq|Sadiq / Siddiq (صديق)|friend|sahabat|kind|b|24:61
+rafiyq|Rafiq|companion|teman|kind|b|4:69
+l~ay~in|Layyin|gentle|lemah lembut|kind|u|20:44
+Haliym|Halim / Halimah|forbearing, gentle|penyabar, penyantun|kind|u+|37:101
+Sabor|Sabr / Sabar|patience|kesabaran|good|w|2:153
+SaAbir|Sabir / Sabirah|patient|orang yang sabar|good|u|2:153
+$ukuwr|Syukur / Shukur|thankfulness|kesyukuran|good|b|25:62
+$aAkir|Syakir / Shakir|thankful|orang yang bersyukur|good|b|76:3
+$akuwr|Syakur / Shakur|very thankful|yang banyak bersyukur|good|b+|17:3
+Sidoq|Sidq / Sidqi|truth, sincerity|kebenaran, keikhlasan|good|b|19:50
+SaAdiq|Sadiq / Shadiq (صادق)|truthful|yang benar|good|b|19:54
+Sid~iyq|Siddiq|always truthful|yang amat benar|good|b|19:41
+Sid~iyqap|Siddiqah|a very truthful woman|wanita yang amat benar|good|g|5:75
+>amiyn|Amin|trustworthy|yang amanah|good|b|28:26
+>ama`nat|Amanah|trust|amanah|good|w|33:72
+'aAminap|Aminah|safe, secure|yang aman|good|g|16:112
+Sa`liH|Salih / Soleh|righteous|yang soleh, yang baik|good|b|21:105
+muSoliH|Muslih|one who puts things right|orang yang memperbaiki keadaan|good|b|28:19
+muHosin|Muhsin|one who does good|orang yang berbuat baik|good|b|2:112
+<iHosa`n|Ihsan|doing good with excellence|kebaikan, ihsan|good|b|55:60
+Huson|Husn|goodness, beauty|kebaikan, keindahan|good|g|3:14
+HusonaY`|Husna|the best|yang terbaik|good|g|92:6
+Hasan|Hasan / Hassan|good|yang baik|good|b|3:37
+Hasanap|Hasanah|a good thing|kebaikan|good|g|2:201
+xayor|Khair / Khayr|good, better|kebaikan|good|b|99:7
+bir~|Birr|deep goodness|kebajikan|good|w|2:177
+Tay~ib|Tayyib / Taib|good and pure|yang baik lagi suci|good|b|35:10
+Tay~ibap|Tayyibah|good and pure|yang baik|good|g|14:24
+zakiy~|Zaki / Zakiy|pure|yang suci|good|b|19:19
+zakiy~ap|Zakiah / Zakiyyah|pure|yang bersih, suci|good|g|18:74
+Tahuwr|Tahur|pure, cleansing|yang bersih lagi menyucikan|good|w|25:48
+raDiy~|Radhi / Radzi|pleasing, accepted|yang diredhai|good|b|19:6
+raADiyap|Radhiah / Radiyah|satisfied, pleased|yang berpuas hati, redha|good|g|89:28
+m~aroDiy~ap|Mardhiah / Mardiyyah|pleasing to Allah|yang diredhai|good|g|89:28
+riDowa`n|Ridhwan / Ridzuan|Allah's pleasure|keredhaan Allah|good|b|9:72
+Eadol|Adl / Adli|justice|keadilan|good|b|16:90
+qisoT|Qist|fairness|keadilan|good|w|4:135
+saliym|Salim|sound, free from harm|yang sejahtera|good|b|26:89
+kariym|Karim / Karimah|noble, generous|yang mulia|good|u+|12:31
+sala`m|Salam|peace|sejahtera, selamat|joy|u+|36:58
+sakiynap|Sakinah|calm that Allah sends down|ketenangan|joy|g|48:4
+>amon|Amn|safety|keamanan|joy|w|6:82
+bu$oraY`|Bushra / Busyra|good news|berita gembira|joy|g|10:64
+ba$iyr|Basyir / Bashir|bringer of good news|pembawa berita gembira|joy|b|2:119
+muba$~ir|Mubasyir / Mubashir|bringer of good news|pembawa berita gembira|joy|b|33:45
+suruwr|Surur|happiness|kegembiraan|joy|b|76:11
+masoruwr|Masrur|joyful|yang gembira|joy|b|84:9
+saEiyd|Said / Saeed|happy|yang berbahagia|joy|b|11:105
+qur~ap|Qurrah|comfort (as in "comfort of the eyes")|penyejuk (seperti "penyejuk mata")|joy|g|25:74
+yusor|Yusr|ease|kemudahan|joy|u|94:5
+yusoraY`|Yusra|ease|jalan yang mudah|joy|g|87:8
+TuwbaY`|Tuba|blessed joy|kebahagiaan|joy|g|13:29
+naDorap|Nadhrah / Nadrah|radiance|seri wajah|joy|g|83:24
+niEomap|Nikmah / Ni'mah|blessing|nikmat|joy|g|16:18
+naEiym|Naim|delight|kenikmatan|joy|b|56:89
+n~aAEimap|Naimah (ناعمة)|joyful|yang berseri-seri|joy|g|88:8
+faDol|Fadl / Fadhli|bounty|limpah kurnia|joy|b|62:4
+mubaArak|Mubarak / Mubarakah|blessed|yang diberkati|joy|u|19:31
+$ifaA^'|Syifa / Shifa|healing|penyembuh|joy|g|10:57
+hadiy~ap|Hadiyah / Hadiah|gift|hadiah|joy|g|27:35
+rizoq|Rizq / Rizqi|provision|rezeki|joy|b|20:131
+>amal|Amal (أمل)|hope|harapan|joy|g|18:46
+Eilom|Ilm / Ilmu|knowledge|ilmu|know|w|20:114
+Ealiym|Alim|very knowledgeable|yang berilmu|know|b+|12:55
+Hikomap|Hikmah|wisdom|kebijaksanaan|know|g|2:269
+Hakiym|Hakim|wise|yang bijaksana|know|b+|10:1
+n~uhaY`|Nuha|good sense|akal fikiran|know|g|20:54
+baSiyrap|Basirah|clear insight|bukti yang jelas, pandangan hati|know|g|12:108
+bayaAn|Bayan|clear explanation|penjelasan|know|g|55:4
+buroha`n|Burhan|clear proof|bukti|know|b|4:174
+furoqaAn|Furqan|what separates truth from falsehood|pembeza antara yang benar dan yang salah|know|b|25:1
+bay~inap|Bayyinah|clear proof|bukti yang nyata|know|g|98:1
+m~ubiyn|Mubin|clear|yang nyata, jelas|know|b|12:1
+qalam|Qalam|pen|pena|know|w|68:1
+tilaAwat|Tilawah|recitation|bacaan|know|w|2:121
+'aAyap|Ayah / Ayat|sign, verse|tanda, ayat|know|g|36:33
+miyzaAn|Mizan|balance, scale|neraca|know|b|55:7
+Haq~|Haqq|truth|kebenaran|know|w+|17:81
+fatoH|Fath / Fathi|opening, victory|kemenangan, pembukaan|strong|b|48:1
+naSor|Nasr|help, victory|pertolongan|strong|b|110:1
+naSiyr|Nasir / Naseer|helper|penolong|strong|b|8:40
+manSuwr|Mansur|helped by Allah|yang diberi pertolongan|strong|b|17:33
+fawoz|Fauz / Fawz|success|kejayaan|strong|b|9:72
+mafaAz|Mafaz|success|kejayaan|strong|u|78:31
+mufoliHuwn|Muflih|successful|orang yang berjaya|strong|b|2:5
+Eiz~|Izz|honour|kemuliaan|strong|b|19:81
+Eiz~ap|Izzah|honour, might|kemuliaan, kekuatan|strong|g|35:10
+wajiyh|Wajih|honoured|yang terkemuka|strong|b|3:45
+m~akiyn|Makin|firm, of high standing|yang teguh kedudukannya|strong|b|81:20
+say~id|Sayyid / Syed|leader, noble person|ketua, orang yang mulia|strong|b|3:39
+EuloyaA|Ulya / Alya|highest|yang tertinggi|strong|g|9:40
+zulofaY`^|Zulfa|nearness to Allah|kedudukan yang hampir|strong|g|38:40
+$ahiyd|Syahid / Shahid|witness; also a martyr|saksi; juga orang yang mati syahid|strong|b+|4:69
+Ha`fiZ|Hafiz|guardian, protector|penjaga|strong|b|12:64
+waliY~|Wali|protector, close friend|pelindung, wali|strong|b+|10:62
+muja`hidiyn|Mujahid|one who strives for Allah|orang yang berjuang di jalan Allah|strong|b|4:95
+quw~ap|Quwwah|strength|kekuatan|strong|w|51:58
+jan~ap|Jannah|garden, Paradise|taman, syurga|heaven|g|3:133
+firodawos|Firdaus|a garden of Paradise|syurga Firdaus|heaven|u|18:107
+Eadon|Adn / Adni|everlasting home (Gardens of Eden)|tempat tinggal yang kekal|heaven|u|9:72
+kawovar|Kauthar / Kausar|abundance given to the Prophet; a river in Paradise|kebaikan yang banyak; sungai di syurga|heaven|g|108:1
+salosabiyl|Salsabil|a spring in Paradise|mata air di syurga|heaven|g|76:18
+tasoniym|Tasnim|a spring in Paradise|mata air di syurga|heaven|g|83:27
+r~aHiyq|Rahiq|pure drink of Paradise|minuman syurga yang murni|heaven|u|83:25
+misok|Misk|musk|kasturi|heaven|u|83:26
+zanjabiyl|Zanjabil|ginger|halia|heaven|w|76:17
+sundus|Sundus|fine silk|sutera halus|heaven|g|18:31
+Hariyr|Harir|silk|sutera|heaven|u|76:12
+xulod|Khuld|life without end|kekekalan|heaven|w|25:15
+lu&olu&|Lu'lu / Lulu|pearls|mutiara|nature|g|55:22
+marojaAn|Marjan|coral|marjan, batu karang|nature|u|55:22
+yaAquwt|Yaqut|ruby, sapphire|permata delima|nature|u|55:58
+*ahab|Dhahab / Zahab|gold|emas|nature|w|18:31
+r~ayoHaAn|Raihan / Rayhan|sweet-smelling plant|tumbuhan yang harum|nature|u|55:12
+zahorap|Zahrah / Zahra|blossom, splendour|bunga, keindahan|nature|g|20:131
+warodap|Wardah|rose, rose-coloured|mawar, warna mawar|nature|g|55:37
+rawoDap|Raudhah / Rawdah|garden, meadow|taman|nature|g|30:15
+z~ayotuwn|Zaitun|olive|zaitun|nature|g|95:1
+t~iyn|Tin|fig|buah tin|nature|w|95:1
+r~um~aAn|Rumman|pomegranate|delima|nature|u|55:68
+naxol|Nakhl|date palms|pohon kurma|nature|w|50:10
+gayov|Ghaith / Ghayth|rain that brings relief|hujan yang menyelamatkan|nature|b|42:28
+nahar|Nahar / Nahr (نهر)|river|sungai|nature|w|54:54
+baHor|Bahr|sea|laut|nature|w|18:109
+bahojap|Bahjah|beauty that delights|keindahan yang menyenangkan|nature|g|27:60
+bahiyj|Bahij|beautiful, delightful|yang indah|nature|b|50:7
+jamaAl|Jamal|beauty|keindahan|nature|b|16:6
+jamiyl|Jamil / Jamilah|beautiful|yang indah, elok|nature|u|12:18
+ziynap|Zinah / Zeenah|adornment|perhiasan|nature|w|18:46
+samaA^'|Sama|sky|langit|nature|g|50:6
+S~afaA|Safa|a hill beside the Kaaba|bukit berhampiran Kaabah|people|g|2:158
+marowap|Marwah|a hill beside the Kaaba|bukit berhampiran Kaabah|people|g|2:158
+Earafa`t|Arafat|the plain visited on Hajj|padang tempat wukuf ketika haji|people|b|2:198
+muHam~ad|Muhammad|the Prophet ﷺ; "the praised one"|Nabi ﷺ; "yang dipuji"|people|b|48:29
+>aHomad|Ahmad|a name of the Prophet ﷺ|nama Nabi ﷺ|people|b|61:6
+A^dam|Adam|the first prophet|nabi yang pertama|people|b|2:31
+<idoriys|Idris|a prophet|seorang nabi|people|b|19:56
+nuwH|Nuh|a prophet (Noah)|seorang nabi|people|b|71:1
+huwd|Hud|a prophet|seorang nabi|people|b|11:50
+Sa`liH2|Salih / Saleh (the prophet)|a prophet|seorang nabi|people|b|7:73
+<iboraAhiym|Ibrahim|a prophet (Abraham)|seorang nabi|people|b|16:120
+luwT|Lut / Luth|a prophet (Lot)|seorang nabi|people|b|7:80
+<isomaAEiyl|Ismail|a prophet (Ishmael)|seorang nabi|people|b|19:54
+<isoHaAq|Ishaq|a prophet (Isaac)|seorang nabi|people|b|37:112
+yaEoquwb|Yaqub / Yaakub|a prophet (Jacob)|seorang nabi|people|b|19:49
+yuwsuf|Yusuf|a prophet (Joseph)|seorang nabi|people|b|12:4
+>ay~uwb|Ayub / Ayyub|a prophet (Job)|seorang nabi|people|b|21:83
+$uEayob|Syuaib / Shuaib|a prophet|seorang nabi|people|b|7:85
+muwsaY`|Musa|a prophet (Moses)|seorang nabi|people|b|20:9
+ha`ruwn|Harun|a prophet (Aaron)|seorang nabi|people|b|19:53
+daAwud|Daud / Dawud|a prophet (David)|seorang nabi|people|b|38:17
+sulayoma`n|Sulaiman|a prophet (Solomon)|seorang nabi|people|b|27:16
+<iloyaAs|Ilyas|a prophet|seorang nabi|people|b|37:123
+{loyasaEa|Ilyasa / Alyasa|a prophet|seorang nabi|people|b|38:48
+yuwnus|Yunus|a prophet (Jonah)|seorang nabi|people|b|37:139
+zakariy~aA|Zakaria / Zakariyya|a prophet|seorang nabi|people|b|19:2
+yaHoyaY`|Yahya|a prophet (John)|seorang nabi|people|b|19:7
+EiysaY|Isa|a prophet (Jesus)|seorang nabi|people|b|3:45
+maroyam|Maryam / Mariam|the mother of Prophet Isa|ibu Nabi Isa|people|g|3:42
+Eimora`n|Imran|the father of Maryam|bapa Maryam|people|b|3:35
+luqoma`n|Luqman|a wise man who advised his son|orang bijaksana yang menasihati anaknya|people|b|31:12
+zayod|Zaid / Zayd|a companion of the Prophet ﷺ|seorang sahabat Nabi ﷺ|people|b|33:37
+{ll~ah|Allah|Allah; Abdullah means "servant of Allah"|Allah; Abdullah bermaksud "hamba Allah"|allah|a|2:255
+r~aHoma`n|Ar-Rahman|the Most Gracious|Yang Maha Pemurah|allah|a|55:1
+r~aHiym|Ar-Rahim|the Most Merciful|Yang Maha Mengasihani|allah|a|1:3
+qud~uws|Al-Quddus|the Most Holy|Yang Maha Suci|allah|a|59:23
+xa`liq|Al-Khaliq|the Creator|Yang Maha Menciptakan|allah|a|59:24
+r~az~aAq|Ar-Razzaq|the Provider|Yang Maha Memberi Rezeki|allah|a|51:58
+gaf~aAr|Al-Ghaffar|the One who forgives again and again|Yang Maha Pengampun|allah|a|20:82
+gafuwr|Al-Ghafur|the Most Forgiving|Yang Maha Pengampun|allah|a|39:53
+wah~aAb|Al-Wahhab|the Giver of gifts|Yang Maha Memberi|allah|a|3:8
+fat~aAH|Al-Fattah|the Judge, the Opener|Yang Maha Memberi Keputusan|allah|a|34:26
+Eaziyz|Al-Aziz|the Almighty|Yang Maha Kuasa|allah|a|59:23
+samiyE|As-Sami|the All-Hearing|Yang Maha Mendengar|allah|a|2:127
+baSiyr|Al-Basir|the All-Seeing|Yang Maha Melihat|allah|a|17:1
+laTiyf|Al-Latif|the Most Subtle and Kind|Yang Maha Halus lagi Lemah Lembut|allah|a|42:19
+S~amad|As-Samad|the One everyone depends on|Yang menjadi tumpuan segala permohonan|allah|a|112:2
+qaAdir|Al-Qadir|the All-Able|Yang Maha Kuasa|allah|a|6:65
+Hamiyd|Al-Hamid|the Praiseworthy|Yang Maha Terpuji|allah|a|14:1
+m~ajiyd|Al-Majid|the Most Glorious|Yang Maha Mulia|allah|a|11:73
+waduwd|Al-Wadud|the Most Loving|Yang Maha Pengasih|allah|a|85:14
+Hay~|Al-Hayy|the Ever-Living|Yang Tetap Hidup|allah|a|2:255
+qay~uwm|Al-Qayyum|the One who sustains everything|Yang Kekal Mentadbir makhluk-Nya|allah|a|2:255
+taw~aAb|At-Tawwab|the One who accepts repentance|Yang Maha Penerima Taubat|allah|a|2:37
+ra'uwf|Ar-Ra'uf|the Most Kind|Yang Amat Melimpah Belas Kasihan|allah|a|2:143
+ZaAlim|Zalim|wrongdoer|orang yang zalim|hard|x|14:42
+kaAfir|Kafir|disbeliever|orang kafir|hard|x|64:2
+faAsiq|Fasiq / Fasik|openly disobedient|orang yang fasik|hard|x|49:6
+jaAhil|Jahil|ignorant|orang yang jahil|hard|x|25:63
+faAjir|Fajir|wicked|orang yang berbuat dosa|hard|x|71:27
+ka`*ib|Kadhib / Kazib|liar|pendusta|hard|x|39:3
+HaAsid|Hasid|one who envies|orang yang dengki|hard|x|113:5
+mutakab~ir|Mutakabbir|arrogant, when said of a person|sombong, jika tentang manusia|hard|x|40:35
+Huzon|Huzn|grief|kesedihan|hard|x|12:84
+Easiyr|Asir (عسير)|difficult|yang sukar|hard|x|74:9
+Eaqiym|Aqim|barren|mandul|hard|x|51:29
+zafiyr|Zafir (زفير)|groaning (not ظافر, "victorious")|keluhan (bukan ظافر, "yang menang")|hard|x|11:106
+wayol|Wail / Wayl|woe, destruction|kecelakaan, kebinasaan|hard|x|104:1
+laZaY`|Laza|blazing fire of Hell|api neraka yang menjulang|hard|x|70:15
+saqar|Saqar|a name of Hell|nama neraka|hard|x|74:26
+jahan~am|Jahannam|Hell|neraka Jahanam|hard|x|89:23
+zaq~uwm|Zaqqum|the bitter tree of Hell|pokok pahit di neraka|hard|x|44:43
+<iboliys|Iblis|the devil who refused to bow to Adam|iblis yang enggan sujud kepada Adam|hard|x|2:34
+$ayoTa`n|Syaitan / Shaytan|devil|syaitan|hard|x|35:6
+firoEawon|Firaun|Pharaoh, the tyrant who fought Musa|raja zalim yang menentang Musa|hard|x|28:4
+qa`ruwn|Qarun|a rich, arrogant man swallowed by the earth|orang kaya sombong yang ditelan bumi|hard|x|28:76
+ha`ma`n|Haman|Pharaoh's helper|pembantu Firaun|hard|x|28:6
+s~aAmiriY~|Samiri|the man who made the golden calf|orang yang membuat patung anak lembu|hard|x|20:85

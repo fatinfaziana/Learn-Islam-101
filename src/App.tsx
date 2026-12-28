@@ -2,11 +2,14 @@ import { useEffect, useMemo } from 'react'
 import { AppContext, type AppState } from './context'
 import { home, ui } from './lib/content'
 import { useRoute, useStored } from './lib/hooks'
+import { usePlaceState } from './lib/place'
 import type { Lang, L } from './types'
 import { BackButton, Card, NavCard } from './components/Layout'
 import {
-  BeforePage, DailyPage, FavPage, GlossaryPage, PrayPage, StartPage, SunnahPage, SurahPage, TopicPage, WuduPage,
+  BeforePage, DailyPage, FavPage, PrayPage, StartPage, SunnahPage, SurahPage, TopicPage, WuduPage,
 } from './components/pages'
+import DictionaryPage from './components/DictionaryPage'
+import QiblaPage from './components/QiblaPage'
 import QuranPage from './components/QuranPage'
 import SolatBar from './components/SolatBar'
 import SolatPage from './components/SolatPage'
@@ -19,6 +22,7 @@ export default function App() {
   const [counts, setCounts] = useStored<Record<string, number>>('dpc-counts', {})
   const [size, setSize] = useStored<number>('dpc-size', 1)
   const [route, go] = useRoute()
+  const where = usePlaceState()
 
   const t = (v: L) => v[lang]
 
@@ -39,9 +43,10 @@ export default function App() {
       toggleFav: (id) => setFavs((f) => (f.includes(id) ? f.filter((x) => x !== id) : [...f, id])),
       counts,
       setCount: (id, n) => setCounts((c) => ({ ...c, [id]: n })),
+      where,
       go,
     }),
-    [lang, favs, counts, go, setFavs, setCounts],
+    [lang, favs, counts, where, go, setFavs, setCounts],
   )
 
   const step = (d: number) => {
@@ -118,7 +123,8 @@ export default function App() {
             {page === 'quran' && <QuranPage param={route.param} />}
             {page === 'solat' && <SolatPage />}
             {page === 'daily' && <DailyPage />}
-            {page === 'glossary' && <GlossaryPage />}
+            {page === 'glossary' && <DictionaryPage param={route.param} />}
+            {page === 'qibla' && <QiblaPage />}
             {page === 'fav' && <FavPage />}
           </main>
         )}

@@ -5,7 +5,7 @@ import { NAMES, useSolat } from '../lib/useSolat'
 
 /** Today's prayer times in one row, for the top of the home page. */
 export default function SolatBar() {
-  const { t, go } = useApp()
+  const { t, go, where } = useApp()
   const { now, place, loading, shown, next, date, countdown, locale } = useSolat()
   // One row of six; with enlarged text on a phone, two rows of three so nothing is hidden or shrunk.
   const large = parseFloat(getComputedStyle(document.documentElement).fontSize) > 18
@@ -24,7 +24,7 @@ export default function SolatBar() {
         </p>
       </div>
       <button onClick={() => go('solat')} className="mt-1 block max-w-full text-left text-sm text-muted-foreground">
-        📍 {t(place.name)} · <span className="font-semibold text-primary underline">{t(ui.solatChange)}</span>
+        📍 {t(where.geo === 'busy' ? ui.solatLocating : place.name)} · <span className="font-semibold text-primary underline">{t(ui.solatChange)}</span>
       </button>
       <ul className={`mt-3 grid min-h-20 sm:grid-cols-6 sm:gap-1 ${large ? 'grid-cols-3 gap-1' : 'grid-cols-6'}`}>
         {!loading &&

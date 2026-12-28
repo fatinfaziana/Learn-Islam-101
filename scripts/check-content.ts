@@ -3,6 +3,8 @@ import { allReadings, guide, home, prayers, readings, sunnah, surahs, ui, wudu }
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import quran from '../src/data/quran-index.json'
 import zones from '../src/data/zones.json'
+import words from '../src/data/words.json'
+import { zoneAt } from '../src/lib/place'
 import { dayOfYear } from '../src/lib/solat'
 import { buildPrayer } from '../src/lib/prayer'
 
@@ -65,8 +67,35 @@ for (const year of years) for (const z of zones) {
   if (d.days.some((t) => t.length !== 6 || t.some((x, i) => x >= 1440 || (i > 0 && x <= t[i - 1])))) fail(`${file}: times out of order`)
 }
 
+// Dictionary: both languages, and every verse exists.
+for (const w of words) {
+  if (!w.def.en.trim() || !w.def.ms.trim() || !w.ar || !w.name) fail(`word ${w.id}: something is missing`)
+  for (const at of w.at) {
+    const [s, a] = at.split(':').map(Number)
+    if (!quran[s - 1] || a < 1 || a > quran[s - 1].count) fail(`word ${w.id}: no verse ${at}`)
+  }
+}
+
+// Automatic location: well-known towns must land in the zone JAKIM lists them in.
+const map = JSON.parse(readFileSync('public/zones-map.json', 'utf8')) as Record<string, number[][]>
+const towns: [string, number, number, string | null][] = [
+  ['Kuala Lumpur', 3.147, 101.694, 'WLY01'], ['Putrajaya', 2.926, 101.696, 'WLY01'], ['Shah Alam', 3.073, 101.518, 'SGR01'],
+  ['Klang', 3.044, 101.446, 'SGR03'], ['Kuala Selangor', 3.34, 101.25, 'SGR02'], ['Ipoh', 4.597, 101.09, 'PRK02'], ['Teluk Intan', 4.022, 101.021, 'PRK05'],
+  ['Parit Buntar', 5.127, 100.493, 'PRK06'], ['George Town', 5.414, 100.329, 'PNG01'], ['Alor Setar', 6.124, 100.368, 'KDH01'], ['Langkawi', 6.32, 99.85, 'KDH06'],
+  ['Kangar', 6.44, 100.198, 'PLS01'], ['Kota Bharu', 6.125, 102.238, 'KTN01'], ['Kuala Terengganu', 5.329, 103.137, 'TRG01'], ['Kuantan', 3.808, 103.326, 'PHG02'],
+  ['Kuala Rompin', 2.8, 103.49, 'PHG07'], ['Johor Bahru', 1.492, 103.741, 'JHR02'], ['Batu Pahat', 1.85, 102.933, 'JHR04'], ['Melaka', 2.195, 102.249, 'MLK01'],
+  ['Seremban', 2.726, 101.938, 'NGS03'], ['Kuching', 1.55, 110.34, 'SWK08'], ['Miri', 4.4, 113.99, 'SWK02'], ['Sibu', 2.29, 111.83, 'SWK04'],
+  ['Kota Kinabalu', 5.98, 116.07, 'SBH07'], ['Sandakan', 5.84, 118.12, 'SBH01'], ['Tawau', 4.25, 117.89, 'SBH04'], ['Labuan', 5.28, 115.24, 'WLY02'],
+  ['Singapore', 1.352, 103.82, null], ['Woodlands', 1.437, 103.786, null], ['Bandar Seri Begawan', 4.903, 114.94, null], ['Hat Yai', 7.008, 100.47, null],
+]
+for (const [name, lat, lon, zone] of towns) {
+  const got = zoneAt(map, lat, lon, zone !== null)
+  if (got !== zone) fail(`${name} is in ${got} instead of ${zone}`)
+}
+for (const id of Object.keys(map)) if (!zones.some((z) => z.id === id)) fail(`map zone ${id} is not a JAKIM zone`)
+
 if (errors.length) {
   console.error(errors.join('\n'))
   process.exit(1)
 }
-console.log(`OK: ${allReadings.length} readings, ${prayers.length} prayers, ${sunnah.length} sunnah prayers, ${verses} Quran verses, JAKIM times for ${years.join(', ')} checked`)
+console.log(`OK: ${allReadings.length} readings, ${prayers.length} prayers, ${sunnah.length} sunnah prayers, ${verses} Quran verses, ${words.length} dictionary words, JAKIM times for ${years.join(', ')} checked`)

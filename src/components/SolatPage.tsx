@@ -9,25 +9,11 @@ import { Card, Section } from './Layout'
 const states = [...new Set(zones.map((z) => z.state))]
 
 export default function SolatPage() {
-  const { t } = useApp()
+  const { t, where } = useApp()
+  const { saved, geo } = where
   const [offset, setOffset] = useState(0)
-  const [geo, setGeo] = useState<'idle' | 'busy' | 'failed'>('idle')
-  const { saved, setSaved, hanafi, setHanafi, zone, loading, shown, next, hhmm, date, countdown } = useSolat(offset)
+  const { hanafi, setHanafi, zone, loading, shown, next, hhmm, date, countdown } = useSolat(offset)
   const button = 'rounded-full border border-border px-4 py-2 text-sm font-semibold text-primary'
-
-  const locate = () => {
-    if (!navigator.geolocation) return setGeo('failed')
-    setGeo('busy')
-    navigator.geolocation.getCurrentPosition(
-      (p) => {
-        // Two decimals is about 1 km: enough for prayer times, and it stays on this phone.
-        setSaved({ id: 'here', lat: Number(p.coords.latitude.toFixed(2)), lon: Number(p.coords.longitude.toFixed(2)) })
-        setGeo('idle')
-      },
-      () => setGeo('failed'),
-      { timeout: 20000, maximumAge: 6e5 },
-    )
-  }
 
   return (
     <Section title={t(ui.solatTitle)}>
@@ -35,7 +21,7 @@ export default function SolatPage() {
         <span className="mb-2 block text-sm text-muted-foreground">{t(ui.solatPlace)}</span>
         <select
           value={saved.id}
-          onChange={(e) => setSaved({ id: e.target.value })}
+          onChange={(e) => where.choose(e.target.value)}
           className="w-full rounded-xl border border-input bg-card px-4 py-3 text-lg text-foreground"
         >
           {saved.id === 'here' && <option value="here">{t(ui.solatHere)}</option>}
@@ -57,10 +43,11 @@ export default function SolatPage() {
           </optgroup>
         </select>
       </label>
-      <button onClick={locate} disabled={geo === 'busy'} className={button}>
+      <button onClick={where.locate} disabled={geo === 'busy'} className={button}>
         📍 {t(geo === 'busy' ? ui.solatLocating : ui.solatLocate)}
       </button>
-      {geo === 'failed' && <p role="alert" className="text-sm text-accent-foreground">{t(ui.solatLocateFailed)}</p>}
+      {where.auto && geo === 'idle' && <p className="text-sm text-muted-foreground">✓ {t(ui.solatAutoOn)}</p>}
+      {(geo === 'failed' || geo === 'denied') && <p role="alert" className="text-sm text-accent-foreground">{t(geo === 'denied' ? ui.solatDenied : ui.solatLocateFailed)}</p>}
 
       {next && !loading && (
         <Card tone="strong">

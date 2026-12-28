@@ -1,10 +1,9 @@
 import { useEffect, useState } from 'react'
 import { useApp } from '../context'
-import zones from '../data/zones.json'
 import type { L } from '../types'
-import { ui } from './content'
 import { useStored } from './hooks'
-import { addDays, calculate, CITIES, clock, fromTimetable, loadTimetable, PRAYERS, type Day, type Place, type PrayerId, type Timetable } from './solat'
+import { resolve } from './place'
+import { addDays, calculate, clock, fromTimetable, loadTimetable, PRAYERS, type Day, type PrayerId, type Timetable } from './solat'
 
 export const NAMES: Record<PrayerId, L> = {
   subuh: { en: 'Fajr', ms: 'Subuh' },
@@ -15,30 +14,13 @@ export const NAMES: Record<PrayerId, L> = {
   isyak: { en: 'Isha', ms: 'Isyak' },
 }
 
-interface Saved {
-  id: string
-  lat?: number
-  lon?: number
-}
-
-function resolve({ id, lat, lon }: Saved): { place: Place; zone?: string } {
-  const zone = zones.find((z) => z.id === id)
-  if (zone) return { zone: zone.id, place: { name: { en: zone.area, ms: zone.area }, lat: zone.at[0], lon: zone.at[1], tz: 'Asia/Kuala_Lumpur', method: 'jakim' } }
-  const city = CITIES.find((c) => c.id === id)
-  if (city) return { place: city }
-  if (id === 'here' && lat !== undefined && lon !== undefined)
-    return { place: { name: ui.solatHere, lat, lon, tz: Intl.DateTimeFormat().resolvedOptions().timeZone, method: 'mwl' } }
-  return resolve({ id: 'WLY01' })
-}
-
 /** Prayer times for the saved place, kept up to date every second. `offset` is the number of days from today. */
 export function useSolat(offset = 0) {
-  const { lang } = useApp()
-  const [saved, setSaved] = useStored<Saved>('dpc-solat-place', { id: 'WLY01' })
+  const { lang, where } = useApp()
   const [hanafi, setHanafi] = useStored('dpc-solat-hanafi', false)
   const [now, setNow] = useState(() => new Date())
   const [tables, setTables] = useState<Record<string, Timetable | null>>({})
-  const { place, zone } = resolve(saved)
+  const { place, zone } = resolve(where.saved)
 
   useEffect(() => {
     const id = setInterval(() => setNow(new Date()), 1000)
@@ -74,5 +56,5 @@ export function useSolat(offset = 0) {
   const pad = (n: number) => String(n).padStart(2, '0')
   const date = new Intl.DateTimeFormat(locale, { timeZone: 'UTC', weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(Date.UTC(day.y, day.m - 1, day.d)))
   const countdown = `${pad(Math.floor(left / 3600))}:${pad(Math.floor(left / 60) % 60)}:${pad(left % 60)}`
-  return { saved, setSaved, hanafi, setHanafi, now, place, zone, loading, shown, next, hhmm, date, countdown, locale }
+  return { hanafi, setHanafi, now, place, zone, loading, shown, next, hhmm, date, countdown, locale }
 }
