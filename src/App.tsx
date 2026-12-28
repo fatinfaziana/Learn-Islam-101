@@ -8,6 +8,7 @@ import {
   BeforePage, DailyPage, FavPage, GlossaryPage, PrayPage, StartPage, SunnahPage, SurahPage, TopicPage, WuduPage,
 } from './components/pages'
 import QuranPage from './components/QuranPage'
+import SolatBar from './components/SolatBar'
 import SolatPage from './components/SolatPage'
 
 const SIZES = [0.9, 1, 1.15, 1.3, 1.5]
@@ -56,7 +57,7 @@ export default function App() {
           <button onClick={() => go('home')} className="font-display text-lg text-primary">
             {t(ui.appName)}
           </button>
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <div className="flex rounded-full border border-border p-1" role="group" aria-label={t(ui.textSize)}>
               <button onClick={() => step(-1)} aria-label={t(ui.smaller)} className="rounded-full px-3 py-1 text-sm font-semibold text-muted-foreground">
                 A−
@@ -82,6 +83,7 @@ export default function App() {
 
         {page === 'home' ? (
           <>
+            <SolatBar />
             <section className="py-10 text-center">
               <h1 dir="rtl" lang="ar" className="animate-write font-arabic text-5xl leading-[1.6] text-primary sm:text-6xl">
                 بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ

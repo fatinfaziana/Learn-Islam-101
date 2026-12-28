@@ -267,6 +267,22 @@
   "solatNoAlarm": {
    "en": "This page cannot play the azan or remind you when the app is closed.",
    "ms": "Halaman ini tidak boleh memainkan azan atau mengingatkan anda apabila aplikasi ditutup."
+  },
+  "solatTitle": {
+   "en": "Prayer Times",
+   "ms": "Waktu Solat"
+  },
+  "solatChange": {
+   "en": "Change place",
+   "ms": "Tukar tempat"
+  },
+  "solatJakim": {
+   "en": "✓ Official JAKIM times",
+   "ms": "✓ Waktu rasmi JAKIM"
+  },
+  "solatEstimateShort": {
+   "en": "⚠️ Estimate only, follow your mosque",
+   "ms": "⚠️ Anggaran sahaja, ikut masjid anda"
   }
  },
  "home": [
@@ -364,18 +380,6 @@
    "sub": {
     "en": "All 114 surahs, works offline",
     "ms": "Semua 114 surah, tanpa internet"
-   }
-  },
-  {
-   "id": "solat",
-   "icon": "🕰️",
-   "title": {
-    "en": "Prayer Times",
-    "ms": "Waktu Solat"
-   },
-   "sub": {
-    "en": "Today's times, works offline",
-    "ms": "Waktu hari ini, tanpa internet"
    }
   },
   {
