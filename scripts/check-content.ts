@@ -15,7 +15,7 @@ for (const r of allReadings) {
   for (const [k, v] of Object.entries({ note: r.note, source: r.source })) if (v && (!v.en?.trim() || !v.ms?.trim())) fail(`${r.id}: ${k} missing in en or ms`)
   if (r.review && !r.source) fail(`${r.id}: waiting for review but no source given`)
 }
-for (const r of [...readings, ...surahs]) {
+for (const r of allReadings) {
   if (seen.has(r.id)) fail(`duplicate id ${r.id}`)
   seen.add(r.id)
 }

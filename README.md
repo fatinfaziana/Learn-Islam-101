@@ -26,7 +26,7 @@ The build uses relative paths, so it also works on Netlify, Vercel or any static
 
 The Arabic, transliterations and translations were written and gathered without review by a scholar. Please have an ustaz check them before sharing widely. Where scholars differ (opening dua, Qunut in Fajr, what breaks wudu), the app says so and marks optional parts.
 
-Every dua added from saved posts shows its source and "Not yet checked by an ustaz" (`source` and `review` in `content.json`). Duas without a known hadith source sit in their own "No source" topics. Please keep it that way until a scholar has checked them, then remove `review`.
+Every dua added from saved posts shows its source and "Not yet checked by an ustaz" (`source` and `review` in `content.json`). Duas without a known source are left out until a scholar has checked them. Remove `review` only after a scholar has checked that entry.
 
 ## Credits
 
