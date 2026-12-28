@@ -19,7 +19,10 @@ export interface Reading {
 export interface Topic {
   id: string
   name: L
+  note?: L
   items: Reading[]
+  /** Ids of readings kept in another topic or page that also belong here. */
+  also?: string[]
 }
 
 export interface HomeCard {

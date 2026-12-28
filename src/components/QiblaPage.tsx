@@ -10,8 +10,8 @@ type IosOrientation = { requestPermission?: () => Promise<'granted' | 'denied'> 
 type Status = 'ask' | 'waiting' | 'on' | 'none' | 'denied'
 
 const POINTS = {
-  en: ['north', 'north-east', 'east', 'south-east', 'south', 'south-west', 'west', 'north-west'],
-  ms: ['utara', 'timur laut', 'timur', 'tenggara', 'selatan', 'barat daya', 'barat', 'barat laut'],
+  en: ['north', 'north-north-east', 'north-east', 'east-north-east', 'east', 'east-south-east', 'south-east', 'south-south-east', 'south', 'south-south-west', 'south-west', 'west-south-west', 'west', 'west-north-west', 'north-west', 'north-north-west'],
+  ms: ['utara', 'utara timur laut', 'timur laut', 'timur timur laut', 'timur', 'timur tenggara', 'tenggara', 'selatan tenggara', 'selatan', 'selatan barat daya', 'barat daya', 'barat barat daya', 'barat', 'barat barat laut', 'barat laut', 'utara barat laut'],
 }
 const LETTERS = { en: ['N', 'E', 'S', 'W'], ms: ['U', 'T', 'S', 'B'] }
 
@@ -72,7 +72,7 @@ export default function QiblaPage() {
   const off = live ? ((qibla - heading + 540) % 360) - 180 : 180
   const facing = live && flat && Math.abs(off) <= 5
   const degrees = Math.round(qibla) % 360
-  const point = POINTS[lang][Math.round(qibla / 45) % 8]
+  const point = POINTS[lang][Math.round(qibla / 22.5) % 16]
 
   return (
     <Section title={t(ui.qiblaTitle)}>

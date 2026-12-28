@@ -117,7 +117,7 @@ export default function App() {
             {page === 'wudhu' && <WuduPage />}
             {page === 'pray' && <PrayPage />}
             {page === 'sunat' && <SunnahPage />}
-            {page === 'dua' && <TopicPage kind="dua" />}
+            {page === 'dua' && <TopicPage kind="dua" initial={route.param} />}
             {page === 'zikir' && <TopicPage kind="zikir" initial={route.param} />}
             {page === 'surah' && <SurahPage />}
             {page === 'quran' && <QuranPage param={route.param} />}

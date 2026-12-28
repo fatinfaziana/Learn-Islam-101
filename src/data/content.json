@@ -1764,6 +1764,48 @@
    ]
   },
   {
+   "id": "face",
+   "name": {
+    "en": "Radiant Face & Mirror",
+    "ms": "Wajah Berseri & Cermin"
+   },
+   "note": {
+    "en": "Many people read the Yusuf and Taha verses here for a radiant face. We found no hadith that promises this, so read them as Quran and ask Allah in your own words too.",
+    "ms": "Ramai membaca ayat Yusuf dan Taha di sini untuk wajah berseri. Kami tidak menemui hadis yang menjanjikannya, jadi bacalah sebagai al-Quran dan mohon juga kepada Allah dengan kata-kata sendiri."
+   },
+   "also": [
+    "h-mirror",
+    "s-nur",
+    "v-12-4",
+    "v-20-39",
+    "d-health-turbah"
+   ],
+   "items": [
+    {
+     "id": "s-atini-nura",
+     "title": {
+      "en": "O Allah, give me light",
+      "ms": "Ya Allah, berilah aku cahaya"
+     },
+     "arabic": "اللَّهُمَّ أَعْطِنِي نُورًا",
+     "translit": "Allahumma a'tini nura",
+     "meaning": {
+      "en": "O Allah, give me light.",
+      "ms": "Ya Allah, berilah aku cahaya."
+     },
+     "note": {
+      "en": "The Prophet ﷺ said this at the end of a longer dua for light, on his way to the dawn prayer. It is about light in general, not only the face.",
+      "ms": "Nabi ﷺ membacanya di akhir doa memohon cahaya yang lebih panjang, ketika keluar untuk solat Subuh. Ia tentang cahaya secara umum, bukan wajah sahaja."
+     },
+     "source": {
+      "en": "Sahih Muslim 763 (part of a longer dua)",
+      "ms": "Sahih Muslim 763 (sebahagian daripada doa yang lebih panjang)"
+     },
+     "review": true
+    }
+   ]
+  },
+  {
    "id": "protection",
    "name": {
     "en": "Protection",
@@ -4496,7 +4538,16 @@
    "meaning": {
     "en": "O Allah, You made my appearance beautiful, so make my character beautiful too.",
     "ms": "Ya Allah, Engkau telah memperelokkan kejadianku, maka perelokkanlah akhlakku."
-   }
+   },
+   "note": {
+    "en": "The dua is from a hadith. The reports that link it to looking in a mirror are weak, so you can say it at any time. The wording here is slightly different from the hadith.",
+    "ms": "Doa ini daripada hadis. Riwayat yang mengaitkannya dengan melihat cermin adalah lemah, jadi ia boleh dibaca pada bila-bila masa. Lafaz di sini sedikit berbeza daripada hadis."
+   },
+   "source": {
+    "en": "Similar wording in Musnad Ahmad 3823 and Sahih Ibn Hibban",
+    "ms": "Lafaz hampir sama dalam Musnad Ahmad 3823 dan Sahih Ibn Hibban"
+   },
+   "review": true
   },
   {
    "id": "h-sneeze",

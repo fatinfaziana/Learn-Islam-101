@@ -238,7 +238,8 @@ export function TopicPage({ kind, initial }: { kind: 'dua' | 'zikir'; initial?: 
   return (
     <Section title={t(homeCard(kind).title)}>
       <Select label={t(ui.chooseTopic)} value={id} onChange={setId} options={topics} text={(o) => t(o.name)} />
-      {topic.items.map((it) => (
+      {topic.note && <Card>{t(topic.note)}</Card>}
+      {[...(topic.also ?? []).flatMap((x) => allReadings.find((r) => r.id === x) ?? []), ...topic.items].map((it) => (
         <ReadingCard key={it.id} item={it} />
       ))}
     </Section>

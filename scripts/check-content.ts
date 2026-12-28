@@ -1,5 +1,5 @@
 // Sanity checks for the guide's content. Run with `npm test`.
-import { allReadings, guide, home, prayers, readings, sunnah, surahs, ui, wudu } from '../src/lib/content'
+import { allReadings, duaTopics, guide, home, prayers, readings, sunnah, surahs, ui, wudu, zikirTopics } from '../src/lib/content'
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import quran from '../src/data/quran-index.json'
 import zones from '../src/data/zones.json'
@@ -66,6 +66,9 @@ for (const year of years) for (const z of zones) {
   if (d.days.length !== dayOfYear({ y: year, m: 12, d: 31 }) + 1) fail(`${file}: ${d.days.length} days`)
   if (d.days.some((t) => t.length !== 6 || t.some((x, i) => x >= 1440 || (i > 0 && x <= t[i - 1])))) fail(`${file}: times out of order`)
 }
+
+// A topic can also show readings kept elsewhere: each of them must exist.
+for (const topic of [...duaTopics, ...zikirTopics]) for (const id of topic.also ?? []) if (!allReadings.some((r) => r.id === id)) fail(`topic ${topic.id}: unknown reading ${id}`)
 
 // Dictionary: both languages, and every verse exists.
 for (const w of words) {
