@@ -10,7 +10,7 @@ import {
 } from './components/pages'
 import DictionaryPage from './components/DictionaryPage'
 import QiblaPage from './components/QiblaPage'
-import QuranPage from './components/QuranPage'
+import QuranPage, { KahfPage } from './components/QuranPage'
 import SolatBar from './components/SolatBar'
 import SolatPage from './components/SolatPage'
 
@@ -121,6 +121,7 @@ export default function App() {
             {page === 'zikir' && <TopicPage kind="zikir" initial={route.param} />}
             {page === 'surah' && <SurahPage />}
             {page === 'quran' && <QuranPage param={route.param} />}
+            {page === 'kahf' && <KahfPage param={route.param} />}
             {page === 'solat' && <SolatPage />}
             {page === 'daily' && <DailyPage />}
             {page === 'glossary' && <DictionaryPage param={route.param} />}

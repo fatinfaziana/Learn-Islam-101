@@ -455,6 +455,26 @@
   "dictSource": {
    "en": "Words, root letters and counts: Quranic Arabic Corpus,",
    "ms": "Perkataan, huruf akar dan bilangan: Quranic Arabic Corpus,"
+  },
+  "kahfFirst": {
+   "en": "First 10",
+   "ms": "10 pertama"
+  },
+  "kahfLast": {
+   "en": "Last 10",
+   "ms": "10 terakhir"
+  },
+  "kahfWhole": {
+   "en": "Read the whole surah",
+   "ms": "Baca seluruh surah"
+  },
+  "kahfNote": {
+   "en": "The Prophet ﷺ said that whoever memorises the first ten verses of Surah Al-Kahf will be protected from the Dajjal. One narrator of the same hadith said the end of the surah instead, so both parts are here.",
+   "ms": "Nabi ﷺ bersabda bahawa sesiapa yang menghafaz sepuluh ayat pertama Surah Al-Kahfi akan dilindungi daripada Dajjal. Seorang perawi hadis yang sama menyebut akhir surah, jadi kedua-dua bahagian ada di sini."
+  },
+  "kahfSource": {
+   "en": "Sahih Muslim 809",
+   "ms": "Sahih Muslim 809"
   }
  },
  "home": [
@@ -564,6 +584,18 @@
    "sub": {
     "en": "All 114 surahs, works offline",
     "ms": "Semua 114 surah, tanpa internet"
+   }
+  },
+  {
+   "id": "kahf",
+   "icon": "⛰️",
+   "title": {
+    "en": "Al-Kahf",
+    "ms": "Al-Kahfi"
+   },
+   "sub": {
+    "en": "First 10 and last 10 verses",
+    "ms": "10 ayat pertama & 10 ayat terakhir"
    }
   },
   {
