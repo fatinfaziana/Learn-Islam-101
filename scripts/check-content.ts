@@ -69,6 +69,7 @@ for (const year of years) for (const z of zones) {
 
 // A topic can also show readings kept elsewhere: each of them must exist.
 for (const topic of [...duaTopics, ...zikirTopics]) for (const id of topic.also ?? []) if (!allReadings.some((r) => r.id === id)) fail(`topic ${topic.id}: unknown reading ${id}`)
+for (const topic of [...duaTopics, ...zikirTopics]) if (new Set(topic.also).size !== (topic.also ?? []).length || !topic.items.length) fail(`topic ${topic.id}: empty, or a reading is listed twice`)
 
 // Dictionary: both languages, and every verse exists.
 for (const w of words) {

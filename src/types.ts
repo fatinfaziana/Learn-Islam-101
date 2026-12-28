@@ -21,7 +21,7 @@ export interface Topic {
   name: L
   note?: L
   items: Reading[]
-  /** Ids of readings kept in another topic or page that also belong here. */
+  /** Ids of readings kept in another topic or page that also belong here, shown after the items. An item listed here takes this order. */
   also?: string[]
 }
 
